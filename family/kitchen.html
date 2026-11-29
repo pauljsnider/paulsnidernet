@@ -436,7 +436,7 @@
     </main>
 
     <script src="kitchen-birthdays.js?v=2"></script>
-    <script src="kitchen-weekly.js?v=school-week-v2"></script>
+    <script src="kitchen-weekly.js?v=school-week-v3"></script>
     <script>
         (function () {
             'use strict';
@@ -1192,10 +1192,17 @@
                 request.timeout = 20000;
                 request.send(null);
             }
-            function libraryReminder(notes) {
+            function libraryWeekStart(now) {
+                var d = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+                d.setDate(d.getDate() + (d.getDay() === 0 ? 1 : 1 - d.getDay()));
+                return calendarDayKey(d);
+            }
+            function libraryReminder(notes, events, child, weekStart) {
                 var days = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'];
-                var found = [], i, j, text, day, shortDay;
+                var found = [], calendarDays = [], i, j, text, day, shortDay, event, delta, weekday;
+                var monday = Date.parse(weekStart + 'T00:00:00Z');
                 for (i = 0; i < notes.length; i += 1) {
+                    if (KitchenWeekly.isNoLibraryNote(notes[i], weekStart)) { return 'No library this week'; }
                     if (notes[i].kind !== 'specials' && notes[i].kind !== 'bring') { continue; }
                     text = notes[i].text;
                     for (j = 0; j < days.length; j += 1) {
@@ -1205,6 +1212,21 @@
                             if (found.indexOf(day) === -1) { found.push(day); }
                         }
                     }
+                }
+                if (!found.length) {
+                    for (i = 0; i < events.length; i += 1) {
+                        event = events[i];
+                        if (!event.all_day || event.summary !== child + ': Library' ||
+                            event.location !== 'Overland Trail Elementary' ||
+                            event.source !== 'Family Email Events' ||
+                            KitchenWeekly.eventChildren(event).indexOf(child) === -1) { continue; }
+                        delta = (Date.parse(event.start + 'T00:00:00Z') - monday) / 86400000;
+                        if (delta >= 0 && delta < 5 && delta % 1 === 0) {
+                            weekday = days[delta];
+                            if (calendarDays.indexOf(weekday) === -1) { calendarDays.push(weekday); }
+                        }
+                    }
+                    found = calendarDays;
                 }
                 return found.length === 1 ? 'Library ' + found[0] + ' • Bring books' :
                     (found.length ? 'Library day needs confirmation' : 'Library day not confirmed');
@@ -1229,7 +1251,9 @@
                 heading.appendChild(portrait);
                 heading.appendChild(createElement('div', 'child-eyebrow', 'YOUR WEEK'));
                 heading.appendChild(createElement('h1', '', child));
-                heading.appendChild(createElement('div', 'child-subtitle child-library', libraryReminder(notes)));
+                var libraryWeek = libraryWeekStart(now);
+                var libraryNotes = weeklyNotes && weeklyNotes.week_start === libraryWeek ? notes : [];
+                heading.appendChild(createElement('div', 'child-subtitle child-library', libraryReminder(libraryNotes, state.events, child, libraryWeek)));
                 panel.appendChild(heading);
                 var activities = createElement('section', 'child-activities');
                 activities.appendChild(createElement('h2', '', 'Next activities'));
