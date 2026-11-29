@@ -74,12 +74,12 @@
         "source_date": "2026-11-28"
       },
       {
-        "kind": "reminder",
-        "text": "Sarah's birthday party Sat 5:30-7:30pm, Skate City.",
-        "date": "2026-12-05",
-        "expires_at": "2026-12-06T06:00:00.000Z",
+        "kind": "specials",
+        "text": "No library this school week.",
+        "date": "2026-11-30",
+        "expires_at": "2026-12-07T06:00:00.000Z",
         "source": "School newsletter",
-        "source_date": "2026-11-28"
+        "source_date": "2026-11-20"
       },
       {
         "kind": "reminder",
