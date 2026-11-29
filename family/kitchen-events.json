@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:48:12.301732-06:00",
+  "generated_at": "2026-11-29T11:15:47.768354-06:00",
   "timezone": "America/Chicago",
   "events": [
     {
@@ -348,6 +348,15 @@
       "end": "2026-12-05T22:00:00-06:00",
       "all_day": false,
       "location": "Grandma and Grandpa's",
+      "source": "Family Email Events",
+      "children": []
+    },
+    {
+      "summary": "Saint Nicholas Day",
+      "start": "2026-12-06",
+      "end": "2026-12-07",
+      "all_day": true,
+      "location": "",
       "source": "Family Email Events",
       "children": []
     },
