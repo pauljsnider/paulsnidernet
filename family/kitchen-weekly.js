@@ -24,6 +24,12 @@ var KitchenWeekly = (function () {
     function safeEventTitle(value) {
         return typeof value === 'string' && value.length > 0 && value.length <= 300 && !blocked.test(value) && !/[\r\n\x00-\x1f]/.test(value);
     }
+    // An explicit, Monday-dated library exception may come from the previous
+    // school week before a closure. Other school-note freshness is unchanged.
+    function isNoLibraryNote(note, weekStart) {
+        return note && note.kind === 'specials' && note.date === weekStart &&
+            note.text === 'No library this school week.';
+    }
     function validate(feed) {
         if (!keys(feed, ['version', 'timezone', 'generated_at', 'expires_at', 'week_start', 'week_end', 'children']) ||
             feed.version !== 1 || feed.timezone !== 'America/Chicago' ||
@@ -42,7 +48,7 @@ var KitchenWeekly = (function () {
                 if (!keys(note, ['kind', 'text', 'date', 'expires_at', 'source', 'source_date']) ||
                     ['learning', 'bring', 'reminder', 'assignment', 'specials'].indexOf(note.kind) === -1 || !safeText(note.text) ||
                     (note.date !== null && (!day(note.date) || note.date < feed.week_start || note.date >= feed.week_end)) || !day(note.source_date) ||
-                    Date.parse(note.source_date + 'T00:00:00Z') < Date.parse(feed.week_start + 'T00:00:00Z') - 4 * 86400000 ||
+                    Date.parse(note.source_date + 'T00:00:00Z') < Date.parse(feed.week_start + 'T00:00:00Z') - (isNoLibraryNote(note, feed.week_start) ? 14 : 4) * 86400000 ||
                     Date.parse(note.source_date + 'T00:00:00Z') > Date.parse(feed.generated_at) ||
                     !instant(note.expires_at) || Date.parse(note.expires_at) > Date.parse(feed.expires_at) ||
                     Date.parse(note.expires_at) <= Date.parse(feed.generated_at) ||
@@ -60,6 +66,6 @@ var KitchenWeekly = (function () {
         if (!Array.isArray(event.children)) { return []; }
         return names.filter(function (name) { return event.children.indexOf(name) !== -1; });
     }
-    return { validate: validate, visible: visible, safeText: safeText, safeEventTitle: safeEventTitle, safeSourceText: safeSourceText, eventChildren: eventChildren };
+    return { isNoLibraryNote: isNoLibraryNote, validate: validate, visible: visible, safeText: safeText, safeEventTitle: safeEventTitle, safeSourceText: safeSourceText, eventChildren: eventChildren };
 }());
 if (typeof module !== 'undefined') { module.exports = KitchenWeekly; }
