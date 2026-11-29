@@ -209,37 +209,59 @@ content.children[1].children.forEach(function(row){var entries=row.children[1].c
 busyEvents=busyEvents.slice(0,4);content=node('div');weekCtx.renderWeek(content,weekNow);assert.equal(content.children[1].children[0].children[1].children.length,4);assert(!content.children[1].children[0].children[1].children.some(function(e){return e.tag==='a';}));
 console.log('Busy week bounded layout preserves seven days and explicit hidden-event counts');
 
-// Library reminder belongs on each child's page and uses only that child's current notes.
-var libraryContext={};vm.createContext(libraryContext);
-vm.runInContext(page.slice(page.indexOf('            function libraryReminder('),page.indexOf('            function renderChild(')),libraryContext);
-var libraryFeed=JSON.parse(fs.readFileSync('family/kitchen-weekly.json','utf8'));
-var libraryNow=Date.parse('2026-11-16T18:00:00Z');
-[['Madison','Wednesday'],['Max','Thursday'],['Will','Friday']].forEach(function(pair){
-    assert.equal(libraryContext.libraryReminder(contract.visible(libraryFeed,pair[0],libraryNow)),'Library '+pair[1]+' • Bring books');
-});
-assert.equal(libraryContext.libraryReminder([]),'Library day not confirmed');
-assert.equal(libraryContext.libraryReminder([{kind:'specials',text:'Wed: Library; Thu: Library.'}]),'Library day needs confirmation');
-assert.equal(libraryContext.libraryReminder([{kind:'learning',text:'Library Wednesday'}]),'Library day not confirmed');
-assert.equal(libraryContext.libraryReminder(contract.visible(libraryFeed,'Madison',Date.parse(libraryFeed.expires_at))),'Library day not confirmed');
-assert(page.includes("'child-subtitle child-library', libraryReminder(notes)"));
-assert(!libraryFeed.children.Madison.some(function(n){return /folder|GR #8|signed|bonuses|fines/i.test(n.text);}));
-assert.equal(libraryFeed.children.Madison.filter(function(n){return n.kind==='assignment';}).length,2);
-console.log('Individual library banners, unknown/conflicting/expired sources and approved note corrections passed');
+// Feed and page contract: stable fixture independent of the changing published week.
+var libraryFeed={version:1,timezone:'America/Chicago',generated_at:'2026-11-29T19:01:12.000Z',expires_at:'2026-12-07T06:00:00.000Z',week_start:'2026-11-30',week_end:'2026-12-07',children:{Madison:[],Will:[],Max:[]}};
+function schoolNote(text,date,sourceDate) {
+    return {kind:'specials',text:text,date:date,source_date:sourceDate,source:'School newsletter',expires_at:libraryFeed.expires_at};
+}
+libraryFeed.children.Madison.push(schoolNote('Wed: Library (books).',null,'2026-11-28'));
+libraryFeed.children.Max.push(schoolNote('Thu: Library (books).',null,'2026-11-28'));
+libraryFeed.children.Will.push(schoolNote('No library this school week.',libraryFeed.week_start,'2026-11-20'));
+assert(contract.validate(libraryFeed));
+var badLibraryFeed=JSON.parse(JSON.stringify(libraryFeed));
+badLibraryFeed.children.Will[0].date='2026-12-01';
+assert(!contract.validate(badLibraryFeed));
+badLibraryFeed.children.Will[0].date=libraryFeed.week_start;
+badLibraryFeed.children.Will[0].text='No library this school week. Unverified extra detail.';
+assert(!contract.validate(badLibraryFeed));
+badLibraryFeed.children.Will[0].text='No library this school week.';
+badLibraryFeed.children.Will[0].source_date='2026-11-15';
+assert(!contract.validate(badLibraryFeed));
+var libraryContext=vm.createContext({KitchenWeekly:contract});
+var libraryStart=page.indexOf('            function libraryWeekStart(');
+vm.runInContext(page.slice(libraryStart,page.indexOf('            function renderChild(')),libraryContext);
+var libraryNow=Date.parse('2026-11-30T18:00:00Z');
+var libraryWeek=libraryFeed.week_start;
+function libraryEvent(child,date) {
+    return {summary:child+': Library',start:date,all_day:true,location:'Overland Trail Elementary',source:'Family Email Events',children:[child]};
+}
+var libraryEvents=[libraryEvent('Madison','2026-12-02'),libraryEvent('Max','2026-12-03'),libraryEvent('Will','2026-12-07')];
+assert.equal(libraryContext.libraryReminder([] ,libraryEvents,'Madison',libraryWeek),'Library Wednesday • Bring books');
+assert.equal(libraryContext.libraryReminder([] ,libraryEvents,'Max',libraryWeek),'Library Thursday • Bring books');
+assert.equal(libraryContext.libraryReminder([] ,libraryEvents,'Will',libraryWeek),'Library day not confirmed');
+assert.equal(libraryContext.libraryReminder([] ,libraryEvents,'Will','2026-12-07'),'Library Monday • Bring books');
+assert.equal(libraryContext.libraryReminder([],libraryEvents.concat([libraryEvent('Madison','2026-12-01')]),'Madison',libraryWeek),'Library day needs confirmation');
+assert.equal(libraryContext.libraryReminder([], [Object.assign(libraryEvent('Madison','2026-12-02'),{source:'Unverified'})],'Madison',libraryWeek),'Library day not confirmed');
+assert.equal(libraryContext.libraryReminder([{kind:'specials',text:'Wed: Library; Thu: Library.'}],[],'Madison',libraryWeek),'Library day needs confirmation');
+assert.equal(libraryContext.libraryReminder([{kind:'learning',text:'Library Wednesday'}],[],'Madison',libraryWeek),'Library day not confirmed');
+assert.equal(contract.visible(libraryFeed,'Will',Date.parse(libraryFeed.expires_at)).length,0);
 var childRenderContext={Date:Date,KitchenWeekly:contract,weeklyNotes:libraryFeed,weeklyOffline:false,
-    state:{events:[],generatedAt:'2026-11-16T18:00:00Z'},
-    createElement:node,clearElement:function(n){n.children=[];},
+    state:{events:[],generatedAt:libraryFeed.generated_at},
+    createElement:node,clearElement:function(n){n.children=[];},calendarDayKey:function(d) {
+        return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
+    },
     document:{createElement:node},relativeFeedTime:function(){return 'Updated';},
     parseDate:function(d){return new Date(d+'T12:00:00Z');},formatShortDay:function(d){return d.toISOString().slice(0,10);}};
 function renderNode(tag,cls,text){var n=node(tag,cls,text);n.setAttribute=function(){};n.style={};return n;}
 childRenderContext.createElement=renderNode;childRenderContext.document.createElement=renderNode;
 vm.createContext(childRenderContext);
-vm.runInContext(page.slice(page.indexOf('            function libraryReminder('),page.indexOf('            function loadWeeklyNotes(')),childRenderContext);
+vm.runInContext(page.slice(libraryStart,page.indexOf('            function loadWeeklyNotes(')),childRenderContext);
 function allText(n){return [n.textContent].concat(n.children.map(allText)).join(' ');}
-[['Madison','Wednesday'],['Max','Thursday'],['Will','Friday']].forEach(function(pair){
+[['Madison','Library Wednesday • Bring books'],['Will','No library this week'],['Max','Library Thursday • Bring books']].forEach(function(pair){
     var root=renderNode('div');childRenderContext.renderChild(root,pair[0],new Date(libraryNow));
-    assert(allText(root).includes('Library '+pair[1]+' • Bring books'));
+    assert(allText(root).includes(pair[1]));
 });
-console.log('Actual child renderer displays each independently sourced library banner');
+console.log('Actual child renderer distinguishes library day, confirmed none, stale coverage and calendar fallback');
 // Repeated PE days must compact within 90 chars without losing books or shoes.
 var longSpecials={child:'Max',sourceFrom:'teacher@parentsquare.com',date:new Date('2026-11-12T18:00:00Z'),cleanBody:
 '## What Are We Learning This Week?\niReady: Addition\n## Specials\nFor This Week:\nMonday: Day 4 Spanish/PE (Wear Tennis Shoes)\nTuesday: Day 5 Art\nWednesday: Day 1 Spanish/PE (Wear Tennis Shoes)\nThursday: Day 2 Library (Return Library Books)\nFriday: Day 3 Music'};
@@ -247,7 +269,7 @@ var compact=context.prepareKitchenWeeklyExport([longSpecials],new Date('2026-11-
 var special=compact.children.Max.filter(function(n){return n.kind==='specials';})[0];
 assert(special);assert(special.text.length<=90);
 assert.equal(special.text,'Mon/Wed: Spanish/PE (shoes); Tue: Art; Thu: Library (books); Fri: Music.');
-assert.equal(libraryContext.libraryReminder(compact.children.Max),'Library Thursday • Bring books');
+assert.equal(libraryContext.libraryReminder(compact.children.Max,[],'Max',compact.week_start),'Library Thursday • Bring books');
 assert.equal(context.kitchenPriorityCandidates([longSpecials],new Date('2026-11-22T19:00:00Z')).length,0);
 var datedLearning={child:'Madison',sourceFrom:'teacher@parentsquare.com',date:new Date('2026-11-13T18:00:00Z'),cleanBody:
 '## December Assessments\nMonday, December 7 - Friday, December 11\niReady Diagnostic\n## Next Week in Focus\nAmplify: Reading\nMath: Multiplication\n## Repeat Information\niReady Diagnostic'};
