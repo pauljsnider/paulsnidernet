@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T11:53:28.280763-06:00",
+  "generated_at": "2026-11-30T12:25:06.141094-06:00",
   "local": {
     "title": "Movie: 'Geronimo: An American Legend'",
     "detail": "Mon, Nov 30 at 2:00 PM \u2022 Central Library",
@@ -8,10 +8,10 @@
     "url": "https://kclibrary.org/calendar/movie-geronimo-american-legend"
   },
   "kc_news": {
-    "title": "A group of dads came together to counter an ad for divorce at the St. Louis airport",
+    "title": "Who is on a 3-show \u2018Jeopardy!\u2019 win streak? This Kansas City contestant",
     "detail": "KCUR \u2022 KC arts & life",
     "source": "KCUR",
-    "url": "https://www.kcur.org/arts-life/2026-11-29/a-group-of-dads-came-together-to-counter-an-ad-for-divorce-at-the-st-louis-airport"
+    "url": "https://www.kcur.org/arts-life/2026-11-30/jeopardy-kansas-city-ku-abigail-swanson"
   },
   "ai": [
     {
@@ -46,8 +46,8 @@
   "ticker": {
     "ticker": "FTV",
     "name": "Fortive",
-    "value": 66.63,
-    "change_pct": 0.91,
+    "value": 66.74,
+    "change_pct": 1.07,
     "as_of": "2026-11-30"
   }
 }
