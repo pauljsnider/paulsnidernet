@@ -2190,4 +2190,17 @@ SEQUENCE:0
 TRANSP:OPAQUE
 X-IMPORT-TYPE:MANUAL
 END:VEVENT
+BEGIN:VEVENT
+UID:will-ent-follow-up-20261222@paulsnider.net
+DTSTAMP:20261130T181943Z
+SUMMARY:Will ENT follow-up
+DTSTART;TZID=America/Chicago:20261222T140000
+DTEND;TZID=America/Chicago:20261222T150000
+LOCATION:Roe 310 Clinic\, 4550 W 109th St\, Ste 310\, Overland Park\, KS 66211
+DESCRIPTION:Follow-up to Will's Nov 30 ENT visit\, booked per Robin's calendar invite sent Nov 30\, 2026. The invite listed the location as a Microsoft Teams Meeting hold\; location shown is the Roe 310 Clinic from the Nov 30 visit - confirm with the clinic. Contact: 913-721-3387.
+STATUS:CONFIRMED
+SEQUENCE:0
+TRANSP:OPAQUE
+X-IMPORT-TYPE:MANUAL
+END:VEVENT
 END:VCALENDAR
