@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:23:57.612329-06:00",
+  "generated_at": "2026-11-29T23:21:26.307297-06:00",
   "local": {
     "title": "Movie: 'Geronimo: An American Legend'",
     "detail": "Mon, Nov 30 at 2:00 PM \u2022 Central Library",
@@ -15,18 +15,18 @@
   },
   "ai": [
     {
+      "title": "A new model helps AI and humans team up effectively",
+      "detail": "MIT News \u2022 AI & science",
+      "date": "2026-11-29",
+      "source": "MIT News",
+      "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130"
+    },
+    {
       "title": "Agentic system personalizes physical controls to help users \u201cDJ their art\u201d",
       "detail": "MIT News \u2022 AI & science",
       "date": "2026-11-24",
       "source": "MIT News",
       "url": "https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124"
-    },
-    {
-      "title": "Many languages, one common neural code",
-      "detail": "MIT News \u2022 AI & science",
-      "date": "2026-11-23",
-      "source": "MIT News",
-      "url": "https://news.mit.edu/2026/many-languages-one-common-neural-code-1123"
     }
   ],
   "markets": [
