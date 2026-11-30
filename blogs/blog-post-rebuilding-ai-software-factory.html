@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My AI Software Factory Worked. I’m Rebuilding It Anyway. - Paul Snider</title>
+  <meta name="description" content="Nine months of OpenClaw on AllPlays proved the AI SDLC could go from intake to production. The rebuild is about making that loop easier to operate, measure, and improve.">
+  <link rel="canonical" href="https://paulsnider.net/blogs/blog-post-rebuilding-ai-software-factory.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="My AI Software Factory Worked. I’m Rebuilding It Anyway.">
+  <meta property="og:description" content="Nine months of OpenClaw on AllPlays proved the AI SDLC could go from intake to production. The rebuild is about making that loop easier to operate, measure, and improve.">
+  <meta property="og:url" content="https://paulsnider.net/blogs/blog-post-rebuilding-ai-software-factory.html">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&amp;h=400&amp;fit=crop">
+  <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="../styles.css">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-50WRQKFBNJ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-50WRQKFBNJ');
+  </script>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">Paul Snider, CTO</div>
+        <ul class="nav-links">
+          <li><a href="../index.html#home">Home</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#skills">Skills</a></li>
+          <li><a href="../index.html#public-speaking">Public Speaking</a></li>
+          <li><a href="../index.html#featured-talks">Featured Talks</a></li>
+          <li><a href="../index.html#experience">Experience</a></li>
+          <li><a href="../index.html#contact">Contact</a></li>
+          <li><a href="../projects.html">Projects</a></li>
+          <li><a href="../library.html">Library</a></li>
+          <li><a href="../blog.html" class="active">Blog</a></li>
+        </ul>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="blog-post-page">
+      <div class="container">
+        <div class="blog-navigation">
+          <a href="../blog.html" class="back-to-blog">
+            <i class="fas fa-arrow-left"></i> Back to Blog
+          </a>
+        </div>
+
+        <article class="blog-post-full">
+          <div class="post-header">
+            <div class="post-meta">
+              <span class="post-category">Technology</span>
+              <span class="post-date">November 29, 2026</span>
+            </div>
+            <h1 class="post-title">My AI Software Factory Worked. I’m Rebuilding It Anyway.</h1>
+            <div class="post-author">
+              <img src="../images/profile.jpg" alt="Paul Snider" class="author-image">
+              <div class="author-info">
+                <span class="author-name">Paul Snider</span>
+                <span class="author-title">Technology Executive & MBA</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="post-featured-image">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&h=400&fit=crop" alt="Circuit board and automation hardware" style="object-position: center; height: 400px; object-fit: cover;">
+          </div>
+
+          <div class="post-content">
+            <p class="lead">In February, I put OpenClaw on a dedicated VM and pointed it at AllPlays. I wanted to see if it could run an <strong>end-to-end AI software development lifecycle (AI SDLC)</strong>: take work in, turn it into a fix or feature, get it through review and CI, and verify that it landed in production.</p>
+            <p>Nine months later, it does that today. So why am I rebuilding it? Because I finally looked at how much work it takes to keep the thing doing the work.</p>
+            <h2>What the first factory produced</h2>
+            <p>From February 17 through November 29, the AllPlays repo recorded <a href="https://github.com/pauljsnider/allplays/issues?q=is%3Aissue+created%3A2026-02-17..2026-11-29">2,650 new issues</a> and <a href="https://github.com/pauljsnider/allplays/pulls?q=is%3Apr+created%3A2026-02-17..2026-11-29">2,765 opened pull requests</a>. Over 286 calendar days, that’s <strong>9.3 issues and 9.7 PRs per day</strong>, or about <strong>19 combined</strong>. I’m using total repo activity as a proxy for the factory’s footprint. That includes human work, and an opened PR isn’t a shipped change.</p>
+            <p>The interesting part wasn’t the volume. It was that the same system could take in an issue, triage it, implement a change, respond to review feedback, get CI green, merge, deploy, and check production. The loop already exists. The rebuild is about running it with less babysitting.</p>
+            <h2>The number I couldn’t ignore</h2>
+            <p>Looking back over roughly 90 days, my best estimate is that <strong>5%</strong> of my tokens went to OpenClaw doing actual AllPlays work and <strong>20%</strong> went to fixing, tuning, or getting the factory running again. Take unrelated work out and the factory’s split is:</p>
+            <ul>
+              <li><strong>20% building and fixing AllPlays</strong></li>
+              <li><strong>80% keeping the factory running</strong></li>
+            </ul>
+            <p>Four tokens keeping the factory running for every one doing product work. It’s an estimate, not a billing audit. But it’s enough for me to try something different.</p>
+            <h2>Same AI SDLC, better factory</h2>
+            <p>I’m nuking the setup, not the history. Fresh Linux VM, start from the latest OpenClaw release, and don’t carry over the old automation wholesale. OpenClaw stays the runtime. I’m borrowing workflow and agent patterns from <a href="https://github.github.com/gh-aw/introduction/how-they-work/">GitHub Agentic Workflows</a>: smaller jobs, clearer ownership, and <a href="https://github.github.com/gh-aw/reference/safe-outputs/">a separate, controlled path for publishing an agent’s work</a>.</p>
+            <p>The first test on the new setup was deliberately small: <a href="https://github.com/pauljsnider/allplays/pull/5363">one real AllPlays overlay fix</a>, one reviewer, and a verified production deploy. Review and CI ran in parallel. The change went live, the smoke test passed, and a restart confirmed the result without repeating the merge. That PR didn’t need an agent repair. It proves the clean path, not the whole rebuild.</p>
+            <p>From here, I’m focused on three things:</p>
+            <ul>
+              <li><strong>Better telemetry.</strong> Follow an issue all the way to production. See where it waited, what retried, where I had to step in, and how many tokens went into the product versus the factory itself.</li>
+              <li><strong>Self-healing with limits.</strong> Recover from interruptions without starting over or repeating a side effect. Diagnose a failed check before retrying. If the factory can’t recover safely, tell me exactly where it stopped.</li>
+              <li><strong>Less wasted work.</strong> Run independent steps in parallel, reuse validation when the exact code hasn’t changed, and stop making a narrow fix rerun unrelated tests. Keep the checks that matter.</li>
+            </ul>
+            <p>I’ll share the results once there’s enough data to compare. The scorecard isn’t how many PRs we open. It’s how many useful changes make it from intake to verified production, how long they take, and how little work it takes to keep the factory running.</p>
+            <p><strong>Related reading:</strong> <a href="https://paulsnider.net/blogs/blog-post-autonomous-software-factory-openclaw.html">Building an Autonomous Software Factory with OpenClaw</a></p>
+
+            <div class="post-tags">
+              <span class="tag">OpenClaw</span>
+              <span class="tag">Autonomous Software Factory</span>
+              <span class="tag">AI SDLC</span>
+              <span class="tag">GitHub Automation</span>
+              <span class="tag">Secure Engineering</span>
+            </div>
+          </div>
+        </article>
+
+        <section class="related-posts">
+          <h3>Related Articles</h3>
+          <div class="related-posts-grid">
+            <article class="related-post">
+              <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=300&h=200&fit=crop" alt="Slack, GitHub, and automation workflow">
+              <div class="related-content">
+                <h4><a href="blog-post-openclaw-github-slack-automation.html">How I Run OpenClaw, GitHub Automation, and Slack on an Ubuntu VM</a></h4>
+                <span class="related-date">April 11, 2026</span>
+              </div>
+            </article>
+            <article class="related-post">
+              <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=300&h=200&fit=crop" alt="Server room with network infrastructure">
+              <div class="related-content">
+                <h4><a href="blog-post-openclaw-setup.html">Setting Up OpenClaw on a Dedicated VM</a></h4>
+                <span class="related-date">February 17, 2026</span>
+              </div>
+            </article>
+            <article class="related-post">
+              <img src="../images/ai_playbook/blog_ai_playbook.png" alt="AI playbook cover image">
+              <div class="related-content">
+                <h4><a href="blog-post-ai-playbook-automating-toil.html">Beyond Prompts: The Developer's AI Playbook for Automating Toil</a></h4>
+                <span class="related-date">January 10, 2026</span>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Paul Snider. All rights reserved.</p>
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/paulsnider" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="https://twitter.com/psnider" target="_blank"><i class="fab fa-twitter"></i></a>
+        <a href="https://github.com/pauljsnider" target="_blank"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+  </footer>
+  <script src="../script.js"></script>
+</body>
+</html>
