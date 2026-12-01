@@ -1,69 +1,7 @@
 {
-  "generated_at": "2026-11-30T12:24:47.411114-06:00",
+  "generated_at": "2026-12-01T02:13:09.773710-06:00",
   "timezone": "America/Chicago",
   "events": [
-    {
-      "summary": "DAY 4",
-      "start": "2026-11-30",
-      "end": "2026-12-01",
-      "all_day": true,
-      "location": "",
-      "source": "Overland Trail Elementary",
-      "children": []
-    },
-    {
-      "summary": "Max: PE",
-      "start": "2026-11-30",
-      "end": "2026-12-01",
-      "all_day": true,
-      "location": "Overland Trail Elementary",
-      "source": "Family Email Events",
-      "children": [
-        "Max"
-      ]
-    },
-    {
-      "summary": "Will ENT Appointment",
-      "start": "2026-11-30T09:00:00-06:00",
-      "end": "2026-11-30T10:00:00-06:00",
-      "all_day": false,
-      "location": "Roe 310 Clinic, 4550 W 109th St, Ste 310, Overland Park, KS 66211",
-      "source": "Family Email Events",
-      "children": []
-    },
-    {
-      "summary": "Grandma + Grandpa Pickup - Madison, Will, Max",
-      "start": "2026-11-30T17:00:00-06:00",
-      "end": "2026-11-30T18:00:00-06:00",
-      "all_day": false,
-      "location": "",
-      "source": "Family Email Events",
-      "children": [
-        "Madison",
-        "Will",
-        "Max"
-      ]
-    },
-    {
-      "summary": "Paul meeting with Amon Wooldridge",
-      "start": "2026-11-30T17:00:00-06:00",
-      "end": "2026-11-30T19:00:00-06:00",
-      "all_day": false,
-      "location": "",
-      "source": "Family Email Events",
-      "children": []
-    },
-    {
-      "summary": "Madison Basketball: Wildcats Practice",
-      "start": "2026-11-30T18:00:00-06:00",
-      "end": "2026-11-30T19:00:00-06:00",
-      "all_day": false,
-      "location": "14201 Mission Rd\nOverland Park KS",
-      "source": "Madison Basketball",
-      "children": [
-        "Madison"
-      ]
-    },
     {
       "summary": "DAY 5",
       "start": "2026-12-01",
@@ -1563,6 +1501,77 @@
       "location": "",
       "source": "Family Email Events",
       "children": []
+    },
+    {
+      "summary": "DAY 1",
+      "start": "2027-01-11",
+      "end": "2027-01-12",
+      "all_day": true,
+      "location": "",
+      "source": "Overland Trail Elementary",
+      "children": []
+    },
+    {
+      "summary": "Max: Library",
+      "start": "2027-01-11",
+      "end": "2027-01-12",
+      "all_day": true,
+      "location": "Overland Trail Elementary",
+      "source": "Family Email Events",
+      "children": [
+        "Max"
+      ]
+    },
+    {
+      "summary": "Robin Traveling",
+      "start": "2027-01-11",
+      "end": "2027-01-15",
+      "all_day": true,
+      "location": "TBA",
+      "source": "Family Email Events",
+      "children": []
+    },
+    {
+      "summary": "OTE Building Leadership Team Meeting",
+      "start": "2027-01-11T16:00:00-06:00",
+      "end": "2027-01-11T17:00:00-06:00",
+      "all_day": false,
+      "location": "",
+      "source": "Overland Trail Elementary",
+      "children": []
+    },
+    {
+      "summary": "Grandma + Grandpa Pickup - Madison, Will, Max",
+      "start": "2027-01-11T17:00:00-06:00",
+      "end": "2027-01-11T18:00:00-06:00",
+      "all_day": false,
+      "location": "",
+      "source": "Family Email Events",
+      "children": [
+        "Madison",
+        "Will",
+        "Max"
+      ]
+    },
+    {
+      "summary": "PTO Board Meeting",
+      "start": "2027-01-11T17:30:00-06:00",
+      "end": "2027-01-11T19:00:00-06:00",
+      "all_day": false,
+      "location": "",
+      "source": "Overland Trail Elementary",
+      "children": []
+    },
+    {
+      "summary": "Madison Basketball: Wildcats Practice",
+      "start": "2027-01-11T18:00:00-06:00",
+      "end": "2027-01-11T19:00:00-06:00",
+      "all_day": false,
+      "location": "14201 Mission Rd\nOverland Park KS",
+      "source": "Madison Basketball",
+      "children": [
+        "Madison"
+      ]
     }
   ],
   "source_health": [
