@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:13:31.001351-06:00",
+  "generated_at": "2026-12-01T17:27:28.264915-06:00",
   "local": {
     "title": "Angel Craft",
     "detail": "Tue, Dec 1 at 6:00 PM \u2022 Trails West Branch",
@@ -15,18 +15,18 @@
   },
   "ai": [
     {
-      "title": "At MIT, Dar\u00edo Gil SM \u201900, PhD \u201903 says, \u201cwe are in the middle of a computing revolution\u201d",
+      "title": "Children, AI, and chatbots",
       "detail": "MIT News \u2022 AI & science",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "MIT News",
-      "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130"
+      "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201"
     },
     {
-      "title": "A new model helps AI and humans team up effectively",
+      "title": "A new form of memory helps robots learn complex skills",
       "detail": "MIT News \u2022 AI & science",
-      "date": "2026-11-29",
+      "date": "2026-12-01",
       "source": "MIT News",
-      "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130"
+      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201"
     }
   ],
   "markets": [
@@ -46,8 +46,8 @@
   "ticker": {
     "ticker": "FTV",
     "name": "Fortive",
-    "value": 66.64,
-    "change_pct": 0.92,
-    "as_of": "2026-11-30"
+    "value": 67.63,
+    "change_pct": 1.49,
+    "as_of": "2026-12-01"
   }
 }
