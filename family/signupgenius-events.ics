@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Snider Family//SignUpGenius Sync//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SignUpGenius Sign Ups
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VEVENT
+UID:signupgenius-gingerbread-house-project-20261209@paulsnider.net
+DTSTAMP:20261201T232500Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Gingerbread House Project (SignUpGenius)
+DESCRIPTION:Paul is signed up to bring: Colored Decorating Icing x2\, Skittles\, Sour Patch Kids\, Chocolate Chips\, Peppermints. Sign up: 5th Grade: Gingerbread House Project (organizer Hannah Saysoff). Supplies due this day.
+END:VEVENT
+END:VCALENDAR

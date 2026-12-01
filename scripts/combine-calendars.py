@@ -113,6 +113,10 @@ PRODUCTION_CALENDARS = [
         'path': 'family/family-email-events.ics'
     },
     {
+        'name': 'SignUpGenius Sign Ups',
+        'path': 'family/signupgenius-events.ics'
+    },
+    {
         'name': 'Will Soccer',
         'url': 'https://api.team-manager.gc.com/ics-calendar-documents/user/d12bc6ff-2ff0-4fcd-890f-50c83aa3b6fb.ics?teamId=0cf68eb5-b320-471e-a29b-a0f68f64e73e&token=ecfa94300ded39b32f4a2738a3d321449f3fb22ff19102c3ff0578701a4d5876'
     },
