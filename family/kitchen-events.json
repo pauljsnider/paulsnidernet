@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:13:09.773710-06:00",
+  "generated_at": "2026-12-01T17:27:15.582964-06:00",
   "timezone": "America/Chicago",
   "events": [
     {
@@ -429,6 +429,15 @@
       "all_day": true,
       "location": "",
       "source": "Overland Trail Elementary",
+      "children": []
+    },
+    {
+      "summary": "Gingerbread House Project (SignUpGenius)",
+      "start": "2026-12-09",
+      "end": "2026-12-10",
+      "all_day": true,
+      "location": "",
+      "source": "SignUpGenius Sign Ups",
       "children": []
     },
     {
@@ -1577,6 +1586,10 @@
   "source_health": [
     {
       "name": "Family Email Events",
+      "status": "live"
+    },
+    {
+      "name": "SignUpGenius Sign Ups",
       "status": "live"
     },
     {
