@@ -2203,4 +2203,17 @@ SEQUENCE:0
 TRANSP:OPAQUE
 X-IMPORT-TYPE:MANUAL
 END:VEVENT
+BEGIN:VEVENT
+UID:family-christmas-caroling-20261215@paulsnider.net
+DTSTAMP:20261202T001000Z
+SUMMARY:Family Christmas Caroling (Religious Ed)
+DTSTART;TZID=America/Chicago:20261215T163000
+DTEND;TZID=America/Chicago:20261215T174500
+LOCATION:St. Michael the Archangel\, 14251 Nall Ave\, Leawood\, KS 66223
+DESCRIPTION:No Religious Ed class this week. Instead\, Called to be Saints families go Christmas caroling to nearby senior living facilities. Time shown is the regular session time\; Sr. Kelly Grace's Nov 30 email said details are coming soon.
+STATUS:CONFIRMED
+SEQUENCE:0
+TRANSP:OPAQUE
+X-IMPORT-TYPE:EMAIL-ANNOUNCEMENT
+END:VEVENT
 END:VCALENDAR

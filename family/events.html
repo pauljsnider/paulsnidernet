@@ -510,6 +510,14 @@
                         <i class="fas fa-calendar-check sport-icon"></i>
                         <span class="calendar-name">Family Email Events</span>
                     </div>
+                    <div class="calendar-item">
+                        <label class="calendar-checkbox">
+                            <input type="checkbox" id="cal-signupgenius-enabled" checked onchange="updateEventDisplay()">
+                            <span class="checkmark"></span>
+                        </label>
+                        <i class="fas fa-clipboard-list sport-icon"></i>
+                        <span class="calendar-name">SignUpGenius Sign Ups</span>
+                    </div>
 
                     <div class="calendar-section-label" style="margin-top:20px;">
                         <i class="fas fa-wifi"></i> Live Calendars
@@ -650,7 +658,8 @@
             'Max Basketball',
             'TeamSnap Events (Madison + Max + Will)',
             'Max Soccer - Major Derek',
-            'Family Email Events'
+            'Family Email Events',
+            'SignUpGenius Sign Ups'
         ];
 
         // Live calendars fetched via CORS proxies
@@ -683,7 +692,8 @@
             'Max Basketball': 'cal-max-basketball-enabled',
             'TeamSnap Events (Madison + Max + Will)': 'cal-teamsnap-enabled',
             'Max Soccer - Major Derek':             'cal-max-soccer-enabled',
-            'Family Email Events':                  'cal-family-email-events-enabled'
+            'Family Email Events':                  'cal-family-email-events-enabled',
+            'SignUpGenius Sign Ups':                'cal-signupgenius-enabled'
         };
 
         const CORS_PROXIES = [
