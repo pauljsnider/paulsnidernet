@@ -1,69 +1,7 @@
 {
-  "generated_at": "2026-12-01T18:02:21.363185-06:00",
+  "generated_at": "2026-12-02T03:50:42.344246-06:00",
   "timezone": "America/Chicago",
   "events": [
-    {
-      "summary": "DAY 5",
-      "start": "2026-12-01",
-      "end": "2026-12-02",
-      "all_day": true,
-      "location": "",
-      "source": "Overland Trail Elementary",
-      "children": []
-    },
-    {
-      "summary": "Madison: PE",
-      "start": "2026-12-01",
-      "end": "2026-12-02",
-      "all_day": true,
-      "location": "Overland Trail Elementary",
-      "source": "Family Email Events",
-      "children": [
-        "Madison"
-      ]
-    },
-    {
-      "summary": "Will: PE",
-      "start": "2026-12-01",
-      "end": "2026-12-02",
-      "all_day": true,
-      "location": "Overland Trail Elementary",
-      "source": "Family Email Events",
-      "children": [
-        "Will"
-      ]
-    },
-    {
-      "summary": "Religious Education",
-      "start": "2026-12-01T16:30:00-06:00",
-      "end": "2026-12-01T17:45:00-06:00",
-      "all_day": false,
-      "location": "",
-      "source": "Family Email Events",
-      "children": []
-    },
-    {
-      "summary": "Madison: Gymnastics",
-      "start": "2026-12-01T17:00:00-06:00",
-      "end": "2026-12-01T17:55:00-06:00",
-      "all_day": false,
-      "location": "",
-      "source": "Family Email Events",
-      "children": [
-        "Madison"
-      ]
-    },
-    {
-      "summary": "Madison Tutor w/ Ava",
-      "start": "2026-12-01T19:15:00-06:00",
-      "end": "2026-12-01T20:15:00-06:00",
-      "all_day": false,
-      "location": "",
-      "source": "Family Email Events",
-      "children": [
-        "Madison"
-      ]
-    },
     {
       "summary": "DAY 1",
       "start": "2026-12-02",
@@ -1587,6 +1525,66 @@
       "all_day": false,
       "location": "14201 Mission Rd\nOverland Park KS",
       "source": "Madison Basketball",
+      "children": [
+        "Madison"
+      ]
+    },
+    {
+      "summary": "DAY 2",
+      "start": "2027-01-12",
+      "end": "2027-01-13",
+      "all_day": true,
+      "location": "",
+      "source": "Overland Trail Elementary",
+      "children": []
+    },
+    {
+      "summary": "Paul Traveling",
+      "start": "2027-01-12",
+      "end": "2027-01-15",
+      "all_day": true,
+      "location": "TBA",
+      "source": "Family Email Events",
+      "children": []
+    },
+    {
+      "summary": "Will: Library",
+      "start": "2027-01-12",
+      "end": "2027-01-13",
+      "all_day": true,
+      "location": "Overland Trail Elementary",
+      "source": "Family Email Events",
+      "children": [
+        "Will"
+      ]
+    },
+    {
+      "summary": "Religious Education",
+      "start": "2027-01-12T16:30:00-06:00",
+      "end": "2027-01-12T17:45:00-06:00",
+      "all_day": false,
+      "location": "",
+      "source": "Family Email Events",
+      "children": []
+    },
+    {
+      "summary": "Madison: Gymnastics",
+      "start": "2027-01-12T17:00:00-06:00",
+      "end": "2027-01-12T17:55:00-06:00",
+      "all_day": false,
+      "location": "",
+      "source": "Family Email Events",
+      "children": [
+        "Madison"
+      ]
+    },
+    {
+      "summary": "Madison Tutor w/ Ava",
+      "start": "2027-01-12T19:15:00-06:00",
+      "end": "2027-01-12T20:15:00-06:00",
+      "all_day": false,
+      "location": "",
+      "source": "Family Email Events",
       "children": [
         "Madison"
       ]
