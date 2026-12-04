@@ -591,6 +591,7 @@
                 getById('date-label').textContent = formatLongDate(now);
                 if (state.visibleDay && state.visibleDay !== calendarDayKey(now)) {
                     state.visibleDay = calendarDayKey(now);
+                    if (state.weather) { applyWeatherFeed(state.weather, state.weatherFromCache); }
                     renderScreen();
                     return;
                 }
@@ -950,7 +951,7 @@
                 return 'Updated ' + Math.round(minutes / 60) + ' hr ago';
             }
             function applyFeed(feed, fromCache) {
-                if (!feed || !feed.events) { return false; }
+                if (!feed || !Array.isArray(feed.events)) { return false; }
                 state.events = normaliseEvents(feed.events);
                 state.generatedAt = feed.generated_at || null;
                 birthdayFeed = feed;
@@ -982,29 +983,45 @@
                 if (state.view === 3) { renderScreen(); } else { renderControls(); }
                 return true;
             }
+            function weatherDayForDate(feed, dateKey) {
+                var days = feed.forecast || [];
+                var index;
+                if (feed.today && feed.today.date === dateKey) { return feed.today; }
+                for (index = 0; index < days.length; index += 1) {
+                    if (days[index] && days[index].date === dateKey) { return days[index]; }
+                }
+                return {};
+            }
             function applyWeatherFeed(feed, fromCache) {
                 var current;
                 var today;
                 var forecast;
                 var forecastDays;
                 var forecastText = [];
+                var now = new Date();
+                var dateKey = calendarDayKey(now);
+                var generated = feed && Date.parse(feed.generated_at);
+                var stale = fromCache || !isFinite(generated) || !generated || now.getTime() - generated > 2 * 3600000 || (feed && feed.today && feed.today.date < dateKey);
+                var shown = 0;
                 var index;
                 if (!feed || !feed.current || typeof feed.current.temperature_f !== 'number') { return false; }
                 current = feed.current;
-                today = feed.today || {};
+                today = weatherDayForDate(feed, dateKey);
                 forecast = 'Today';
                 if (typeof today.high_f === 'number' && typeof today.low_f === 'number') {
                     forecast += ' ' + today.high_f + '° / ' + today.low_f + '°';
                 }
+                else { forecast = 'Today’s forecast unavailable'; }
                 getById('weather-icon').textContent = weatherIcon(current.condition);
                 getById('weather-temperature').textContent = current.temperature_f + '°';
-                getById('weather-condition').textContent = current.condition || 'Local weather';
+                getById('weather-condition').textContent = (stale ? 'Last reading · ' : '') + (current.condition || 'Local weather');
                 getById('weather-forecast').textContent = forecast;
                 forecastDays = getById('weather-days');
                 clearElement(forecastDays);
-                for (index = 0; index < (feed.forecast || []).length && index < 3; index += 1) {
+                for (index = 0; index < (feed.forecast || []).length && shown < 3; index += 1) {
                     var day = feed.forecast[index];
-                    if (typeof day.high_f !== 'number' || typeof day.low_f !== 'number') { continue; }
+                    if (!day || !day.date || day.date <= dateKey || typeof day.high_f !== 'number' || typeof day.low_f !== 'number') { continue; }
+                    shown += 1;
                     var item = createElement('div', 'weather-day');
                     var dayName = formatWeatherDay(day.date);
                     item.appendChild(createElement('div', 'weather-day-name', dayName));
@@ -1013,9 +1030,10 @@
                     forecastDays.appendChild(item);
                     forecastText.push(dayName + ' ' + (day.condition || 'conditions unavailable') + ', ' + day.high_f + ' high, ' + day.low_f + ' low');
                 }
-                getById('weather-summary').setAttribute('aria-label', (feed.location || 'Local') + ' weather: ' + current.temperature_f + ' degrees, ' + (current.condition || 'conditions unavailable') + '. ' + forecast + '.' + (forecastText.length ? ' Forecast: ' + forecastText.join('; ') + '.' : ''));
+                getById('weather-summary').setAttribute('aria-label', (feed.location || 'Local') + (stale ? ' last weather reading: ' : ' weather: ') + current.temperature_f + ' degrees, ' + (current.condition || 'conditions unavailable') + '. ' + forecast + '.' + (forecastText.length ? ' Forecast: ' + forecastText.join('; ') + '.' : ''));
                 getById('weather-summary').className = 'weather-summary visible';
                 state.weather = feed;
+                state.weatherFromCache = fromCache;
                 state.weatherGeneratedAt = feed.generated_at || null;
                 if (state.view === 4) { renderScreen(); }
                 return true;
@@ -1092,9 +1110,12 @@
                     }
                     try {
                         var feed = JSON.parse(request.responseText);
-                        completed = true;
+                        if (!applyFeed(feed, false)) {
+                            fail();
+                            return;
+                        }
                         cacheFeed(feed);
-                        applyFeed(feed, false);
+                        completed = true;
                     } catch (error) {
                         fail();
                     }
