@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T03:25:29.767792-06:00",
+  "generated_at": "2026-12-04T10:20:28.720314-06:00",
   "timezone": "America/Chicago",
   "events": [
     {
@@ -222,6 +222,15 @@
       "children": []
     },
     {
+      "summary": "Gingerbread supplies due",
+      "start": "2026-12-08",
+      "end": "2026-12-09",
+      "all_day": true,
+      "location": "",
+      "source": "SignUpGenius Sign Ups",
+      "children": []
+    },
+    {
       "summary": "Max: PE",
       "start": "2026-12-08",
       "end": "2026-12-09",
@@ -261,15 +270,6 @@
       "all_day": true,
       "location": "",
       "source": "Overland Trail Elementary",
-      "children": []
-    },
-    {
-      "summary": "Gingerbread House Project (SignUpGenius)",
-      "start": "2026-12-09",
-      "end": "2026-12-10",
-      "all_day": true,
-      "location": "",
-      "source": "SignUpGenius Sign Ups",
       "children": []
     },
     {
