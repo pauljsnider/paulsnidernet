@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:22:28.184559-06:00",
+  "generated_at": "2026-12-04T08:44:22.386899-06:00",
   "local": {
     "title": "Between the Lines Book Group",
     "detail": "Fri, Dec 4 at 12:00 PM \u2022 Westport Branch",
@@ -46,8 +46,8 @@
   "ticker": {
     "ticker": "FTV",
     "name": "Fortive",
-    "value": 68.0,
-    "change_pct": 0.1,
-    "as_of": "2026-12-03"
+    "value": 68.39,
+    "change_pct": 0.57,
+    "as_of": "2026-12-04"
   }
 }
