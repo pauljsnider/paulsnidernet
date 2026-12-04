@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-04T10:21:07.553616-06:00",
+  "generated_at": "2026-12-04T14:08:30.098518-06:00",
   "local": {
-    "title": "Between the Lines Book Group",
-    "detail": "Fri, Dec 4 at 12:00 PM \u2022 Westport Branch",
+    "title": "Movie: 'Adam Sandler's Eight Crazy Nights'",
+    "detail": "Fri, Dec 4 at 2:00 PM \u2022 Central Library",
     "date": "2026-12-04",
     "source": "Kansas City Public Library",
-    "url": "https://kclibrary.org/calendar/between-lines-book-group-25"
+    "url": "https://kclibrary.org/calendar/movie-adam-sandlers-eight-crazy-nights"
   },
   "kc_news": {
     "title": "Kansas City has some wacky and unique holiday rituals. Here's how you can join in",
@@ -46,8 +46,8 @@
   "ticker": {
     "ticker": "FTV",
     "name": "Fortive",
-    "value": 68.44,
-    "change_pct": 0.64,
+    "value": 68.23,
+    "change_pct": 0.34,
     "as_of": "2026-12-04"
   }
 }
