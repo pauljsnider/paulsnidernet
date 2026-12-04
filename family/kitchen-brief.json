@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-03T08:12:57.131777-06:00",
+  "generated_at": "2026-12-03T23:54:07.203544-06:00",
   "local": {
-    "title": "Art Club | Grupo de Arte",
-    "detail": "Thu, Dec 3 at 5:30 PM \u2022 North-East Branch",
-    "date": "2026-12-03",
+    "title": "Between the Lines Book Group",
+    "detail": "Fri, Dec 4 at 12:00 PM \u2022 Westport Branch",
+    "date": "2026-12-04",
     "source": "Kansas City Public Library",
-    "url": "https://kclibrary.org/calendar/art-club-grupo-de-arte-15"
+    "url": "https://kclibrary.org/calendar/between-lines-book-group-25"
   },
   "kc_news": {
     "title": "A Kansas City woman went on a 'Jeopardy!' win streak and drew attention to Kansas anti-trans laws",
@@ -15,18 +15,18 @@
   },
   "ai": [
     {
-      "title": "Children, AI, and chatbots",
+      "title": "Could AI be used to predict pregnancy complications?",
       "detail": "MIT News \u2022 AI & science",
-      "date": "2026-12-01",
+      "date": "2026-12-03",
       "source": "MIT News",
-      "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201"
+      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"
     },
     {
-      "title": "A new form of memory helps robots learn complex skills",
+      "title": "Seeing the future with enterprise AI",
       "detail": "MIT News \u2022 AI & science",
-      "date": "2026-12-01",
+      "date": "2026-12-03",
       "source": "MIT News",
-      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201"
+      "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203"
     }
   ],
   "markets": [
@@ -38,16 +38,16 @@
     },
     {
       "name": "Nasdaq",
-      "value": 24689.01,
-      "change_pct": -0.45,
-      "as_of": "2026-12-02"
+      "value": 24773.02,
+      "change_pct": 0.34,
+      "as_of": "2026-12-03"
     }
   ],
   "ticker": {
     "ticker": "FTV",
     "name": "Fortive",
-    "value": 67.93,
-    "change_pct": 0.44,
-    "as_of": "2026-12-02"
+    "value": 68.0,
+    "change_pct": 0.1,
+    "as_of": "2026-12-03"
   }
 }
