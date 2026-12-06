@@ -3,4 +3,7 @@ Allow: /family/*.ics$
 Disallow: /family/
 Disallow: /JrCurrent/
 Disallow: /WillsGames/
+Disallow: /PacMan/
 Disallow: /private.html
+
+Sitemap: https://paulsnider.net/sitemap.xml
