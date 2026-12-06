@@ -2216,4 +2216,40 @@ SEQUENCE:0
 TRANSP:OPAQUE
 X-IMPORT-TYPE:EMAIL-ANNOUNCEMENT
 END:VEVENT
+BEGIN:VEVENT
+UID:madison-mothers-day-classic-20270507@paulsnider.net
+DTSTAMP:20261206T134207Z
+SUMMARY:Madison Soccer Tournament - Midwest Mother's Day Classic
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+DESCRIPTION:Junior Current U11G spring tournament (Midwest Mother's Day Classic\, May 7-9\, 2027). All-day hold - game times TBD.
+STATUS:CONFIRMED
+SEQUENCE:0
+TRANSP:OPAQUE
+X-IMPORT-TYPE:EMAIL-INVITE
+END:VEVENT
+BEGIN:VEVENT
+UID:madison-mothers-day-classic-20270508@paulsnider.net
+DTSTAMP:20261206T134207Z
+SUMMARY:Madison Soccer Tournament - Midwest Mother's Day Classic
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+DESCRIPTION:Junior Current U11G spring tournament (Midwest Mother's Day Classic\, May 7-9\, 2027). All-day hold - game times TBD.
+STATUS:CONFIRMED
+SEQUENCE:0
+TRANSP:OPAQUE
+X-IMPORT-TYPE:EMAIL-INVITE
+END:VEVENT
+BEGIN:VEVENT
+UID:madison-mothers-day-classic-20270509@paulsnider.net
+DTSTAMP:20261206T134207Z
+SUMMARY:Madison Soccer Tournament - Midwest Mother's Day Classic
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+DESCRIPTION:Junior Current U11G spring tournament (Midwest Mother's Day Classic\, May 7-9\, 2027). All-day hold - game times TBD.
+STATUS:CONFIRMED
+SEQUENCE:0
+TRANSP:OPAQUE
+X-IMPORT-TYPE:EMAIL-INVITE
+END:VEVENT
 END:VCALENDAR
