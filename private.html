@@ -4,78 +4,141 @@
     <meta name="robots" content="noindex, nofollow">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Private Area - Paul Snider</title>
+    <title>Sign In - Paul Snider</title>
     <link rel="icon" href="images/logo.svg" type="image/svg+xml">
     <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
         .private-content {
-            min-height: 60vh;
+            min-height: 70vh;
             display: flex;
             flex-direction: column;
             justify-content: center;
             align-items: center;
             text-align: center;
-            padding: 120px 20px 50px;
+            padding: 120px 20px 60px;
+            background-color: var(--background-alt);
         }
-        
+
+        .private-content .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
         .private-content h1 {
-            font-size: 2.5rem;
-            margin-bottom: 20px;
+            font-size: 2.35rem;
+            margin-bottom: 12px;
             color: var(--secondary-color);
         }
-        
-        .private-content p {
-            max-width: 600px;
-            margin: 0 auto 30px;
-            font-size: 1.1rem;
+
+        .private-subtitle {
+            max-width: 560px;
+            margin: 0 auto 28px;
+            font-size: 1.05rem;
+            color: var(--text-light);
         }
-        
-        .login-form {
+
+        .auth-card {
             background-color: white;
-            border-radius: 10px;
+            border-radius: 12px;
             box-shadow: var(--shadow);
-            padding: 30px;
+            padding: 32px;
             width: 100%;
-            max-width: 400px;
+            max-width: 440px;
+            text-align: left;
         }
-        
-        .form-group {
+
+        .auth-card--wide {
+            max-width: 560px;
+        }
+
+        .auth-loading {
+            text-align: center;
+            color: var(--text-light);
+            padding: 20px 0;
+        }
+
+        .auth-setup-notice {
+            background-color: #fff8e6;
+            border: 1px solid #f0d58c;
+            border-radius: 8px;
+            padding: 14px 16px;
             margin-bottom: 20px;
+            font-size: 0.92rem;
+            color: #6b4e00;
+            line-height: 1.5;
         }
-        
+
+        .auth-setup-notice code {
+            background-color: rgba(0, 0, 0, 0.06);
+            padding: 1px 5px;
+            border-radius: 4px;
+            font-size: 0.88em;
+        }
+
         .form-group label {
             display: block;
             margin-bottom: 8px;
             font-weight: 500;
             text-align: left;
+            color: var(--secondary-color);
         }
-        
+
+        .form-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .full-width-btn {
+            width: 100%;
+            border-radius: 6px;
+        }
+
+        .link-btn {
+            background: none;
+            border: none;
+            color: var(--primary-color);
+            font-size: 0.9rem;
+            cursor: pointer;
+            padding: 4px 0;
+            align-self: flex-end;
+        }
+
+        .link-btn:hover {
+            text-decoration: underline;
+            color: var(--secondary-color);
+        }
+
+        .link-btn:disabled,
+        .btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
         .separator {
             display: flex;
             align-items: center;
             text-align: center;
-            margin: 25px 0;
+            margin: 24px 0;
         }
-        
+
         .separator::before,
         .separator::after {
             content: '';
             flex: 1;
             border-bottom: 1px solid var(--border-color);
         }
-        
+
         .separator span {
-            padding: 0 10px;
+            padding: 0 12px;
             color: var(--text-light);
-            font-size: 0.9rem;
+            font-size: 0.85rem;
+            font-weight: 500;
         }
-        
-        .social-login {
-            margin-bottom: 15px;
-        }
-        
+
         .google-btn {
             display: flex;
             align-items: center;
@@ -84,25 +147,177 @@
             background-color: white;
             color: var(--text-color);
             border: 1px solid var(--border-color);
-            padding: 10px;
-            border-radius: 4px;
+            padding: 11px 16px;
+            border-radius: 6px;
             font-weight: 500;
-            transition: background-color 0.3s ease;
+            transition: background-color 0.2s ease, border-color 0.2s ease;
         }
-        
-        .google-btn:hover {
-            background-color: #f1f1f1;
+
+        .google-btn:hover:not(:disabled) {
+            background-color: #f5f7fa;
+            border-color: #c8d1dc;
+            color: var(--text-color);
         }
-        
+
         .google-btn img {
             width: 18px;
             height: 18px;
             margin-right: 10px;
         }
-        
-        /* Stock Ticker Styles */
-        /* CSS related to stock ticker removed as per user request */
 
+        .auth-message {
+            margin-top: 18px;
+            padding: 12px 14px;
+            border-radius: 6px;
+            font-size: 0.92rem;
+            line-height: 1.45;
+        }
+
+        .auth-message--error {
+            background-color: #fdecea;
+            color: #8a1f17;
+            border: 1px solid #f5c2be;
+        }
+
+        .auth-message--success {
+            background-color: #eaf7ee;
+            color: #1c5c2e;
+            border: 1px solid #b8e2c4;
+        }
+
+        .auth-message--info {
+            background-color: #eef5fc;
+            color: #0b4a7a;
+            border: 1px solid #c5dff5;
+        }
+
+        .account-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 20px;
+        }
+
+        .account-avatar {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--border-color);
+            flex-shrink: 0;
+        }
+
+        .account-avatar-fallback {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            background-color: var(--secondary-color);
+            color: white;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.35rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .account-identity {
+            min-width: 0;
+        }
+
+        .account-identity h2 {
+            font-size: 1.35rem;
+            margin-bottom: 4px;
+            color: var(--secondary-color);
+            word-break: break-word;
+        }
+
+        .account-identity p {
+            margin-bottom: 8px;
+            color: var(--text-light);
+            font-size: 0.95rem;
+            word-break: break-word;
+        }
+
+        .status-badge {
+            display: inline-block;
+            padding: 3px 10px;
+            border-radius: 999px;
+            font-size: 0.78rem;
+            font-weight: 600;
+        }
+
+        .status-badge--verified {
+            background-color: #eaf7ee;
+            color: #1c5c2e;
+        }
+
+        .status-badge--unverified {
+            background-color: #fff4e5;
+            color: #8a5300;
+        }
+
+        .account-details {
+            display: grid;
+            grid-template-columns: 140px 1fr;
+            gap: 12px 16px;
+            margin-bottom: 22px;
+            font-size: 0.95rem;
+        }
+
+        .account-details dt {
+            font-weight: 500;
+            color: var(--text-light);
+        }
+
+        .account-details dd {
+            margin: 0;
+            color: var(--text-color);
+            word-break: break-word;
+        }
+
+        .account-uid {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 0.85rem;
+            color: var(--text-light);
+        }
+
+        .account-note {
+            background-color: var(--background-alt);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 12px 14px;
+            font-size: 0.9rem;
+            color: var(--text-light);
+            margin-bottom: 22px;
+        }
+
+        .account-actions {
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        [hidden] {
+            display: none !important;
+        }
+
+        @media (max-width: 540px) {
+            .auth-card {
+                padding: 24px 20px;
+            }
+
+            .account-details {
+                grid-template-columns: 1fr;
+                gap: 4px;
+            }
+
+            .account-details dt {
+                margin-top: 8px;
+            }
+        }
     </style>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-50WRQKFBNJ"></script>
@@ -110,7 +325,7 @@
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-    
+
       gtag('config', 'G-50WRQKFBNJ');
     </script>
 </head>
@@ -143,34 +358,83 @@
 
     <section class="private-content">
         <div class="container">
-            <h1>Private Area</h1>
-            <p>This area is restricted to authorized users only. Please log in to access private content.</p>
-            
-            <div class="login-form">
-                <form id="loginForm">
+            <h1 id="pageHeading">Sign In</h1>
+            <p id="pageSubtitle" class="private-subtitle">Sign in with your email and password or with Google to view your account details.</p>
+
+            <div id="authLoading" class="auth-card auth-loading">
+                Checking sign-in status...
+            </div>
+
+            <div id="loginCard" class="auth-card" hidden>
+                <div id="authSetupNotice" class="auth-setup-notice" hidden>
+                    <strong>Firebase Auth is not configured yet.</strong>
+                    Update <code>firebase-config.js</code> with your Firebase web app config and enable Email/Password + Google sign-in for <code>paulsnider.net</code>.
+                </div>
+
+                <form id="loginForm" novalidate>
                     <div class="form-group">
-                        <label for="username">Username</label>
-                        <input type="text" id="username" name="username" placeholder="Enter your username" required>
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" required>
                     </div>
                     <div class="form-group">
                         <label for="password">Password</label>
-                        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                        <input type="password" id="password" name="password" autocomplete="current-password" placeholder="Enter your password" required>
                     </div>
-                    <button type="submit" class="btn primary-btn">Log In</button>
+                    <div class="form-actions">
+                        <button type="submit" id="signInBtn" class="btn primary-btn full-width-btn">Sign In</button>
+                        <button type="button" id="resetPasswordBtn" class="link-btn">Forgot password?</button>
+                    </div>
                 </form>
-                
+
                 <div class="separator">
                     <span>OR</span>
                 </div>
-                
-                <div class="social-login">
-                    <button id="googleLoginBtn" class="btn google-btn">
-                        <img src="images/google-logo.svg" alt="Google Logo">
-                        Sign in with Google
-                    </button>
+
+                <button type="button" id="googleLoginBtn" class="btn google-btn">
+                    <img src="images/google-logo.svg" alt="Google Logo">
+                    Sign in with Google
+                </button>
+
+                <div id="loginMessage" class="auth-message" role="status" aria-live="polite" hidden></div>
+            </div>
+
+            <div id="accountCard" class="auth-card auth-card--wide" hidden>
+                <div class="account-header">
+                    <img id="accountAvatarImg" class="account-avatar" alt="" referrerpolicy="no-referrer" hidden>
+                    <div id="accountAvatarFallback" class="account-avatar-fallback" aria-hidden="true">?</div>
+                    <div class="account-identity">
+                        <h2 id="accountName">Signed-in User</h2>
+                        <p id="accountEmail"></p>
+                        <span id="accountVerifiedBadge" class="status-badge status-badge--unverified"></span>
+                    </div>
                 </div>
-                
-                <div id="loginMessage" style="margin-top: 20px; display: none;"></div>
+
+                <dl class="account-details">
+                    <dt>Email</dt>
+                    <dd id="detailEmail"></dd>
+
+                    <dt>Sign-in method</dt>
+                    <dd id="detailProviders"></dd>
+
+                    <dt>User ID</dt>
+                    <dd id="detailUid" class="account-uid"></dd>
+
+                    <dt>Account created</dt>
+                    <dd id="detailCreated"></dd>
+
+                    <dt>Last sign-in</dt>
+                    <dd id="detailLastSignIn"></dd>
+                </dl>
+
+                <p class="account-note">
+                    You are signed in. Site pages and features are not gated by login yet.
+                </p>
+
+                <div class="account-actions">
+                    <button type="button" id="logoutBtn" class="btn secondary-btn">Sign Out</button>
+                </div>
+
+                <div id="accountMessage" class="auth-message" role="status" aria-live="polite" hidden></div>
             </div>
         </div>
     </section>
@@ -179,138 +443,18 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-text">
-                    <p>&copy; 2023 Paul Snider. All Rights Reserved.</p>
+                    <p>&copy; Paul Snider. All Rights Reserved.</p>
                 </div>
                 <div class="social-links">
-                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
-                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
-                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/paulsnider/" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://x.com/snidedogger" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="https://github.com/pauljsnider/paulsnidernet" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fab fa-github"></i></a>
                 </div>
             </div>
         </div>
     </footer>
 
     <script src="script.js"></script>
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            const loginForm = document.getElementById('loginForm');
-            const loginMessage = document.getElementById('loginMessage');
-            const googleLoginBtn = document.getElementById('googleLoginBtn');
-            
-            // Function to show private content after successful login
-            function showPrivateContent(username) {
-                loginMessage.style.display = 'block';
-                loginMessage.style.color = 'green';
-                loginMessage.textContent = 'Login successful! Redirecting...';
-                
-                // Simulate redirect after successful login
-                setTimeout(() => {
-                    // In a real app, this would redirect to the actual private content
-                    const privateContent = document.querySelector('.private-content .container');
-                    privateContent.innerHTML = `
-                        <h1>Welcome, ${username}!</h1>
-                        <p>You have successfully accessed the private area.</p>
-                        <div style="margin-top: 30px;">
-                            <h2>Private Content</h2>
-                            <p>This is where your private content would be displayed.</p>
-                            <p>For security reasons, sensitive information is not shown in this demo.</p>
-                        </div>
-                        <button id="logoutBtn" class="btn secondary-btn" style="margin-top: 30px;">Log Out</button>
-                    `;
-                    
-                    // Add logout functionality
-                    document.getElementById('logoutBtn').addEventListener('click', function() {
-                        window.location.reload();
-                    });
-                }, 1500);
-            }
-            
-            // Regular form login
-            if (loginForm) {
-                loginForm.addEventListener('submit', function(e) {
-                    e.preventDefault();
-                    
-                    const username = document.getElementById('username').value;
-                    const password = document.getElementById('password').value;
-                    
-                    // This is just a demo - in a real application, you would validate credentials on a server
-                    if (username === 'demo' && password === 'password') {
-                        showPrivateContent(username);
-                    } else {
-                        loginMessage.style.display = 'block';
-                        loginMessage.style.color = 'red';
-                        loginMessage.textContent = 'Invalid username or password. Try using "demo" and "password".';
-                    }
-                });
-            }
-            
-            // Google login button
-            if (googleLoginBtn) {
-                googleLoginBtn.addEventListener('click', function(e) {
-                    e.preventDefault();
-                    
-                    // In a real application, this would initiate the Google OAuth flow
-                    // For this demo, we'll simulate a successful Google login
-                    
-                    loginMessage.style.display = 'block';
-                    loginMessage.style.color = 'blue';
-                    loginMessage.textContent = 'Connecting to Google...';
-                    
-                    setTimeout(() => {
-                        // Simulate Google authentication
-                        const googleUser = {
-                            name: 'Google User',
-                            email: 'user@gmail.com',
-                            picture: 'https://lh3.googleusercontent.com/a/default-user'
-                        };
-                        
-                        showPrivateContent(googleUser.name);
-                    }, 1500);
-                });
-            }
-            
-            // Note: Stock ticker functionality has been moved to stock-api.js
-            // The random updates have been replaced with real API integration
-            
-            // In a real application, you would include the Google Sign-In API
-            // This would typically look something like:
-            /*
-            function initGoogleSignIn() {
-                gapi.load('auth2', function() {
-                    gapi.auth2.init({
-                        client_id: 'YOUR_GOOGLE_CLIENT_ID.apps.googleusercontent.com'
-                    }).then(function(auth2) {
-                        // Attach the click handler to the sign-in button
-                        auth2.attachClickHandler(googleLoginBtn, {},
-                            function(googleUser) {
-                                // On successful authentication
-                                var profile = googleUser.getBasicProfile();
-                                var username = profile.getName();
-                                showPrivateContent(username);
-                            },
-                            function(error) {
-                                loginMessage.style.display = 'block';
-                                loginMessage.style.color = 'red';
-                                loginMessage.textContent = 'Google Sign-In Error: ' + error.error;
-                            }
-                        );
-                    });
-                });
-            }
-            
-            // Load the Google Sign-In API
-            function loadGoogleAPI() {
-                const script = document.createElement('script');
-                script.src = 'https://apis.google.com/js/platform.js?onload=initGoogleSignIn';
-                script.async = true;
-                script.defer = true;
-                document.head.appendChild(script);
-            }
-            
-            // Call this function to load the Google API
-            // loadGoogleAPI();
-            */
-        });
-    </script>
+    <script type="module" src="private-auth.js"></script>
 </body>
 </html>
