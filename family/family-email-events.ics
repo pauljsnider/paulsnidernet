@@ -2252,4 +2252,69 @@ SEQUENCE:0
 TRANSP:OPAQUE
 X-IMPORT-TYPE:EMAIL-INVITE
 END:VEVENT
+BEGIN:VEVENT
+UID:avila-soccer-camp-20270607@paulsnider.net
+DTSTAMP:20261206T165702Z
+SUMMARY:Avila Soccer Camp - Will and Max
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+LOCATION:Avila University\, Kansas City\, MO
+DESCRIPTION:Huw Williams Soccer Camps\, Avila University\, Week 1 (Jun 7-11\, 2027)\, full day. Will: U9\, team Vipers FC\, grouped with Vipers FC teammates incl. Jackson. Max: U7\, grouped with Ezra Heisler. $435 per camper. Camp session hours to come from the camp confirmation.
+STATUS:CONFIRMED
+SEQUENCE:0
+TRANSP:OPAQUE
+X-IMPORT-TYPE:MANUAL
+END:VEVENT
+BEGIN:VEVENT
+UID:avila-soccer-camp-20270608@paulsnider.net
+DTSTAMP:20261206T165702Z
+SUMMARY:Avila Soccer Camp - Will and Max
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+LOCATION:Avila University\, Kansas City\, MO
+DESCRIPTION:Huw Williams Soccer Camps\, Avila University\, Week 1 (Jun 7-11\, 2027)\, full day. Will: U9\, team Vipers FC\, grouped with Vipers FC teammates incl. Jackson. Max: U7\, grouped with Ezra Heisler. $435 per camper. Camp session hours to come from the camp confirmation.
+STATUS:CONFIRMED
+SEQUENCE:0
+TRANSP:OPAQUE
+X-IMPORT-TYPE:MANUAL
+END:VEVENT
+BEGIN:VEVENT
+UID:avila-soccer-camp-20270609@paulsnider.net
+DTSTAMP:20261206T165702Z
+SUMMARY:Avila Soccer Camp - Will and Max
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+LOCATION:Avila University\, Kansas City\, MO
+DESCRIPTION:Huw Williams Soccer Camps\, Avila University\, Week 1 (Jun 7-11\, 2027)\, full day. Will: U9\, team Vipers FC\, grouped with Vipers FC teammates incl. Jackson. Max: U7\, grouped with Ezra Heisler. $435 per camper. Camp session hours to come from the camp confirmation.
+STATUS:CONFIRMED
+SEQUENCE:0
+TRANSP:OPAQUE
+X-IMPORT-TYPE:MANUAL
+END:VEVENT
+BEGIN:VEVENT
+UID:avila-soccer-camp-20270610@paulsnider.net
+DTSTAMP:20261206T165702Z
+SUMMARY:Avila Soccer Camp - Will and Max
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+LOCATION:Avila University\, Kansas City\, MO
+DESCRIPTION:Huw Williams Soccer Camps\, Avila University\, Week 1 (Jun 7-11\, 2027)\, full day. Will: U9\, team Vipers FC\, grouped with Vipers FC teammates incl. Jackson. Max: U7\, grouped with Ezra Heisler. $435 per camper. Camp session hours to come from the camp confirmation.
+STATUS:CONFIRMED
+SEQUENCE:0
+TRANSP:OPAQUE
+X-IMPORT-TYPE:MANUAL
+END:VEVENT
+BEGIN:VEVENT
+UID:avila-soccer-camp-20270611@paulsnider.net
+DTSTAMP:20261206T165702Z
+SUMMARY:Avila Soccer Camp - Will and Max
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+LOCATION:Avila University\, Kansas City\, MO
+DESCRIPTION:Huw Williams Soccer Camps\, Avila University\, Week 1 (Jun 7-11\, 2027)\, full day. Will: U9\, team Vipers FC\, grouped with Vipers FC teammates incl. Jackson. Max: U7\, grouped with Ezra Heisler. $435 per camper. Camp session hours to come from the camp confirmation.
+STATUS:CONFIRMED
+SEQUENCE:0
+TRANSP:OPAQUE
+X-IMPORT-TYPE:MANUAL
+END:VEVENT
 END:VCALENDAR
