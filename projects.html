@@ -1,488 +1,501 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projects - Paul Snider</title>
-  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="styles.css">
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-50WRQKFBNJ"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-  
-    gtag('config', 'G-50WRQKFBNJ');
-  </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Paul Snider</title>
+    <meta name="description" content="Family projects built and operated with AI SDLC and software factories: allplays.ai and allcamps.ai.">
+    <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-50WRQKFBNJ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-50WRQKFBNJ');
+    </script>
+    <style>
+        .projects-showcase {
+            min-height: calc(100vh - 110px);
+            padding: 136px 0 96px;
+            background:
+                radial-gradient(circle at 12% 18%, rgba(0, 160, 233, 0.08), transparent 42%),
+                radial-gradient(circle at 88% 14%, rgba(0, 86, 179, 0.07), transparent 45%),
+                linear-gradient(180deg, #f5f8fc 0%, #f8f9fa 55%, #ffffff 100%);
+        }
+
+        .projects-hero {
+            max-width: 740px;
+            margin: 0 auto 56px;
+            text-align: center;
+        }
+
+        .projects-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 14px;
+            margin-bottom: 18px;
+            border-radius: 999px;
+            background-color: rgba(0, 86, 179, 0.08);
+            border: 1px solid rgba(0, 86, 179, 0.16);
+            color: var(--primary-color);
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.76rem;
+            font-weight: 600;
+            letter-spacing: 0.09em;
+            text-transform: uppercase;
+        }
+
+        .projects-hero h1 {
+            font-size: clamp(2.25rem, 4vw, 3rem);
+            color: var(--secondary-color);
+            margin-bottom: 16px;
+            letter-spacing: -0.02em;
+        }
+
+        .projects-lead {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            color: var(--text-light);
+            margin: 0 auto;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 32px;
+            max-width: 1040px;
+            margin: 0 auto;
+        }
+
+        .factory-card {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            background-color: var(--background-color);
+            border: 1px solid rgba(0, 51, 102, 0.1);
+            border-radius: 16px;
+            padding: 36px 34px 32px;
+            box-shadow: 0 10px 30px rgba(0, 51, 102, 0.06);
+            overflow: hidden;
+            transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+            animation: cardReveal 0.55s ease both;
+        }
+
+        .factory-card:nth-child(2) {
+            animation-delay: 0.1s;
+        }
+
+        .factory-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+        }
+
+        .factory-card--camps::before {
+            background: linear-gradient(90deg, var(--secondary-color), #0d9488);
+        }
+
+        .factory-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 44px rgba(0, 51, 102, 0.12);
+            border-color: rgba(0, 86, 179, 0.28);
+        }
+
+        .factory-card-top {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 16px;
+            margin-bottom: 22px;
+        }
+
+        .factory-card-identity {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .factory-card-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ffffff;
+            font-size: 1.35rem;
+            flex-shrink: 0;
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            box-shadow: 0 8px 18px rgba(0, 86, 179, 0.22);
+        }
+
+        .factory-card--camps .factory-card-icon {
+            background: linear-gradient(135deg, var(--secondary-color), #0d9488);
+            box-shadow: 0 8px 18px rgba(13, 148, 136, 0.22);
+        }
+
+        .factory-card-title-group h2 {
+            font-size: 1.55rem;
+            color: var(--secondary-color);
+            margin: 0 0 4px 0;
+            letter-spacing: -0.015em;
+        }
+
+        .factory-card-subtitle {
+            font-size: 0.92rem;
+            font-weight: 500;
+            color: var(--text-light);
+            margin: 0;
+        }
+
+        .status-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 5px 11px;
+            border-radius: 999px;
+            background-color: #ecfdf5;
+            border: 1px solid #a7f3d0;
+            color: #065f46;
+            font-size: 0.78rem;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        .status-pill::before {
+            content: '';
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background-color: #10b981;
+        }
+
+        .factory-card-summary {
+            font-size: 1rem;
+            line-height: 1.68;
+            color: var(--text-color);
+            margin-bottom: 22px;
+        }
+
+        .factory-highlights {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin: 0 0 26px 0;
+            padding: 0;
+        }
+
+        .factory-highlights li {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 0.93rem;
+            line-height: 1.5;
+            color: var(--text-light);
+        }
+
+        .factory-highlights i {
+            color: var(--primary-color);
+            margin-top: 4px;
+            font-size: 0.82rem;
+            flex-shrink: 0;
+        }
+
+        .factory-card--camps .factory-highlights i {
+            color: #0d9488;
+        }
+
+        .factory-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: auto;
+            margin-bottom: 26px;
+        }
+
+        .factory-tag {
+            padding: 5px 12px;
+            border-radius: 999px;
+            background-color: var(--background-alt);
+            border: 1px solid var(--border-color);
+            color: var(--secondary-color);
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        .factory-card-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            padding-top: 20px;
+            border-top: 1px solid #edf2f7;
+        }
+
+        .factory-domain {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--text-light);
+        }
+
+        .factory-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 11px 22px;
+            border-radius: 999px;
+            background-color: var(--primary-color);
+            color: #ffffff;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .factory-cta i {
+            font-size: 0.85rem;
+            transition: transform 0.25s ease;
+        }
+
+        .factory-cta:hover {
+            background-color: var(--secondary-color);
+            color: #ffffff;
+            box-shadow: 0 8px 18px rgba(0, 51, 102, 0.22);
+        }
+
+        .factory-cta:hover i {
+            transform: translateX(3px);
+        }
+
+        .factory-cta:focus-visible {
+            outline: 3px solid var(--accent-color);
+            outline-offset: 3px;
+        }
+
+        @keyframes cardReveal {
+            from {
+                opacity: 0;
+                transform: translateY(16px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 860px) {
+            .projects-showcase {
+                padding: 118px 0 72px;
+            }
+
+            .projects-hero {
+                margin-bottom: 40px;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+
+            .factory-card {
+                padding: 28px 24px 26px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .factory-card-top {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .factory-card-footer {
+                flex-direction: column;
+                align-items: stretch;
+                text-align: center;
+            }
+
+            .factory-cta {
+                justify-content: center;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .factory-card,
+            .factory-cta,
+            .factory-cta i {
+                animation: none;
+                transition: none;
+            }
+        }
+    </style>
 </head>
 <body>
-  <header>
-    <div class="container">
-      <nav>
-        <div class="logo">Paul Snider, CTO</div>
-        <ul class="nav-links">
-          <li><a href="index.html#home">Home</a></li>
-          <li><a href="index.html#about">About</a></li>
-          <li><a href="index.html#skills">Skills</a></li>
-          <li><a href="index.html#public-speaking">Public Speaking</a></li>
-          <li><a href="index.html#featured-talks">Featured Talks</a></li>
-          <li><a href="index.html#experience">Experience</a></li>
-          <li><a href="index.html#contact">Contact</a></li>
-          <li><a href="projects.html" class="active">Projects</a></li>
-          <li><a href="library.html">Library</a></li>
-          <li><a href="blog.html">Blog</a></li>
-        </ul>
-        <div class="hamburger">
-          <span></span>
-          <span></span>
-          <span></span>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Paul Snider, CTO</div>
+                <ul class="nav-links">
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#skills">Skills</a></li>
+                    <li><a href="index.html#public-speaking">Public Speaking</a></li>
+                    <li><a href="index.html#featured-talks">Featured Talks</a></li>
+                    <li><a href="index.html#experience">Experience</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                    <li><a href="projects.html" class="active">Projects</a></li>
+                    <li><a href="library.html">Library</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
         </div>
-      </nav>
-    </div>
-  </header>
+    </header>
 
-  <main>
-    <section id="projects" class="section-divider">
-      <div class="container">
-        <h2 class="section-title" style="margin-bottom: 40px; border-bottom: 2px solid #ddd; padding-bottom: 10px;">Projects</h2>
-        
-        <!-- Featured Projects -->
-        <div class="featured-projects">
-          <div class="project-grid">
+    <main>
+        <section id="projects" class="projects-showcase" aria-labelledby="projects-heading">
+            <div class="container">
+                <div class="projects-hero">
+                    <span class="projects-eyebrow">
+                        <i class="fas fa-industry" aria-hidden="true"></i>
+                        Family Projects &middot; AI SDLC &amp; Software Factories
+                    </span>
+                    <h1 id="projects-heading">Projects</h1>
+                    <p class="projects-lead">
+                        Production web apps built with our family to solve everyday needs—designed, implemented, tested, and shipped through an AI-native SDLC and autonomous software factory workflows.
+                    </p>
+                </div>
 
-            <!-- AllPlays - Sports Team Management -->
-            <div class="project-card featured">
-              <div class="project-header">
-                <div class="project-icon">
-                  <i class="fas fa-trophy"></i>
+                <div class="projects-grid">
+                    <article class="factory-card factory-card--plays">
+                        <div class="factory-card-top">
+                            <div class="factory-card-identity">
+                                <div class="factory-card-icon" aria-hidden="true">
+                                    <i class="fas fa-trophy"></i>
+                                </div>
+                                <div class="factory-card-title-group">
+                                    <h2>allplays.ai</h2>
+                                    <p class="factory-card-subtitle">Youth Sports Team Platform</p>
+                                </div>
+                            </div>
+                            <span class="status-pill">Live</span>
+                        </div>
+
+                        <p class="factory-card-summary">
+                            A youth sports platform built around our family's seasons—bringing live sideline stat tracking, practice planning, drill libraries, AI coaching support, rosters, and match recaps into one unified app.
+                        </p>
+
+                        <ul class="factory-highlights">
+                            <li>
+                                <i class="fas fa-check-circle" aria-hidden="true"></i>
+                                <span>Live game stat tracking, automated match reports, and parent updates</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle" aria-hidden="true"></i>
+                                <span>Practice command center with community drills and AI coaching assistance</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle" aria-hidden="true"></i>
+                                <span>Operated with an AI software factory: agentic issue-to-PR workflows, regression gates, and continuous delivery</span>
+                            </li>
+                        </ul>
+
+                        <div class="factory-tags">
+                            <span class="factory-tag">Family Project</span>
+                            <span class="factory-tag">AI SDLC</span>
+                            <span class="factory-tag">Software Factory</span>
+                        </div>
+
+                        <div class="factory-card-footer">
+                            <span class="factory-domain">allplays.ai</span>
+                            <a href="https://allplays.ai" target="_blank" rel="noopener noreferrer" class="factory-cta">
+                                Visit allplays.ai
+                                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="factory-card factory-card--camps">
+                        <div class="factory-card-top">
+                            <div class="factory-card-identity">
+                                <div class="factory-card-icon" aria-hidden="true">
+                                    <i class="fas fa-campground"></i>
+                                </div>
+                                <div class="factory-card-title-group">
+                                    <h2>allcamps.ai</h2>
+                                    <p class="factory-card-subtitle">Family Camp Planning Platform</p>
+                                </div>
+                            </div>
+                            <span class="status-pill">Live</span>
+                        </div>
+
+                        <p class="factory-card-summary">
+                            A summer camp discovery and planning app created with our family—making it easy for parents to map kids' camp weeks, share plans across friend groups, coordinate rideshares, and export schedules.
+                        </p>
+
+                        <ul class="factory-highlights">
+                            <li>
+                                <i class="fas fa-check-circle" aria-hidden="true"></i>
+                                <span>Multi-child summer schedule organization with one-click iCal calendar exports</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle" aria-hidden="true"></i>
+                                <span>Friend groups, shared camp intents, and parent rideshare coordination</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle" aria-hidden="true"></i>
+                                <span>Built through spec-driven AI SDLC pipelines with automated unit and Playwright verification</span>
+                            </li>
+                        </ul>
+
+                        <div class="factory-tags">
+                            <span class="factory-tag">Family Project</span>
+                            <span class="factory-tag">AI SDLC</span>
+                            <span class="factory-tag">Software Factory</span>
+                        </div>
+
+                        <div class="factory-card-footer">
+                            <span class="factory-domain">allcamps.ai</span>
+                            <a href="https://allcamps.ai" target="_blank" rel="noopener noreferrer" class="factory-cta">
+                                Visit allcamps.ai
+                                <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
                 </div>
-                <div class="project-meta">
-                  <h3>AllPlays - Sports Team Management</h3>
-                </div>
-              </div>
-              <p class="project-description">
-                A static HTML + JavaScript sports team management and stat tracking application powered by Firebase. Features live stat tracking, roster management, game scheduling, AI-generated match summaries, and email recaps. Basketball tracker built with GPT-5.2 and Codex.
-              </p>
-              <div class="project-tech">
-                <span class="tech-tag">HTML5</span>
-                <span class="tech-tag">JavaScript</span>
-                <span class="tech-tag">Firebase</span>
-                <span class="tech-tag">Tailwind CSS</span>
-                <span class="tech-tag">GPT-5.2</span>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/pauljsnider/allplays" target="_blank" class="project-link">
-                  <i class="fab fa-github"></i> View Code
-                </a>
-                <a href="https://allplays.ai" target="_blank" class="project-link primary">
-                  <i class="fas fa-external-link-alt"></i> Live Site
-                </a>
-              </div>
             </div>
+        </section>
+    </main>
 
-            <!-- Personal Website -->
-            <div class="project-card featured">
-              <div class="project-header">
-                <div class="project-icon">
-                  <i class="fas fa-globe"></i>
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; Paul Snider. All Rights Reserved.</p>
                 </div>
-                <div class="project-meta">
-                  <h3>Personal Website & Portfolio</h3>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/paulsnider/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+                    <a href="https://x.com/snidedogger" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="X (Twitter)"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                    <a href="https://github.com/pauljsnider/paulsnidernet" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
                 </div>
-              </div>
-              <p class="project-description">
-                A comprehensive personal website built with modern web technologies, featuring a blog system and project showcase. Built with AI assistance from multiple tools.
-              </p>
-              <div class="project-tech">
-                <span class="tech-tag">HTML5</span>
-                <span class="tech-tag">CSS3</span>
-                <span class="tech-tag">JavaScript</span>
-                <span class="tech-tag">GitHub Pages</span>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/pauljsnider/paulsnidernet" target="_blank" class="project-link">
-                  <i class="fab fa-github"></i> View Code
-                </a>
-                <a href="https://paulsnider.net" target="_blank" class="project-link primary">
-                  <i class="fas fa-external-link-alt"></i> Live Site
-                </a>
-              </div>
             </div>
-
-
-
-
-
-
-
-
-            <!-- ChatGPT Admin App -->
-            <div class="project-card featured">
-              <div class="project-header">
-                <div class="project-icon">
-                  <i class="fas fa-comments"></i>
-                </div>
-                <div class="project-meta">
-                  <h3>ChatGPT Admin App</h3>
-                </div>
-              </div>
-              <p class="project-description">
-                A custom ChatGPT app built on OpenAI's new Apps platform (released November 2024). Demonstrates the capabilities of the ChatGPT Apps framework with custom functionality and API integrations. Early exploration of the newly launched platform.
-              </p>
-              <div class="project-tech">
-                <span class="tech-tag">ChatGPT Apps</span>
-                <span class="tech-tag">OpenAI Platform</span>
-                <span class="tech-tag">API Integration</span>
-                <span class="tech-tag">POC</span>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/pauljsnider/chatgpt-app-poc" target="_blank" class="project-link">
-                  <i class="fab fa-github"></i> View Code
-                </a>
-              </div>
-            </div>
-
-
-
-
-
-            <!-- AI Config Guide -->
-            <div class="project-card">
-              <div class="project-header">
-                <div class="project-icon">
-                  <i class="fas fa-robot"></i>
-                </div>
-                <div class="project-meta">
-                  <h3>AI Configuration Guide</h3>
-                </div>
-              </div>
-              <p class="project-description">
-                Comprehensive guide for configuring AI development tools and integrations. Documentation and best practices for setting up AI-powered development workflows.
-              </p>
-              <div class="project-tech">
-                <span class="tech-tag">Documentation</span>
-                <span class="tech-tag">AI Tools</span>
-                <span class="tech-tag">Best Practices</span>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/pauljsnider/ai-config-guide" target="_blank" class="project-link">
-                  <i class="fab fa-github"></i> View Code
-                </a>
-              </div>
-            </div>
-
-          </div>
         </div>
+    </footer>
 
-        <!-- AI IDE Experiments -->
-        <div class="experiments-section">
-          <h3 class="section-subtitle">AI IDE Experiments</h3>
-          <p class="section-description">
-            Comparative evaluation of AI-powered development tools through identical Pac-Man game creation tasks. Each implementation used the same prompt: "Create a simple pacman game that will run in a browser within this folder."
-          </p>
-          
-          <div class="experiment-date">
-            <i class="fas fa-calendar"></i> Conducted: October 2024
-          </div>
-
-          <div class="experiments-grid">
-            <div class="experiment-card">
-              <div class="experiment-header">
-                <h4>GitHub Copilot</h4>
-                <span class="experiment-model">GPT-4.1 in VS Code</span>
-              </div>
-              <a href="PacMan/GHC/index.html" class="experiment-link">
-                <i class="fas fa-play"></i> Play Game
-              </a>
-            </div>
-
-            <div class="experiment-card">
-              <div class="experiment-header">
-                <h4>Amazon Q Developer</h4>
-                <span class="experiment-model">AWS Model in VS Code</span>
-              </div>
-              <a href="PacMan/Q/index.html" class="experiment-link">
-                <i class="fas fa-play"></i> Play Game
-              </a>
-            </div>
-
-            <div class="experiment-card">
-              <div class="experiment-header">
-                <h4>Windsurf - Claude</h4>
-                <span class="experiment-model">Claude 3.7</span>
-              </div>
-              <a href="PacMan/Windsurf - Claude 3_7/index.html" class="experiment-link">
-                <i class="fas fa-play"></i> Play Game
-              </a>
-            </div>
-
-            <div class="experiment-card">
-              <div class="experiment-header">
-                <h4>Windsurf - GPT</h4>
-                <span class="experiment-model">GPT-4o</span>
-              </div>
-              <a href="PacMan/Windsurf - GPT 4o/index.html" class="experiment-link">
-                <i class="fas fa-play"></i> Play Game
-              </a>
-            </div>
-
-            <div class="experiment-card">
-              <div class="experiment-header">
-                <h4>Windsurf - Gemini</h4>
-                <span class="experiment-model">Gemini 2.5 Pro</span>
-              </div>
-              <a href="PacMan/Windsurf - Gemini 2_5 Pro/index.html" class="experiment-link">
-                <i class="fas fa-play"></i> Play Game
-              </a>
-            </div>
-
-            <div class="experiment-card">
-              <div class="experiment-header">
-                <h4>Windsurf - Grok</h4>
-                <span class="experiment-model">Grok 3</span>
-              </div>
-              <a href="PacMan/Windsurf - Grok/index.html" class="experiment-link">
-                <i class="fas fa-play"></i> Play Game
-              </a>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <style>
-      .project-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-        gap: 30px;
-        margin-bottom: 60px;
-      }
-
-      .project-card {
-        background: var(--background-color);
-        border: 1px solid var(--border-color);
-        border-radius: 12px;
-        padding: 30px;
-        box-shadow: var(--shadow);
-        transition: all 0.3s ease;
-        position: relative;
-        overflow: hidden;
-      }
-
-      .project-card:hover {
-        transform: translateY(-5px);
-        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
-        border-color: var(--accent-color);
-      }
-
-      .project-card.featured {
-        border-left: 4px solid var(--primary-color);
-      }
-
-      .project-header {
-        display: flex;
-        align-items: flex-start;
-        gap: 15px;
-        margin-bottom: 15px;
-      }
-
-      .project-icon {
-        background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
-        color: white;
-        width: 50px;
-        height: 50px;
-        border-radius: 12px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        font-size: 1.2rem;
-        flex-shrink: 0;
-      }
-
-      .project-meta h3 {
-        margin: 0 0 5px 0;
-        color: var(--secondary-color);
-        font-size: 1.3rem;
-        font-weight: 600;
-      }
-
-      .project-date {
-        color: var(--text-light);
-        font-size: 0.9rem;
-        font-weight: 500;
-      }
-
-      .project-description {
-        color: var(--text-color);
-        line-height: 1.6;
-        margin-bottom: 20px;
-      }
-
-      .project-tech {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 8px;
-        margin-bottom: 25px;
-      }
-
-      .tech-tag {
-        background: var(--background-alt);
-        color: var(--text-color);
-        padding: 4px 12px;
-        border-radius: 20px;
-        font-size: 0.8rem;
-        font-weight: 500;
-        border: 1px solid var(--border-color);
-      }
-
-      .project-links {
-        display: flex;
-        gap: 12px;
-        flex-wrap: wrap;
-      }
-
-      .project-link {
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        padding: 10px 20px;
-        border-radius: 25px;
-        text-decoration: none;
-        font-weight: 500;
-        font-size: 0.9rem;
-        transition: all 0.3s ease;
-        border: 2px solid var(--border-color);
-        color: var(--text-color);
-      }
-
-      .project-link:hover {
-        transform: translateY(-2px);
-        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
-      }
-
-      .project-link.primary {
-        background: var(--primary-color);
-        color: white;
-        border-color: var(--primary-color);
-      }
-
-      .project-link.primary:hover {
-        background: var(--accent-color);
-        border-color: var(--accent-color);
-      }
-
-      .experiments-section {
-        margin-top: 80px;
-        padding-top: 40px;
-        border-top: 2px solid var(--border-color);
-      }
-
-      .section-subtitle {
-        color: var(--secondary-color);
-        font-size: 1.8rem;
-        margin-bottom: 15px;
-        font-weight: 600;
-      }
-
-      .section-description {
-        color: var(--text-color);
-        line-height: 1.6;
-        margin-bottom: 20px;
-        font-size: 1.1rem;
-      }
-
-      .experiment-date {
-        color: var(--text-light);
-        font-size: 0.9rem;
-        margin-bottom: 30px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-
-      .experiments-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-        gap: 20px;
-      }
-
-      .experiment-card {
-        background: var(--background-alt);
-        border: 1px solid var(--border-color);
-        border-radius: 8px;
-        padding: 20px;
-        text-align: center;
-        transition: all 0.3s ease;
-      }
-
-      .experiment-card:hover {
-        transform: translateY(-3px);
-        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
-      }
-
-      .experiment-header h4 {
-        color: var(--secondary-color);
-        margin: 0 0 8px 0;
-        font-size: 1.1rem;
-      }
-
-      .experiment-model {
-        color: var(--text-light);
-        font-size: 0.85rem;
-        display: block;
-        margin-bottom: 15px;
-      }
-
-      .experiment-link {
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        background: var(--primary-color);
-        color: white;
-        padding: 8px 16px;
-        border-radius: 20px;
-        text-decoration: none;
-        font-size: 0.9rem;
-        font-weight: 500;
-        transition: all 0.3s ease;
-      }
-
-      .experiment-link:hover {
-        background: var(--accent-color);
-        transform: scale(1.05);
-      }
-
-      @media (max-width: 768px) {
-        .project-grid {
-          grid-template-columns: 1fr;
-          gap: 20px;
-        }
-        
-        .project-card {
-          padding: 20px;
-        }
-        
-        .experiments-grid {
-          grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-          gap: 15px;
-        }
-      }
-    </style>
-  </main>
-
-  <footer>
-    <div class="container">
-      <p>&copy; 2025 Paul Snider. All rights reserved.</p>
-      <div class="social-links">
-        <a href="https://www.linkedin.com/in/paulsnider" target="_blank"><i class="fab fa-linkedin"></i></a>
-        <a href="https://twitter.com/psnider" target="_blank"><i class="fab fa-twitter"></i></a>
-        <a href="https://github.com/pauljsnider" target="_blank"><i class="fab fa-github"></i></a>
-      </div>
-    </div>
-  </footer>
-  <script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
