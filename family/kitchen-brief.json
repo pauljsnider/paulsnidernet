@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:11:40.882584-06:00",
+  "generated_at": "2026-12-07T11:57:50.328986-06:00",
   "local": {
     "title": "Teen Dungeons and Dragons",
     "detail": "Mon, Dec 7 at 5:30 PM \u2022 Trails West Branch",
@@ -15,18 +15,18 @@
   },
   "ai": [
     {
+      "title": "What does it mean to be a scientist in a world with AI?",
+      "detail": "MIT News \u2022 AI & science",
+      "date": "2026-12-07",
+      "source": "MIT News",
+      "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207"
+    },
+    {
       "title": "Could AI be used to predict pregnancy complications?",
       "detail": "MIT News \u2022 AI & science",
       "date": "2026-12-03",
       "source": "MIT News",
       "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"
-    },
-    {
-      "title": "Seeing the future with enterprise AI",
-      "detail": "MIT News \u2022 AI & science",
-      "date": "2026-12-03",
-      "source": "MIT News",
-      "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203"
     }
   ],
   "markets": [
@@ -46,8 +46,8 @@
   "ticker": {
     "ticker": "FTV",
     "name": "Fortive",
-    "value": 68.43,
-    "change_pct": 0.63,
-    "as_of": "2026-12-04"
+    "value": 67.21,
+    "change_pct": -1.78,
+    "as_of": "2026-12-07"
   }
 }
