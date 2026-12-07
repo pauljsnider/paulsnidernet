@@ -1,27 +1,7 @@
 {
-  "generated_at": "2026-12-06T23:23:14.265048-06:00",
+  "generated_at": "2026-12-07T11:57:28.948441-06:00",
   "timezone": "America/Chicago",
   "events": [
-    {
-      "summary": "Saint Nicholas Day",
-      "start": "2026-12-06",
-      "end": "2026-12-07",
-      "all_day": true,
-      "location": "",
-      "source": "Family Email Events",
-      "children": []
-    },
-    {
-      "summary": "Will Soccer: Vipers FC U8B @ OPSC Pre Acad U9",
-      "start": "2026-12-06T17:15:00-06:00",
-      "end": "2026-12-06T18:15:00-06:00",
-      "all_day": false,
-      "location": "",
-      "source": "Will Soccer - Vipers FC U8B",
-      "children": [
-        "Will"
-      ]
-    },
     {
       "summary": "DAY 3",
       "start": "2026-12-07",
