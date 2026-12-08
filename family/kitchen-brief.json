@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T20:57:17.269577-06:00",
+  "generated_at": "2026-12-07T23:58:56.611096-06:00",
   "local": {
     "title": "Baby Storytime",
     "detail": "Tue, Dec 8 at 9:30 AM \u2022 Plaza Branch",
@@ -7,12 +7,7 @@
     "source": "Kansas City Public Library",
     "url": "https://kclibrary.org/calendar/baby-storytime-128"
   },
-  "kc_news": {
-    "title": "Point & Flat BBQ, a popular Kansas City food truck, opening Lenexa restaurant: 'Time to graduate'",
-    "detail": "KCUR \u2022 KC arts & life",
-    "source": "KCUR",
-    "url": "https://www.kcur.org/arts-life/2026-12-06/point-flat-bbq-kansas-city-lenexa-restaurant"
-  },
+  "kc_news": null,
   "ai": [
     {
       "title": "What does it mean to be a scientist in a world with AI?",
@@ -32,15 +27,15 @@
   "markets": [
     {
       "name": "S&P 500",
-      "value": 7405.98,
-      "change_pct": 0.06,
-      "as_of": "2026-12-03"
+      "value": 7222.54,
+      "change_pct": -1.02,
+      "as_of": "2026-12-07"
     },
     {
       "name": "Nasdaq",
-      "value": 24186.78,
-      "change_pct": -2.37,
-      "as_of": "2026-12-04"
+      "value": 23826.04,
+      "change_pct": -1.49,
+      "as_of": "2026-12-07"
     }
   ],
   "ticker": {
