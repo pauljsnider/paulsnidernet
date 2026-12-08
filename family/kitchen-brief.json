@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:43:17.461574-06:00",
+  "generated_at": "2026-12-08T12:17:02.866522-06:00",
   "local": {
     "title": "Craft Circle",
     "detail": "Tue, Dec 8 at 6:00 PM \u2022 North-East Branch",
@@ -41,8 +41,8 @@
   "ticker": {
     "ticker": "FTV",
     "name": "Fortive",
-    "value": 66.81,
-    "change_pct": -0.88,
+    "value": 66.68,
+    "change_pct": -1.08,
     "as_of": "2026-12-08"
   }
 }
