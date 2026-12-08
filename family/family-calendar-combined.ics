@@ -4,7 +4,7 @@ PRODID:-//Snider Family//Combined Calendar//EN
 X-WR-CALDESC:Combined calendar with all Snider family events
 X-WR-CALNAME:Snider Family Calendar - Combined
 X-COMBINE-MODE:production
-X-COMBINE-TIMESTAMP:2026-12-08T00:15:54.633757+00:00
+X-COMBINE-TIMESTAMP:2026-12-08T00:43:08.149505+00:00
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VTIMEZONE
 TZID:America/Chicago
@@ -2636,6 +2636,23 @@ LOCATION:Microsoft Teams Meeting
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-IMPORT-TYPE:EMAIL-INVITE
+X-SOURCE-CALENDAR:Family Email Events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Creative Planning Review Meeting
+DTSTART;TZID=America/Chicago:20261218T100000
+DTEND;TZID=America/Chicago:20261218T110000
+DTSTAMP:20261208T003300Z
+UID:creative-planning-review-20261218@paulsnider.net
+SEQUENCE:0
+DESCRIPTION:Yearly review meeting with Justin Cole (CPPWM Review Meeting\,
+  booked through his calendar link). Zoom or in person at the Overland Park
+  office.
+LOCATION:Creative Planning\, 5454 W 110th St\, Overland Park\, KS (or Zoom
+ )
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-IMPORT-TYPE:MANUAL
 X-SOURCE-CALENDAR:Family Email Events
 END:VEVENT
 BEGIN:VEVENT

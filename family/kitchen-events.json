@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:15:54.708393-06:00",
+  "generated_at": "2026-12-07T18:43:08.255586-06:00",
   "timezone": "America/Chicago",
   "events": [
     {
@@ -578,6 +578,15 @@
       "children": [
         "Max"
       ]
+    },
+    {
+      "summary": "Creative Planning Review Meeting",
+      "start": "2026-12-18T10:00:00-06:00",
+      "end": "2026-12-18T11:00:00-06:00",
+      "all_day": false,
+      "location": "Creative Planning, 5454 W 110th St, Overland Park, KS (or Zoom)",
+      "source": "Family Email Events",
+      "children": []
     },
     {
       "summary": "Jingle Bell Assembly",
