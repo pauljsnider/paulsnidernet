@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-08T08:17:17.183939-06:00",
+  "generated_at": "2026-12-08T11:43:17.461574-06:00",
   "local": {
-    "title": "Baby Storytime",
-    "detail": "Tue, Dec 8 at 9:30 AM \u2022 Plaza Branch",
+    "title": "Craft Circle",
+    "detail": "Tue, Dec 8 at 6:00 PM \u2022 North-East Branch",
     "date": "2026-12-08",
     "source": "Kansas City Public Library",
-    "url": "https://kclibrary.org/calendar/baby-storytime-128"
+    "url": "https://kclibrary.org/calendar/craft-circle-1"
   },
   "kc_news": null,
   "ai": [
@@ -41,8 +41,8 @@
   "ticker": {
     "ticker": "FTV",
     "name": "Fortive",
-    "value": 67.41,
-    "change_pct": -1.49,
-    "as_of": "2026-12-07"
+    "value": 66.81,
+    "change_pct": -0.88,
+    "as_of": "2026-12-08"
   }
 }
