@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T13:45:01.920374-06:00",
+  "generated_at": "2026-12-09T14:51:27.526681-06:00",
   "local": {
     "title": "Movie: 'Eyes Wide Shut'",
     "detail": "Wed, Dec 9 at 2:00 PM \u2022 Central Library",
@@ -46,8 +46,8 @@
   "ticker": {
     "ticker": "FTV",
     "name": "Fortive",
-    "value": 66.36,
-    "change_pct": 0.2,
+    "value": 66.75,
+    "change_pct": 0.79,
     "as_of": "2026-12-09"
   }
 }
