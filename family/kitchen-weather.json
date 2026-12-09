@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-08T12:17:02.721861-06:00",
+  "generated_at": "2026-12-08T19:17:17.496583-06:00",
   "location": "Leawood, KS",
   "current": {
-    "temperature_f": 43,
-    "feels_like_f": 36,
+    "temperature_f": 39,
+    "feels_like_f": 33,
     "condition": "Clear"
   },
   "today": {
     "date": "2026-12-08",
-    "high_f": 46,
+    "high_f": 51,
     "low_f": 26,
     "condition": "Clear",
     "precipitation_chance": 0
@@ -16,17 +16,17 @@
   "forecast": [
     {
       "date": "2026-12-09",
-      "high_f": 50,
-      "low_f": 32,
+      "high_f": 51,
+      "low_f": 31,
       "condition": "Overcast",
-      "precipitation_chance": 21
+      "precipitation_chance": 4
     },
     {
       "date": "2026-12-10",
       "high_f": 48,
-      "low_f": 37,
+      "low_f": 34,
       "condition": "Overcast",
-      "precipitation_chance": 15
+      "precipitation_chance": 23
     },
     {
       "date": "2026-12-11",
