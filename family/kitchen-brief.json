@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T08:45:36.879669-06:00",
+  "generated_at": "2026-12-09T13:45:01.920374-06:00",
   "local": {
-    "title": "Baby Storytime",
-    "detail": "Wed, Dec 9 at 9:30 AM \u2022 Waldo Branch",
+    "title": "Movie: 'Eyes Wide Shut'",
+    "detail": "Wed, Dec 9 at 2:00 PM \u2022 Central Library",
     "date": "2026-12-09",
     "source": "Kansas City Public Library",
-    "url": "https://kclibrary.org/calendar/baby-storytime-160"
+    "url": "https://kclibrary.org/calendar/movie-eyes-wide-shut"
   },
   "kc_news": {
     "title": "Overland Park\u2019s Rio Theatre set for $4.5 million revival under new owner: SNL alum Heidi Gardner",
@@ -22,19 +22,19 @@
       "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208"
     },
     {
-      "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+      "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
       "detail": "MIT News \u2022 AI & science",
       "date": "2026-12-09",
       "source": "MIT News",
-      "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209"
+      "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209"
     }
   ],
   "markets": [
     {
       "name": "S&P 500",
-      "value": 7222.54,
-      "change_pct": -1.02,
-      "as_of": "2026-12-07"
+      "value": 7257.08,
+      "change_pct": 0.48,
+      "as_of": "2026-12-08"
     },
     {
       "name": "Nasdaq",
@@ -46,8 +46,8 @@
   "ticker": {
     "ticker": "FTV",
     "name": "Fortive",
-    "value": 66.88,
-    "change_pct": 0.97,
+    "value": 66.36,
+    "change_pct": 0.2,
     "as_of": "2026-12-09"
   }
 }
