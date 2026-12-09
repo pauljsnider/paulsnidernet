@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T21:05:42.643331-06:00",
+  "generated_at": "2026-12-09T08:45:36.879669-06:00",
   "local": {
     "title": "Baby Storytime",
     "detail": "Wed, Dec 9 at 9:30 AM \u2022 Waldo Branch",
@@ -8,10 +8,10 @@
     "url": "https://kclibrary.org/calendar/baby-storytime-160"
   },
   "kc_news": {
-    "title": "Ed Imo, co-founder of iconic St. Louis pizza chain Imo's Pizza, has died at 90",
+    "title": "Overland Park\u2019s Rio Theatre set for $4.5 million revival under new owner: SNL alum Heidi Gardner",
     "detail": "KCUR \u2022 KC arts & life",
     "source": "KCUR",
-    "url": "https://www.kcur.org/arts-life/2026-12-08/ed-imo-pizza-st-louis-style"
+    "url": "https://www.kcur.org/arts-life/2026-12-09/overland-park-rio-theatre-heidi-gardner"
   },
   "ai": [
     {
@@ -22,11 +22,11 @@
       "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208"
     },
     {
-      "title": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics",
+      "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
       "detail": "MIT News \u2022 AI & science",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "source": "MIT News",
-      "url": "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208"
+      "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209"
     }
   ],
   "markets": [
@@ -38,16 +38,16 @@
     },
     {
       "name": "Nasdaq",
-      "value": 23826.04,
-      "change_pct": -1.49,
-      "as_of": "2026-12-07"
+      "value": 24026.1,
+      "change_pct": 0.84,
+      "as_of": "2026-12-08"
     }
   ],
   "ticker": {
     "ticker": "FTV",
     "name": "Fortive",
-    "value": 66.23,
-    "change_pct": -1.75,
-    "as_of": "2026-12-08"
+    "value": 66.88,
+    "change_pct": 0.97,
+    "as_of": "2026-12-09"
   }
 }
