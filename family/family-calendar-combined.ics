@@ -4,7 +4,7 @@ PRODID:-//Snider Family//Combined Calendar//EN
 X-WR-CALDESC:Combined calendar with all Snider family events
 X-WR-CALNAME:Snider Family Calendar - Combined
 X-COMBINE-MODE:production
-X-COMBINE-TIMESTAMP:2026-12-10T14:38:13.683300+00:00
+X-COMBINE-TIMESTAMP:2026-12-10T14:51:32.754049+00:00
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VTIMEZONE
 TZID:America/Chicago
@@ -2653,6 +2653,21 @@ LOCATION:Creative Planning\, 5454 W 110th St\, Overland Park\, KS (or Zoom
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-IMPORT-TYPE:MANUAL
+X-SOURCE-CALENDAR:Family Email Events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Will - Micah's Noon Year's Eve Party
+DTSTART;TZID=America/Chicago:20261231T103000
+DTEND;TZID=America/Chicago:20261231T120000
+DTSTAMP:20261210T143929Z
+UID:will-micah-noon-years-eve-party-20261231@paulsnider.net
+SEQUENCE:0
+DESCRIPTION:2nd Annual Noon Year's Eve Party. Will is invited. Please brin
+ g a brunch favorite to share.
+LOCATION:5310 W 139th St\, Overland Park\, KS 66224
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-IMPORT-TYPE:EMAIL-INVITE
 X-SOURCE-CALENDAR:Family Email Events
 END:VEVENT
 BEGIN:VEVENT
