@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:38:39.629084-06:00",
+  "generated_at": "2026-12-10T08:52:04.701487-06:00",
   "local": {
     "title": "Art Club | Grupo de Arte",
     "detail": "Thu, Dec 10 at 5:30 PM \u2022 North-East Branch",
@@ -46,8 +46,8 @@
   "ticker": {
     "ticker": "FTV",
     "name": "Fortive",
-    "value": 65.94,
-    "change_pct": -1.44,
+    "value": 65.75,
+    "change_pct": -1.73,
     "as_of": "2026-12-10"
   }
 }
