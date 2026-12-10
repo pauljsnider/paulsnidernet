@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T14:51:27.526681-06:00",
+  "generated_at": "2026-12-09T23:41:05.251426-06:00",
   "local": {
-    "title": "Movie: 'Eyes Wide Shut'",
-    "detail": "Wed, Dec 9 at 2:00 PM \u2022 Central Library",
-    "date": "2026-12-09",
+    "title": "Art Club | Grupo de Arte",
+    "detail": "Thu, Dec 10 at 5:30 PM \u2022 North-East Branch",
+    "date": "2026-12-10",
     "source": "Kansas City Public Library",
-    "url": "https://kclibrary.org/calendar/movie-eyes-wide-shut"
+    "url": "https://kclibrary.org/calendar/art-club-grupo-de-arte-16"
   },
   "kc_news": {
     "title": "Overland Park\u2019s Rio Theatre set for $4.5 million revival under new owner: SNL alum Heidi Gardner",
@@ -15,18 +15,18 @@
   },
   "ai": [
     {
-      "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
+      "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
       "detail": "MIT News \u2022 AI & science",
       "date": "2026-12-09",
       "source": "MIT News",
-      "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208"
+      "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210"
     },
     {
-      "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+      "title": "Tackling society\u2019s biggest challenges with interdisciplinary expertise",
       "detail": "MIT News \u2022 AI & science",
       "date": "2026-12-09",
       "source": "MIT News",
-      "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209"
+      "url": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209"
     }
   ],
   "markets": [
@@ -38,16 +38,16 @@
     },
     {
       "name": "Nasdaq",
-      "value": 24026.1,
-      "change_pct": 0.84,
-      "as_of": "2026-12-08"
+      "value": 24063.38,
+      "change_pct": 0.16,
+      "as_of": "2026-12-09"
     }
   ],
   "ticker": {
     "ticker": "FTV",
     "name": "Fortive",
-    "value": 66.75,
-    "change_pct": 0.79,
+    "value": 66.92,
+    "change_pct": 1.04,
     "as_of": "2026-12-09"
   }
 }
