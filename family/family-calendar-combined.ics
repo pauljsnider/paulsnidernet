@@ -4,7 +4,7 @@ PRODID:-//Snider Family//Combined Calendar//EN
 X-WR-CALDESC:Combined calendar with all Snider family events
 X-WR-CALNAME:Snider Family Calendar - Combined
 X-COMBINE-MODE:production
-X-COMBINE-TIMESTAMP:2026-12-11T13:23:23.252246+00:00
+X-COMBINE-TIMESTAMP:2026-12-11T13:41:50.998408+00:00
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VTIMEZONE
 TZID:America/Chicago
@@ -2749,6 +2749,36 @@ LOCATION:Microsoft Teams Meeting
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-IMPORT-TYPE:EMAIL-INVITE
+X-SOURCE-CALENDAR:Family Email Events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Birthday Book Lunch - Madison and Max
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+DTSTAMP:20261211T133537Z
+UID:birthday-book-lunch-madison-max-20270203@paulsnider.net
+SEQUENCE:0
+DESCRIPTION:Birthday Book lunch with Mrs. Mason (OTE library). Madison's h
+ alf-birthday celebration and Max's birthday round.
+LOCATION:Overland Trail Elementary
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-IMPORT-TYPE:MANUAL
+X-SOURCE-CALENDAR:Family Email Events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Birthday Book Lunch - Will
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+DTSTAMP:20261211T133537Z
+UID:birthday-book-lunch-will-20270401@paulsnider.net
+SEQUENCE:0
+DESCRIPTION:Birthday Book lunch with Mrs. Mason (OTE library)\, for March/
+ April/May birthdays.
+LOCATION:Overland Trail Elementary
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-IMPORT-TYPE:MANUAL
 X-SOURCE-CALENDAR:Family Email Events
 END:VEVENT
 BEGIN:VEVENT
