@@ -2421,4 +2421,30 @@ SEQUENCE:0
 TRANSP:OPAQUE
 X-IMPORT-TYPE:EMAIL-INVITE
 END:VEVENT
+BEGIN:VEVENT
+UID:birthday-book-lunch-madison-max-20270203@paulsnider.net
+DTSTAMP:20261211T133537Z
+SUMMARY:Birthday Book Lunch - Madison and Max
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+DESCRIPTION:Birthday Book lunch with Mrs. Mason (OTE library). Madison's half-birthday celebration and Max's birthday round.
+LOCATION:Overland Trail Elementary
+STATUS:CONFIRMED
+SEQUENCE:0
+TRANSP:OPAQUE
+X-IMPORT-TYPE:MANUAL
+END:VEVENT
+BEGIN:VEVENT
+UID:birthday-book-lunch-will-20270401@paulsnider.net
+DTSTAMP:20261211T133537Z
+SUMMARY:Birthday Book Lunch - Will
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+DESCRIPTION:Birthday Book lunch with Mrs. Mason (OTE library)\, for March/April/May birthdays.
+LOCATION:Overland Trail Elementary
+STATUS:CONFIRMED
+SEQUENCE:0
+TRANSP:OPAQUE
+X-IMPORT-TYPE:MANUAL
+END:VEVENT
 END:VCALENDAR
