@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:38:00.685457-06:00",
+  "generated_at": "2026-12-11T02:47:16.361895-06:00",
   "local": null,
   "kc_news": {
     "title": "Toy prices are up in the Kansas City metro. We have tips for hacking the holidays",
@@ -32,9 +32,9 @@
     },
     {
       "name": "Nasdaq",
-      "value": 24063.38,
-      "change_pct": 0.16,
-      "as_of": "2026-12-09"
+      "value": 23334.34,
+      "change_pct": -3.03,
+      "as_of": "2026-12-10"
     }
   ],
   "ticker": {
