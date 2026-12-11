@@ -1780,11 +1780,25 @@ X-IMPORT-TYPE:MANUAL
 END:VEVENT
 BEGIN:VEVENT
 UID:paul-travel-nassau-20270125@paulsnider.net
-DTSTAMP:20261103T005000Z
+DTSTAMP:20261211T033503Z
 SUMMARY:Paul Traveling
 DTSTART;VALUE=DATE:20270125
-DTEND;VALUE=DATE:20270130
-LOCATION:Nassau\, Bahamas
+DTEND;VALUE=DATE:20270202
+LOCATION:Grand Hyatt Baha Mar\, Nassau\, Bahamas
+DESCRIPTION:SKO 2027 at Grand Hyatt Baha Mar. Paul out Mon Jan 25 (DL1204/DL1944)\, Robin joins Thu Jan 28\, both fly home Mon Feb 1 (DL1965/DL1470).
+STATUS:CONFIRMED
+SEQUENCE:1
+TRANSP:OPAQUE
+X-IMPORT-TYPE:MANUAL
+END:VEVENT
+BEGIN:VEVENT
+UID:robin-travel-nassau-20270128@paulsnider.net
+DTSTAMP:20261211T033503Z
+SUMMARY:Robin Traveling
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270202
+LOCATION:Grand Hyatt Baha Mar\, Nassau\, Bahamas
+DESCRIPTION:Robin joins Paul at Baha Mar for the end of SKO 2027. Out Thu Jan 28 (DL2471/DL1947)\, home with Paul Mon Feb 1 (DL1965/DL1470).
 STATUS:CONFIRMED
 SEQUENCE:0
 TRANSP:OPAQUE
@@ -2355,5 +2369,44 @@ STATUS:CONFIRMED
 SEQUENCE:0
 TRANSP:OPAQUE
 X-IMPORT-TYPE:EMAIL-INVITE
+END:VEVENT
+BEGIN:VEVENT
+UID:flight-paul-mci-nas-20270125@paulsnider.net
+DTSTAMP:20261211T033503Z
+SUMMARY:Paul Flight to Nassau (DL1204 / DL1944)
+DTSTART:20270125T113000Z
+DTEND:20270125T165100Z
+LOCATION:Kansas City (MCI) to Nassau (NAS) via Atlanta (ATL)
+DESCRIPTION:Paul outbound for SKO 2027. DL1204 departs MCI 5:30am CT\, connects in Atlanta to DL1944\, arrives Nassau 11:51am ET. Main Classic $266 one-way\, verified on delta.com Dec 10\, 2026. Paul books his own flights in Concur (Provation covers his airfare).
+STATUS:CONFIRMED
+SEQUENCE:0
+TRANSP:OPAQUE
+X-IMPORT-TYPE:MANUAL
+END:VEVENT
+BEGIN:VEVENT
+UID:flight-robin-mci-nas-20270128@paulsnider.net
+DTSTAMP:20261211T033503Z
+SUMMARY:Robin Flight to Nassau (DL2471 / DL1947)
+DTSTART:20270128T165500Z
+DTEND:20270128T220300Z
+LOCATION:Kansas City (MCI) to Nassau (NAS) via Atlanta (ATL)
+DESCRIPTION:Robin outbound to join Paul at Baha Mar. DL2471 departs MCI 10:55am CT\, connects in Atlanta to DL1947\, arrives Nassau 5:03pm ET. Main Classic $266 one-way\, verified on delta.com Dec 10\, 2026. Not yet booked.
+STATUS:CONFIRMED
+SEQUENCE:0
+TRANSP:OPAQUE
+X-IMPORT-TYPE:MANUAL
+END:VEVENT
+BEGIN:VEVENT
+UID:flight-paul-robin-nas-mci-20270201@paulsnider.net
+DTSTAMP:20261211T033503Z
+SUMMARY:Paul and Robin Flight Home (DL1965 / DL1470)
+DTSTART:20270201T181600Z
+DTEND:20270201T233900Z
+LOCATION:Nassau (NAS) to Kansas City (MCI) via Atlanta (ATL)
+DESCRIPTION:Joint return from Baha Mar. DL1965 departs Nassau 1:16pm ET\, connects in Atlanta to DL1470\, arrives MCI 5:39pm CT. Main Classic $370 each\, verified on delta.com Dec 10\, 2026.
+STATUS:CONFIRMED
+SEQUENCE:0
+TRANSP:OPAQUE
+X-IMPORT-TYPE:MANUAL
 END:VEVENT
 END:VCALENDAR
