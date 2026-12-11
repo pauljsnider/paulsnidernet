@@ -2447,4 +2447,28 @@ SEQUENCE:0
 TRANSP:OPAQUE
 X-IMPORT-TYPE:MANUAL
 END:VEVENT
+BEGIN:VEVENT
+UID:dancing-with-the-north-stars-clinic-20270118@paulsnider.net
+DTSTAMP:20261211T215433Z
+SUMMARY:Dancing with the North Stars - Dance Clinic
+DTSTART;TZID=America/Chicago:20270118T130000
+DTEND;TZID=America/Chicago:20270118T160000
+DESCRIPTION:Dance clinic\, grades K-12. $75 or $105 for VIP. Sign up via the QR code on the flyer. Halftime performance at the Girls Varsity basketball game on Friday\, February 5 at 5:30pm.
+STATUS:CONFIRMED
+SEQUENCE:0
+TRANSP:OPAQUE
+X-IMPORT-TYPE:MANUAL
+END:VEVENT
+BEGIN:VEVENT
+UID:dancing-with-the-north-stars-performance-20270205@paulsnider.net
+DTSTAMP:20261211T215433Z
+SUMMARY:Dancing with the North Stars - Halftime Performance
+DTSTART;TZID=America/Chicago:20270205T173000
+DTEND;TZID=America/Chicago:20270205T183000
+DESCRIPTION:Halftime performance at the Girls Varsity Basketball Game\, following the January 18 dance clinic.
+STATUS:CONFIRMED
+SEQUENCE:0
+TRANSP:OPAQUE
+X-IMPORT-TYPE:MANUAL
+END:VEVENT
 END:VCALENDAR
