@@ -4,7 +4,7 @@ PRODID:-//Snider Family//Combined Calendar//EN
 X-WR-CALDESC:Combined calendar with all Snider family events
 X-WR-CALNAME:Snider Family Calendar - Combined
 X-COMBINE-MODE:production
-X-COMBINE-TIMESTAMP:2026-12-11T21:54:46.016235+00:00
+X-COMBINE-TIMESTAMP:2026-12-11T22:17:57.407012+00:00
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VTIMEZONE
 TZID:America/Chicago
@@ -2776,6 +2776,35 @@ SEQUENCE:0
 DESCRIPTION:Birthday Book lunch with Mrs. Mason (OTE library)\, for March/
  April/May birthdays.
 LOCATION:Overland Trail Elementary
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-IMPORT-TYPE:MANUAL
+X-SOURCE-CALENDAR:Family Email Events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dancing with the North Stars - Dance Clinic
+DTSTART;TZID=America/Chicago:20270118T130000
+DTEND;TZID=America/Chicago:20270118T160000
+DTSTAMP:20261211T215433Z
+UID:dancing-with-the-north-stars-clinic-20270118@paulsnider.net
+SEQUENCE:0
+DESCRIPTION:Dance clinic\, grades K-12. $75 or $105 for VIP. Sign up via t
+ he QR code on the flyer. Halftime performance at the Girls Varsity basketb
+ all game on Friday\, February 5 at 5:30pm.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-IMPORT-TYPE:MANUAL
+X-SOURCE-CALENDAR:Family Email Events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dancing with the North Stars - Halftime Performance
+DTSTART;TZID=America/Chicago:20270205T173000
+DTEND;TZID=America/Chicago:20270205T183000
+DTSTAMP:20261211T215433Z
+UID:dancing-with-the-north-stars-performance-20270205@paulsnider.net
+SEQUENCE:0
+DESCRIPTION:Halftime performance at the Girls Varsity Basketball Game\, fo
+ llowing the January 18 dance clinic.
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-IMPORT-TYPE:MANUAL
