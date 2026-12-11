@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:41:51.062103-06:00",
+  "generated_at": "2026-12-11T15:54:46.091160-06:00",
   "timezone": "America/Chicago",
   "events": [
     {
@@ -96,6 +96,15 @@
       ]
     },
     {
+      "summary": "Chiefs @ Bengals",
+      "start": "2026-12-13T12:00:00-06:00",
+      "end": "2026-12-13T15:00:00-06:00",
+      "all_day": false,
+      "location": "",
+      "source": "Family Email Events",
+      "children": []
+    },
+    {
       "summary": "Will Basketball: Sun Devils @ Carpenter",
       "start": "2026-12-13T13:45:00-06:00",
       "end": "2026-12-13T14:45:00-06:00",
@@ -105,15 +114,6 @@
       "children": [
         "Will"
       ]
-    },
-    {
-      "summary": "Chiefs @ Bengals",
-      "start": "2026-12-13T15:25:00-06:00",
-      "end": "2026-12-13T18:55:00-06:00",
-      "all_day": false,
-      "location": "",
-      "source": "Family Email Events",
-      "children": []
     },
     {
       "summary": "Will Soccer: Vipers FC U8B @ Pele\u2019s St. Agnes Rams",
