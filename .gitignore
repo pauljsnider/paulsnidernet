@@ -8,3 +8,7 @@ family/teamsnap-integration/
 .ai.cli/
 .vscode/
 js/
+
+gingllow/.env.local
+gingllow/local-data/
+gingllow/__pycache__/

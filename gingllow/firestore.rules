@@ -1,0 +1,46 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Gingllow Houses: public read, teacher write, strict +/-1 public vote-only update
+    match /gingllow_houses/{houseId} {
+      allow read: if true;
+      allow create, delete: if request.auth != null;
+      allow update: if request.auth != null
+        || (
+          request.resource.data.diff(resource.data).affectedKeys().hasOnly(['votes'])
+          && request.resource.data.votes is int
+          && request.resource.data.votes >= 0
+          && (
+            request.resource.data.votes == (resource.data.get('votes', 0) + 1)
+            || request.resource.data.votes == (resource.data.get('votes', 0) - 1)
+          )
+        );
+
+      // 1 vote receipt per browser voterId per house
+      match /votes/{voterId} {
+        allow read: if true;
+        allow create: if !exists(/databases/$(database)/documents/gingllow_houses/$(houseId)/votes/$(voterId))
+          && voterId.size() >= 8 && voterId.size() <= 80;
+        allow delete: if true;
+      }
+    }
+
+    // Gingllow Photos (used automatically when Firebase Storage bucket is not provisioned)
+    match /gingllow_photos/{photoId} {
+      allow read: if true;
+      allow create, update, delete: if request.auth != null;
+    }
+
+    // Gingllow App Metadata (e.g. example houses state)
+    match /gingllow_meta/{docId} {
+      allow read: if true;
+      allow write: if request.auth != null;
+    }
+
+    // Private OpenAI API Key — strictly locked to signed-in teachers
+    match /gingllow_config/{docId} {
+      allow read, write: if request.auth != null;
+    }
+  }
+}
