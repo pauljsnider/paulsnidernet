@@ -2,11 +2,25 @@ rules_version = '2';
 
 service cloud.firestore {
   match /databases/{database}/documents {
-    // Gingllow Houses: public read, teacher write, strict +/-1 public vote-only update
+    function isTeacherAdmin() {
+      return request.auth != null
+        && request.auth.token.email != null
+        && exists(/databases/$(database)/documents/gingllow_admins/$(request.auth.token.email.lower()));
+    }
+
+    // Private allowlist of authorized teacher/admin emails (no listing; self-check only)
+    match /gingllow_admins/{email} {
+      allow get: if request.auth != null
+        && request.auth.token.email != null
+        && request.auth.token.email.lower() == email;
+      allow list, write: if false;
+    }
+
+    // Gingllow Houses: public read, authorized teacher write, strict +/-1 public vote-only update
     match /gingllow_houses/{houseId} {
       allow read: if true;
-      allow create, delete: if request.auth != null;
-      allow update: if request.auth != null
+      allow create, delete: if isTeacherAdmin();
+      allow update: if isTeacherAdmin()
         || (
           request.resource.data.diff(resource.data).affectedKeys().hasOnly(['votes'])
           && request.resource.data.votes is int
@@ -29,18 +43,18 @@ service cloud.firestore {
     // Gingllow Photos (used automatically when Firebase Storage bucket is not provisioned)
     match /gingllow_photos/{photoId} {
       allow read: if true;
-      allow create, update, delete: if request.auth != null;
+      allow create, update, delete: if isTeacherAdmin();
     }
 
     // Gingllow App Metadata (e.g. example houses state)
     match /gingllow_meta/{docId} {
       allow read: if true;
-      allow write: if request.auth != null;
+      allow write: if isTeacherAdmin();
     }
 
-    // Private OpenAI API Key — strictly locked to signed-in teachers
+    // Private OpenAI API Key — strictly locked to authorized teacher/admin accounts
     match /gingllow_config/{docId} {
-      allow read, write: if request.auth != null;
+      allow read, write: if isTeacherAdmin();
     }
   }
 }

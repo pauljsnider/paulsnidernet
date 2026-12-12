@@ -302,6 +302,7 @@ function saveVotedSet(set) {
 
 const state = {
   user: null,
+  isAuthorized: false,
   authReady: false,
   teachers: [...TEACHERS],
   firestoreOpenAiKey: "",
@@ -424,7 +425,7 @@ const el = {
    Helpers
    -------------------------------------------------------------------------- */
 function isSignedIn() {
-  return Boolean(state.user);
+  return Boolean(state.user && state.isAuthorized);
 }
 
 function hasAnyOpenAiKey() {
@@ -2076,9 +2077,27 @@ function initFirebaseListeners() {
 
   onAuthStateChanged(auth, async (user) => {
     state.user = user;
+    state.isAuthorized = false;
     state.authReady = true;
+
+    if (user && user.email) {
+      try {
+        const adminSnap = await getDoc(doc(db, "gingllow_admins", user.email.toLowerCase()));
+        if (adminSnap.exists()) {
+          state.isAuthorized = true;
+        } else {
+          await signOut(auth);
+          state.user = null;
+          state.isAuthorized = false;
+          showToast("That account isn't on the Gingllow teacher list yet. Ask Paul to add your email!");
+        }
+      } catch (_) {
+        state.isAuthorized = false;
+      }
+    }
+
     updateAuthUI();
-    if (user) {
+    if (isSignedIn()) {
       await loadTeacherOpenAiKey();
       await seedExamplesIfFirstTeacherLogin();
     } else {
