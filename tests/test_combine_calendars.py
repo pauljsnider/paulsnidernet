@@ -523,7 +523,29 @@ END:VCALENDAR
             'https://www.bluevalleyk12.org/programs/performingarts\n', ''
         )
         for private_field in ('ATTENDEE', 'ORGANIZER', 'Passcode:', 'https://'):
-            self.assertNotIn(private_field, source)
+            self.assertFalse(private_field in source,
+                             'Disallowed contact or link field in public email calendar')
+        combined = Calendar.from_ical(EMAIL_EVENTS_PATH.with_name(
+            'family-calendar-combined.ics').read_bytes())
+        for event in combined.walk('VEVENT'):
+            for field in ('DESCRIPTION', 'LOCATION', 'URL'):
+                self.assertFalse(bool(COMBINE_CALENDARS.MEETING_ACCESS.search(
+                    str(event.get(field, '')))), 'Meeting access found in public combined calendar')
+
+    def test_combiner_strips_meeting_access_and_preserves_schedule(self):
+        calendar = make_calendar('private-meeting', 'Family meeting')
+        event = calendar.walk('VEVENT')[0]
+        event.add('description', 'Discussion notes\nhttps://teams.microsoft.com/l/meetup-join/example')
+        event.add('url', 'https://meet.google.com/abc-defg-hij')
+        event.add('location', 'Town Hall')
+        event.add('attendee', 'mailto:someone@example.test')
+        event.add('conference', 'https://example.test/private-conference')
+        expected = {key: event[key].to_ical() for key in
+                    ('UID', 'SUMMARY', 'DTSTART', 'DTEND', 'LOCATION')}
+        result = combine_calendars([calendar]).walk('VEVENT')[0]
+        self.assertEqual(expected, {key: result[key].to_ical() for key in expected})
+        for field in ('DESCRIPTION', 'URL', 'ATTENDEE', 'CONFERENCE'):
+            self.assertNotIn(field, result)
 
     def test_footloose_checkin_and_arrival_preserve_activity_details(self):
         calendar = load_local_calendar(EMAIL_EVENTS_PATH, 'Family Email Events')

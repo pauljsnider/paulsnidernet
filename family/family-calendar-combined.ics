@@ -2647,9 +2647,6 @@ DTEND;TZID=America/Chicago:20270408T103000
 DTSTAMP:20261208T001500Z
 UID:dr-and-labs-20270408@paulsnider.net
 SEQUENCE:0
-DESCRIPTION:Doctor appointment and labs. Microsoft Teams meeting\, join at
-  https://teams.microsoft.com/meet/2141815199844701?p=Mw2F0ZPyXGRDqX6U76 (M
- eeting ID: 214 181 519 984 470 1\, Passcode: MU7qz9P3).
 LOCATION:Microsoft Teams Meeting
 STATUS:CONFIRMED
 TRANSP:OPAQUE

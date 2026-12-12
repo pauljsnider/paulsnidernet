@@ -547,6 +547,28 @@ def add_calendar_timezones(calendar, source_calendars):
     calendar.subcomponents[0:0] = timezones
 
 
+# Keep meeting access information out of both the shared feed and the
+# display's public schedule. Match decoded fields after iCalendar unfolding.
+MEETING_ACCESS = re.compile(
+    r"teams\.(?:microsoft\.com|live\.com|cloud\.microsoft)"
+    r"|(?:[\w.-]+\.)?zoom\.us/(?:j|my)/|meet\.google\.com/"
+    r"|\b(?:meeting[ \t]+id|passcode)[ \t]*:", re.IGNORECASE
+)
+PRIVATE_EVENT_FIELDS = {
+    'ATTENDEE', 'ORGANIZER', 'CONFERENCE', 'X-MICROSOFT-ONLINEMEETINGURL',
+    'X-MICROSOFT-SKYPETEAMSMEETINGURL',
+}
+
+
+def strip_meeting_access(event):
+    for key in list(event.keys()):
+        value = event[key]
+        values = value if isinstance(value, list) else [value]
+        if key in PRIVATE_EVENT_FIELDS or (key in {'DESCRIPTION', 'LOCATION', 'URL'}
+                and any(MEETING_ACCESS.search(str(item)) for item in values)):
+            del event[key]
+
+
 def combine_calendars(calendars, source_names=None):
     """Combine multiple calendars into one with detailed statistics."""
     logger.info("Combining calendars...")
@@ -600,6 +622,7 @@ def combine_calendars(calendars, source_names=None):
                     label_event_summary(component, source_name)
                     improve_scheels_field_location(component, source_name)
                     apply_event_location_override(component, source_name)
+                strip_meeting_access(component)
                 uid = component.get('uid')
                 if uid:
                     identity = event_identity_key(component)

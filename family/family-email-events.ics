@@ -2338,7 +2338,6 @@ SUMMARY:Dr and labs
 DTSTART;TZID=America/Chicago:20270408T093000
 DTEND;TZID=America/Chicago:20270408T103000
 LOCATION:Microsoft Teams Meeting
-DESCRIPTION:Doctor appointment and labs. Microsoft Teams meeting\, join at https://teams.microsoft.com/meet/2141815199844701?p=Mw2F0ZPyXGRDqX6U76 (Meeting ID: 214 181 519 984 470 1\, Passcode: MU7qz9P3).
 STATUS:CONFIRMED
 SEQUENCE:0
 TRANSP:OPAQUE
