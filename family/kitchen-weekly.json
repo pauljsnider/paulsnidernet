@@ -8,6 +8,14 @@
   "children": {
     "Madison": [
       {
+        "kind": "reminder",
+        "text": "Spirit week: Mon red/white, Tue fun socks, Wed sweater, Thu hat, Fri pajamas",
+        "date": null,
+        "expires_at": "2026-12-21T06:00:00.000Z",
+        "source": "School newsletter",
+        "source_date": "2026-12-11"
+      },
+      {
         "kind": "specials",
         "text": "Mon: Spanish; Tue: Art; Wed: PE; Thu: Library (books).",
         "date": null,
@@ -25,7 +33,7 @@
       },
       {
         "kind": "learning",
-        "text": "Amplify - Unit 4: Don Quixote",
+        "text": "Reading: Don Quixote; Phonics: Open, Simple Multisyllable",
         "date": null,
         "expires_at": "2026-12-21T06:00:00.000Z",
         "source": "School newsletter",
@@ -41,14 +49,6 @@
       },
       {
         "kind": "learning",
-        "text": "Phonics - Open, Simple Multisyllable",
-        "date": null,
-        "expires_at": "2026-12-21T06:00:00.000Z",
-        "source": "School newsletter",
-        "source_date": "2026-12-11"
-      },
-      {
-        "kind": "learning",
         "text": "Science - Unit 3: Changes in Matter",
         "date": null,
         "expires_at": "2026-12-21T06:00:00.000Z",
@@ -57,6 +57,14 @@
       }
     ],
     "Will": [
+      {
+        "kind": "reminder",
+        "text": "Spirit week: Mon red/white, Tue fun socks, Wed sweater, Thu hat, Fri pajamas",
+        "date": null,
+        "expires_at": "2026-12-21T06:00:00.000Z",
+        "source": "School newsletter",
+        "source_date": "2026-12-11"
+      },
       {
         "kind": "specials",
         "text": "Mon: Library (books); Tue: Music; Wed: PE/Spanish; Thu: Spanish/PE.",
@@ -99,6 +107,14 @@
       }
     ],
     "Max": [
+      {
+        "kind": "reminder",
+        "text": "Spirit week: Mon red/white, Tue fun socks, Wed sweater, Thu hat, Fri pajamas",
+        "date": null,
+        "expires_at": "2026-12-21T06:00:00.000Z",
+        "source": "School newsletter",
+        "source_date": "2026-12-11"
+      },
       {
         "kind": "bring",
         "text": "Bring a Nut Safer snack and water bottle daily.",
