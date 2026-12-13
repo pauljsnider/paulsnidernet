@@ -2384,14 +2384,16 @@ X-IMPORT-TYPE:MANUAL
 END:VEVENT
 BEGIN:VEVENT
 UID:flight-robin-mci-nas-20270128@paulsnider.net
-DTSTAMP:20261211T033503Z
-SUMMARY:Robin Flight to Nassau (DL2471 / DL1947)
-DTSTART:20270128T165500Z
-DTEND:20270128T220300Z
+DTSTAMP:20261213T184808Z
+SUMMARY:Robin Flight to Nassau (DL1212 / DL1938)
+DTSTART:20270128T130200Z
+DTEND:20270128T183400Z
 LOCATION:Kansas City (MCI) to Nassau (NAS) via Atlanta (ATL)
-DESCRIPTION:Robin outbound to join Paul at Baha Mar. DL2471 departs MCI 10:55am CT\, connects in Atlanta to DL1947\, arrives Nassau 5:03pm ET. Main Classic $266 one-way\, verified on delta.com Dec 10\, 2026. Not yet booked.
+DESCRIPTION:Robin outbound to join Paul at Baha Mar. DL1212 departs MCI 7
+ :02am CT\, connects in Atlanta to DL1938\, arrives Nassau 1:34pm ET. Bo
+ oked Dec 11\, 2026\, confirmation GH6586\, $650.79 on Paul's Amex.
 STATUS:CONFIRMED
-SEQUENCE:0
+SEQUENCE:1
 TRANSP:OPAQUE
 X-IMPORT-TYPE:MANUAL
 END:VEVENT
@@ -2468,6 +2470,35 @@ DESCRIPTION:Halftime performance at the Girls Varsity Basketball Game\, followin
 STATUS:CONFIRMED
 SEQUENCE:0
 TRANSP:OPAQUE
+X-IMPORT-TYPE:MANUAL
+END:VEVENT
+BEGIN:VEVENT
+UID:flight-paul-mci-msp-20261215@paulsnider.net
+DTSTAMP:20261213T184808Z
+SUMMARY:Paul Flight to Minneapolis (DL1635 / DL1657)
+DTSTART:20261215T120000Z
+DTEND:20261216T052800Z
+LOCATION:Kansas City (MCI) to Minneapolis (MSP)
+DESCRIPTION:Day trip to Minneapolis. DL1635 departs MCI 6:00am CT\, arri
+ ves MSP 7:33am CT. Return DL1657 departs MSP 9:52pm CT\, arrives MCI 11
+ :28pm CT. Confirmation F8R5OA.
+STATUS:CONFIRMED
+SEQUENCE:0
+TRANSP:OPAQUE
+X-IMPORT-TYPE:MANUAL
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Family appointment — First Communion
+DTSTART;VALUE=DATE:20270502
+DTSTAMP:20261213T184808Z
+UID:family-preparation-2027-4@paulsnider.net
+SEQUENCE:0
+DESCRIPTION:First Communion. Time not yet published (Sr. Kelly Grace ema
+ il Dec 11\, 2026).
+LOCATION:Church\, St. Michael the Archangel\, 143rd and Nall\, Leawood\, K
+ S
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 X-IMPORT-TYPE:MANUAL
 END:VEVENT
 END:VCALENDAR
