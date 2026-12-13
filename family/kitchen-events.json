@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:56:14.108861-06:00",
+  "generated_at": "2026-12-13T12:48:41.811471-06:00",
   "timezone": "America/Chicago",
   "events": [
     {
@@ -96,6 +96,15 @@
       "children": [
         "Max"
       ]
+    },
+    {
+      "summary": "Paul Flight to Minneapolis (DL1635 / DL1657)",
+      "start": "2026-12-15T06:00:00-06:00",
+      "end": "2026-12-15T23:28:00-06:00",
+      "all_day": false,
+      "location": "Kansas City (MCI) to Minneapolis (MSP)",
+      "source": "Family Email Events",
+      "children": []
     },
     {
       "summary": "Family Christmas Caroling (Religious Ed)",
