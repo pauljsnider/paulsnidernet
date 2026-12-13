@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T12:48:41.811471-06:00",
+  "generated_at": "2026-12-13T13:21:00.403452-06:00",
   "timezone": "America/Chicago",
   "events": [
     {
@@ -40,6 +40,15 @@
       "all_day": true,
       "location": "",
       "source": "Overland Trail Elementary",
+      "children": []
+    },
+    {
+      "summary": "Spirit Week: Merry Monday",
+      "start": "2026-12-14",
+      "end": "2026-12-15",
+      "all_day": true,
+      "location": "Overland Trail Elementary",
+      "source": "Family Email Events",
       "children": []
     },
     {
@@ -96,6 +105,15 @@
       "children": [
         "Max"
       ]
+    },
+    {
+      "summary": "Spirit Week: Toasty Tuesday",
+      "start": "2026-12-15",
+      "end": "2026-12-16",
+      "all_day": true,
+      "location": "Overland Trail Elementary",
+      "source": "Family Email Events",
+      "children": []
     },
     {
       "summary": "Paul Flight to Minneapolis (DL1635 / DL1657)",
@@ -158,6 +176,15 @@
       ]
     },
     {
+      "summary": "Spirit Week: Wintry Wednesday",
+      "start": "2026-12-16",
+      "end": "2026-12-17",
+      "all_day": true,
+      "location": "Overland Trail Elementary",
+      "source": "Family Email Events",
+      "children": []
+    },
+    {
       "summary": "Will: PE",
       "start": "2026-12-16",
       "end": "2026-12-17",
@@ -209,6 +236,15 @@
       "children": [
         "Max"
       ]
+    },
+    {
+      "summary": "Spirit Week: Hats Off to the Holidays",
+      "start": "2026-12-17",
+      "end": "2026-12-18",
+      "all_day": true,
+      "location": "Overland Trail Elementary",
+      "source": "Family Email Events",
+      "children": []
     },
     {
       "summary": "Will: PE",
@@ -284,6 +320,15 @@
       "children": [
         "Max"
       ]
+    },
+    {
+      "summary": "Spirit Week: Sleigh in Your Pajamas Friday",
+      "start": "2026-12-18",
+      "end": "2026-12-19",
+      "all_day": true,
+      "location": "Overland Trail Elementary",
+      "source": "Family Email Events",
+      "children": []
     },
     {
       "summary": "Creative Planning Review Meeting",
