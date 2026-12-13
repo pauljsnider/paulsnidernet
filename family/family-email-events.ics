@@ -2501,4 +2501,69 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-IMPORT-TYPE:MANUAL
 END:VEVENT
+BEGIN:VEVENT
+UID:spirit-week-20261214@paulsnider.net
+DTSTAMP:20261213T192020Z
+SUMMARY:Spirit Week: Merry Monday
+DTSTART;VALUE=DATE:20261214
+DESCRIPTION:OTE Five Days of Celebration: wear red and white or blue and white. (Source: Puccetti
+ newsletter via ParentSquare, Dec 11, 2026.)
+LOCATION:Overland Trail Elementary
+STATUS:CONFIRMED
+SEQUENCE:0
+TRANSP:TRANSPARENT
+X-IMPORT-TYPE:MANUAL
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-week-20261215@paulsnider.net
+DTSTAMP:20261213T192020Z
+SUMMARY:Spirit Week: Toasty Tuesday
+DTSTART;VALUE=DATE:20261215
+DESCRIPTION:OTE Five Days of Celebration: wear fun socks. (Source: Puccetti
+ newsletter via ParentSquare, Dec 11, 2026.)
+LOCATION:Overland Trail Elementary
+STATUS:CONFIRMED
+SEQUENCE:0
+TRANSP:TRANSPARENT
+X-IMPORT-TYPE:MANUAL
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-week-20261216@paulsnider.net
+DTSTAMP:20261213T192020Z
+SUMMARY:Spirit Week: Wintry Wednesday
+DTSTART;VALUE=DATE:20261216
+DESCRIPTION:OTE Five Days of Celebration: wear a festive winter sweater. (Source: Puccetti
+ newsletter via ParentSquare, Dec 11, 2026.)
+LOCATION:Overland Trail Elementary
+STATUS:CONFIRMED
+SEQUENCE:0
+TRANSP:TRANSPARENT
+X-IMPORT-TYPE:MANUAL
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-week-20261217@paulsnider.net
+DTSTAMP:20261213T192020Z
+SUMMARY:Spirit Week: Hats Off to the Holidays
+DTSTART;VALUE=DATE:20261217
+DESCRIPTION:OTE Five Days of Celebration: wear holiday headgear (hats, headbands). Max may bring one small stuffed animal. (Source: Puccetti
+ newsletter via ParentSquare, Dec 11, 2026.)
+LOCATION:Overland Trail Elementary
+STATUS:CONFIRMED
+SEQUENCE:0
+TRANSP:TRANSPARENT
+X-IMPORT-TYPE:MANUAL
+END:VEVENT
+BEGIN:VEVENT
+UID:spirit-week-20261218@paulsnider.net
+DTSTAMP:20261213T192020Z
+SUMMARY:Spirit Week: Sleigh in Your Pajamas Friday
+DTSTART;VALUE=DATE:20261218
+DESCRIPTION:OTE Five Days of Celebration: wear pajamas. Jingle Bells Assembly 10:00am, Winter Celebration 11:00am, dismissal 11:45am. (Source: Puccetti
+ newsletter via ParentSquare, Dec 11, 2026.)
+LOCATION:Overland Trail Elementary
+STATUS:CONFIRMED
+SEQUENCE:0
+TRANSP:TRANSPARENT
+X-IMPORT-TYPE:MANUAL
+END:VEVENT
 END:VCALENDAR
