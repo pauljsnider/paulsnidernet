@@ -1,159 +1,143 @@
 {
   "version": 1,
   "timezone": "America/Chicago",
-  "generated_at": "2026-11-29T19:01:12.000Z",
-  "expires_at": "2026-12-07T06:00:00.000Z",
-  "week_start": "2026-11-30",
-  "week_end": "2026-12-07",
+  "generated_at": "2026-12-13T16:03:58.891Z",
+  "expires_at": "2026-12-21T06:00:00.000Z",
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-21",
   "children": {
     "Madison": [
       {
         "kind": "specials",
-        "text": "Mon: Art; Tue: PE; Wed: Library (books); Thu: Music.",
+        "text": "Mon: Spanish; Tue: Art; Wed: PE; Thu: Library (books).",
         "date": null,
-        "expires_at": "2026-12-07T06:00:00.000Z",
+        "expires_at": "2026-12-21T06:00:00.000Z",
         "source": "School newsletter",
-        "source_date": "2026-11-28"
+        "source_date": "2026-12-11"
       },
       {
         "kind": "bring",
         "text": "Bring a Nut Safer snack and water bottle daily.",
         "date": null,
-        "expires_at": "2026-12-07T06:00:00.000Z",
+        "expires_at": "2026-12-21T06:00:00.000Z",
         "source": "School newsletter",
-        "source_date": "2026-11-28"
-      },
-      {
-        "kind": "reminder",
-        "text": "Testing: Fastbridge and Acadience begin Wednesday.",
-        "date": "2026-12-02",
-        "expires_at": "2026-12-03T06:00:00.000Z",
-        "source": "School newsletter",
-        "source_date": "2026-11-28"
-      },
-      {
-        "kind": "reminder",
-        "text": "No school Friday, December 4.",
-        "date": "2026-12-04",
-        "expires_at": "2026-12-05T06:00:00.000Z",
-        "source": "School newsletter",
-        "source_date": "2026-11-28"
+        "source_date": "2026-12-11"
       },
       {
         "kind": "learning",
         "text": "Amplify - Unit 4: Don Quixote",
         "date": null,
-        "expires_at": "2026-12-07T06:00:00.000Z",
+        "expires_at": "2026-12-21T06:00:00.000Z",
         "source": "School newsletter",
-        "source_date": "2026-11-28"
+        "source_date": "2026-12-11"
       },
       {
         "kind": "learning",
-        "text": "Math - Divide Multi-Digit Numbers & Adding Fractions",
+        "text": "Math - Adding Fractions & Subtracting Fractions",
         "date": null,
-        "expires_at": "2026-12-07T06:00:00.000Z",
+        "expires_at": "2026-12-21T06:00:00.000Z",
         "source": "School newsletter",
-        "source_date": "2026-11-28"
+        "source_date": "2026-12-11"
+      },
+      {
+        "kind": "learning",
+        "text": "Phonics - Open, Simple Multisyllable",
+        "date": null,
+        "expires_at": "2026-12-21T06:00:00.000Z",
+        "source": "School newsletter",
+        "source_date": "2026-12-11"
+      },
+      {
+        "kind": "learning",
+        "text": "Science - Unit 3: Changes in Matter",
+        "date": null,
+        "expires_at": "2026-12-21T06:00:00.000Z",
+        "source": "School newsletter",
+        "source_date": "2026-12-11"
       }
     ],
     "Will": [
       {
         "kind": "specials",
-        "text": "Mon: Music; Tue: PE/Spanish; Wed: Spanish/PE; Thu: Art.",
+        "text": "Mon: Library (books); Tue: Music; Wed: PE/Spanish; Thu: Spanish/PE.",
         "date": null,
-        "expires_at": "2026-12-07T06:00:00.000Z",
+        "expires_at": "2026-12-21T06:00:00.000Z",
         "source": "School newsletter",
-        "source_date": "2026-11-28"
+        "source_date": "2026-12-11"
       },
       {
         "kind": "bring",
         "text": "Bring a Nut Safer snack and water bottle daily.",
         "date": null,
-        "expires_at": "2026-12-07T06:00:00.000Z",
+        "expires_at": "2026-12-21T06:00:00.000Z",
         "source": "School newsletter",
-        "source_date": "2026-11-28"
-      },
-      {
-        "kind": "specials",
-        "text": "No library this school week.",
-        "date": "2026-11-30",
-        "expires_at": "2026-12-07T06:00:00.000Z",
-        "source": "School newsletter",
-        "source_date": "2026-11-20"
-      },
-      {
-        "kind": "reminder",
-        "text": "No school Friday, December 4.",
-        "date": "2026-12-04",
-        "expires_at": "2026-12-05T06:00:00.000Z",
-        "source": "School newsletter",
-        "source_date": "2026-11-28"
+        "source_date": "2026-12-11"
       },
       {
         "kind": "learning",
-        "text": "Phonics: lesson 13: the vowel team ea as in eagle and bread",
+        "text": "Phonics: We will finish lesson 14 over the vowel team oo.",
         "date": null,
-        "expires_at": "2026-12-07T06:00:00.000Z",
+        "expires_at": "2026-12-21T06:00:00.000Z",
         "source": "School newsletter",
-        "source_date": "2026-11-28"
+        "source_date": "2026-12-11"
       },
       {
         "kind": "learning",
-        "text": "Math: lesson 11: telling time on a clock",
+        "text": "Math: We will complete lesson 13 over reading and writing 3 digit numbers.",
         "date": null,
-        "expires_at": "2026-12-07T06:00:00.000Z",
+        "expires_at": "2026-12-21T06:00:00.000Z",
         "source": "School newsletter",
-        "source_date": "2026-11-28"
+        "source_date": "2026-12-11"
+      },
+      {
+        "kind": "learning",
+        "text": "Science/Social Studies: We will conclude our Habitat Unit and complete our final project!",
+        "date": null,
+        "expires_at": "2026-12-21T06:00:00.000Z",
+        "source": "School newsletter",
+        "source_date": "2026-12-11"
       }
     ],
     "Max": [
       {
-        "kind": "specials",
-        "text": "Mon/Wed: Spanish/PE (shoes); Tue: Art; Thu: Library (books).",
-        "date": null,
-        "expires_at": "2026-12-07T06:00:00.000Z",
-        "source": "School newsletter",
-        "source_date": "2026-11-28"
-      },
-      {
         "kind": "bring",
         "text": "Bring a Nut Safer snack and water bottle daily.",
         "date": null,
-        "expires_at": "2026-12-07T06:00:00.000Z",
+        "expires_at": "2026-12-21T06:00:00.000Z",
         "source": "School newsletter",
-        "source_date": "2026-11-28"
+        "source_date": "2026-12-11"
       },
       {
-        "kind": "reminder",
-        "text": "No school Friday, December 4.",
-        "date": "2026-12-04",
-        "expires_at": "2026-12-05T06:00:00.000Z",
+        "kind": "bring",
+        "text": "-Please send a water bottle like usual",
+        "date": null,
+        "expires_at": "2026-12-21T06:00:00.000Z",
         "source": "School newsletter",
-        "source_date": "2026-11-28"
+        "source_date": "2026-12-11"
       },
       {
         "kind": "learning",
-        "text": "Amplify: Domain 5: Farms",
+        "text": "Amplify : Domain 5: Farms",
         "date": null,
-        "expires_at": "2026-12-07T06:00:00.000Z",
+        "expires_at": "2026-12-21T06:00:00.000Z",
         "source": "School newsletter",
-        "source_date": "2026-11-28"
+        "source_date": "2026-12-11"
       },
       {
         "kind": "learning",
-        "text": "95%: Lesson 10: Introduction of c & f; Lesson 11: j & w",
+        "text": "95% : Lesson 12: Review and Introduction of O, L, R, C, F, J & W",
         "date": null,
-        "expires_at": "2026-12-07T06:00:00.000Z",
+        "expires_at": "2026-12-21T06:00:00.000Z",
         "source": "School newsletter",
-        "source_date": "2026-11-28"
+        "source_date": "2026-12-11"
       },
       {
         "kind": "learning",
-        "text": "iReady: Lesson 12: Compare Numbers to 10",
+        "text": "iReady : Adding to 10",
         "date": null,
-        "expires_at": "2026-12-07T06:00:00.000Z",
+        "expires_at": "2026-12-21T06:00:00.000Z",
         "source": "School newsletter",
-        "source_date": "2026-11-28"
+        "source_date": "2026-12-11"
       }
     ]
   }
