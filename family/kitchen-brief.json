@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-13T20:59:10.615728-06:00",
+  "generated_at": "2026-12-14T11:18:37.567844-06:00",
   "local": null,
   "kc_news": {
-    "title": "A New Jersey native brings his love of bagels and the Grateful Dead to Overland Park",
+    "title": "A baker recreates Kansas City\u2019s historic buildings in gingerbread. This year it's the Folly Theater",
     "detail": "KCUR \u2022 KC arts & life",
     "source": "KCUR",
-    "url": "https://www.kcur.org/arts-life/2026-12-13/a-new-jersey-native-brings-his-love-of-bagels-and-the-grateful-dead-to-overland-park"
+    "url": "https://www.kcur.org/arts-life/2026-12-11/a-baker-recreates-kansas-citys-historic-buildings-in-gingerbread-this-year-its-the-folly-theater"
   },
   "ai": [
     {
@@ -40,8 +40,8 @@
   "ticker": {
     "ticker": "FTV",
     "name": "Fortive",
-    "value": 63.91,
-    "change_pct": -0.06,
-    "as_of": "2026-12-11"
+    "value": 63.29,
+    "change_pct": -0.97,
+    "as_of": "2026-12-14"
   }
 }
