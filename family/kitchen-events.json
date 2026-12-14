@@ -1,38 +1,7 @@
 {
-  "generated_at": "2026-12-13T20:58:48.412225-06:00",
+  "generated_at": "2026-12-14T17:59:21.135881-06:00",
   "timezone": "America/Chicago",
   "events": [
-    {
-      "summary": "Chiefs @ Bengals",
-      "start": "2026-12-13T12:00:00-06:00",
-      "end": "2026-12-13T15:00:00-06:00",
-      "all_day": false,
-      "location": "",
-      "source": "Family Email Events",
-      "children": []
-    },
-    {
-      "summary": "Will Basketball: Sun Devils @ Carpenter",
-      "start": "2026-12-13T13:45:00-06:00",
-      "end": "2026-12-13T14:45:00-06:00",
-      "all_day": false,
-      "location": "Hilltop Learning Center-Blue Valley Schools\nOverland Park, KS, United States",
-      "source": "Will Basketball",
-      "children": [
-        "Will"
-      ]
-    },
-    {
-      "summary": "Will Soccer: Vipers FC U8B @ Pele\u2019s St. Agnes Rams",
-      "start": "2026-12-13T17:15:00-06:00",
-      "end": "2026-12-13T18:15:00-06:00",
-      "all_day": false,
-      "location": "",
-      "source": "Will Soccer - Vipers FC U8B",
-      "children": [
-        "Will"
-      ]
-    },
     {
       "summary": "DAY 3",
       "start": "2026-12-14",
