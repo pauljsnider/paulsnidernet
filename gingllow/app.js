@@ -41,20 +41,23 @@ import { firebaseConfig } from "./firebase-config.js";
 const fbApp = initializeApp(firebaseConfig);
 const auth = getAuth(fbApp);
 const db = getFirestore(fbApp);
-const storage = getStorage(fbApp);
-let storageBucketUnavailable = false;
+// Free Spark tier stores compressed JPEGs directly in Firestore (gingllow_photos).
+// Flip to true if you later enable a Blaze Firebase Storage bucket.
+const USE_FIREBASE_STORAGE = false;
+const storage = USE_FIREBASE_STORAGE ? getStorage(fbApp) : null;
+let storageBucketUnavailable = !USE_FIREBASE_STORAGE;
 
 const TEACHERS = [
-  "Mrs. Emily Moore",
+  "Miss Emily Moore",
   "Mrs. Hannah Saysoff",
-  "Mrs. Rachelle LeValley",
+  "Mrs. Regan LeValley",
   "Ms. AuBree Zuehl"
 ];
 
 const TEACHER_ZONES = [
   {
     match: "Moore",
-    shortName: "Mrs. Moore",
+    shortName: "Miss Moore",
     neighborhood: "Peppermint Grove (NW)",
     color: "#C81E2B",
     slots: [
@@ -107,7 +110,7 @@ const EXAMPLE_LISTINGS = [
     id: "example-gumdrop-castle",
     isExample: true,
     studentName: "Leo M. (Example)",
-    teacher: "Mrs. Emily Moore",
+    teacher: "Miss Emily Moore",
     address: "77 Gumdrop Castle Way, Overland Trail, KS",
     price: 1250000,
     beds: 6,
@@ -161,7 +164,7 @@ const EXAMPLE_LISTINGS = [
     id: "example-peppermint-cottage",
     isExample: true,
     studentName: "Maya T. (Example)",
-    teacher: "Mrs. Rachelle LeValley",
+    teacher: "Mrs. Regan LeValley",
     address: "412 Peppermint Lane, Frosting Valley, KS",
     price: 685000,
     beds: 4,
@@ -215,7 +218,7 @@ const EXAMPLE_LISTINGS = [
     id: "example-frosting-treehouse",
     isExample: true,
     studentName: "Ethan M. (Example)",
-    teacher: "Mrs. Emily Moore",
+    teacher: "Miss Emily Moore",
     address: "55 Pine Cone Hollow, Peppermint Grove, KS",
     price: 760000,
     beds: 3,
@@ -1741,7 +1744,16 @@ async function deleteCurrentHouse() {
   if (!window.confirm("Remove this gingerbread house from Gingllow?")) return;
 
   try {
+    const existing = getAllListings().find((x) => x.id === state.editor.editingId);
+    const photoRefs = [
+      ...(existing?.photos || []),
+      ...(existing?.handwritingPhoto ? [existing.handwritingPhoto] : [])
+    ].filter((r) => typeof r === "string" && r.startsWith("fsphoto://"));
+
     await deleteDoc(doc(db, "gingllow_houses", state.editor.editingId));
+    await Promise.allSettled(
+      photoRefs.map((refStr) => deleteDoc(doc(db, "gingllow_photos", refStr.slice("fsphoto://".length))))
+    );
     closeEditorModal();
     showToast("House removed.");
   } catch (err) {

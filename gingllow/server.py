@@ -43,9 +43,9 @@ OPENAI_MODEL = os.environ.get("GINGLLOW_OPENAI_MODEL", "gpt-4o")
 
 # Overland Trail Elementary 5th Grade Teachers (update in one place if needed)
 TEACHERS = [
-    "Mrs. Emily Moore",
+    "Miss Emily Moore",
     "Mrs. Hannah Saysoff",
-    "Mrs. Rachelle LeValley",
+    "Mrs. Regan LeValley",
     "Ms. AuBree Zuehl",
 ]
 
@@ -54,7 +54,7 @@ EXAMPLE_LISTINGS: list[dict[str, Any]] = [
         "id": "example-gumdrop-castle",
         "isExample": True,
         "studentName": "Leo M. (Example)",
-        "teacher": "Mrs. Emily Moore",
+        "teacher": "Miss Emily Moore",
         "address": "77 Gumdrop Castle Way, Royal Icing Estates, NP",
         "price": 1250000,
         "beds": 6,
@@ -121,7 +121,7 @@ EXAMPLE_LISTINGS: list[dict[str, Any]] = [
         "id": "example-peppermint-cottage",
         "isExample": True,
         "studentName": "Maya T. (Example)",
-        "teacher": "Mrs. Rachelle LeValley",
+        "teacher": "Mrs. Regan LeValley",
         "address": "412 Peppermint Lane, Gumdrop Heights, NP",
         "price": 685000,
         "beds": 4,
@@ -183,7 +183,7 @@ EXAMPLE_LISTINGS: list[dict[str, Any]] = [
         "id": "example-frosting-treehouse",
         "isExample": True,
         "studentName": "Ethan M. (Example)",
-        "teacher": "Mrs. Emily Moore",
+        "teacher": "Miss Emily Moore",
         "address": "55 Pine Cone Hollow, Candy Cane Woods, NP",
         "price": 760000,
         "beds": 3,
