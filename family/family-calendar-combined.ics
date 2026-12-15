@@ -4,7 +4,7 @@ PRODID:-//Snider Family//Combined Calendar//EN
 X-WR-CALDESC:Combined calendar with all Snider family events
 X-WR-CALNAME:Snider Family Calendar - Combined
 X-COMBINE-MODE:production
-X-COMBINE-TIMESTAMP:2026-12-15T11:51:51.940915+00:00
+X-COMBINE-TIMESTAMP:2026-12-15T12:11:14.867492+00:00
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VTIMEZONE
 TZID:America/Chicago
@@ -2919,6 +2919,21 @@ DESCRIPTION:Vipers team outing to the KC Comets indoor soccer game\, wrapp
  (behind glass) or $24 field side (sidelines\, Amanda's lean). Buy as many 
  as needed for the whole family. End time approximate.
 LOCATION:Cable Dahmer Arena\, Independence\, MO
+X-SOURCE-CALENDAR:Family Email Events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kids Dentist Appointment
+DTSTART;TZID=America/Chicago:20261219T080000
+DTEND;TZID=America/Chicago:20261219T090000
+DTSTAMP:20261215T121500Z
+UID:kids-dentist-20261219@paulsnider.net
+SEQUENCE:0
+DESCRIPTION:All three kids (Madison\, Will\, Max) have a dentist appointme
+ nt at 8:00am. Added Dec 15\, 2026 at Paul's request\; end time assumed 9:0
+ 0am. Note: conflicts with Will's Vipers game at 8:25am that morning.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-IMPORT-TYPE:MANUAL
 X-SOURCE-CALENDAR:Family Email Events
 END:VEVENT
 BEGIN:VEVENT
