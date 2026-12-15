@@ -2586,11 +2586,24 @@ DESCRIPTION:Vipers team outing to the KC Comets indoor soccer game, wrapping up 
 END:VEVENT
 BEGIN:VEVENT
 UID:kids-dentist-20261219@paulsnider.net
-DTSTAMP:20261215T121500Z
+DTSTAMP:20261215T190700Z
 SUMMARY:Kids Dentist Appointment
 DTSTART;TZID=America/Chicago:20261219T080000
 DTEND;TZID=America/Chicago:20261219T090000
-DESCRIPTION:All three kids (Madison\, Will\, Max) have a dentist appointment at 8:00am. Added Dec 15\, 2026 at Paul's request; end time assumed 9:00am. Note: conflicts with Will's Vipers game at 8:25am that morning.
+DESCRIPTION:Madison and Max have dentist appointments at 8:00am. Will was removed from this slot (office confirmed Dec 15\, 2026) because of his 8:25am Vipers game; he is rescheduled to Tue Dec 29 at 3:00pm. End time assumed 9:00am.
+STATUS:CONFIRMED
+SEQUENCE:1
+TRANSP:OPAQUE
+X-IMPORT-TYPE:MANUAL
+END:VEVENT
+BEGIN:VEVENT
+UID:will-dentist-20261229@paulsnider.net
+DTSTAMP:20261215T190700Z
+SUMMARY:Will Dentist Appointment
+DTSTART;TZID=America/Chicago:20261229T150000
+DTEND;TZID=America/Chicago:20261229T160000
+LOCATION:LeBlanc & Associates Dentistry for Children\, 14420 Metcalf Ave\, Overland Park\, KS 66223
+DESCRIPTION:Will's dentist appointment\, booked by phone Dec 15\, 2026 for 3:00pm (rescheduled from Sat Dec 19\, which conflicted with his Vipers game). End time assumed 4:00pm.
 STATUS:CONFIRMED
 SEQUENCE:0
 TRANSP:OPAQUE
