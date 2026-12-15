@@ -2566,4 +2566,22 @@ SEQUENCE:0
 TRANSP:TRANSPARENT
 X-IMPORT-TYPE:MANUAL
 END:VEVENT
+BEGIN:VEVENT
+UID:vipers-comets-scrimmage-20261230@paulsnider.net
+DTSTAMP:20261215T002242Z
+SUMMARY:Vipers pre-game scrimmage at KC Comets (tentative)
+DTSTART;TZID=America/Chicago:20261230T163000
+DTEND;TZID=America/Chicago:20261230T170000
+LOCATION:Cable Dahmer Arena\, Independence\, MO
+DESCRIPTION:Possible 30-minute on-field game for the Vipers before the KC Comets game. Slot held 4:30-5:00pm per Amanda Sutherland's message Dec 14. Not confirmed yet.
+END:VEVENT
+BEGIN:VEVENT
+UID:kc-comets-vipers-20261230@paulsnider.net
+DTSTAMP:20261215T002242Z
+SUMMARY:KC Comets game with the Vipers
+DTSTART;TZID=America/Chicago:20261230T190000
+DTEND;TZID=America/Chicago:20261230T210000
+LOCATION:Cable Dahmer Arena\, Independence\, MO
+DESCRIPTION:Vipers team outing to the KC Comets indoor soccer game, wrapping up the fall/winter season. Tickets through Amanda's link: $16 terrace (behind glass) or $24 field side (sidelines, Amanda's lean). Buy as many as needed for the whole family. End time approximate.
+END:VEVENT
 END:VCALENDAR
