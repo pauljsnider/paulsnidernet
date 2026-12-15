@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-14T20:10:00.719236-06:00",
+  "generated_at": "2026-12-15T05:52:19.952254-06:00",
   "local": null,
   "kc_news": {
-    "title": "A baker recreates Kansas City\u2019s historic buildings in gingerbread. This year it's the Folly Theater",
+    "title": "KU professor Roger Shimomura, whose pop art explored Asian American identity, dies at 87",
     "detail": "KCUR \u2022 KC arts & life",
     "source": "KCUR",
-    "url": "https://www.kcur.org/arts-life/2026-12-11/a-baker-recreates-kansas-citys-historic-buildings-in-gingerbread-this-year-its-the-folly-theater"
+    "url": "https://www.kcur.org/arts-life/2026-12-15/ku-professor-roger-shimomura-whose-pop-art-explored-asian-american-identity-dies-at-87"
   },
   "ai": [
     {
@@ -32,9 +32,9 @@
     },
     {
       "name": "Nasdaq",
-      "value": 23587.96,
-      "change_pct": 1.09,
-      "as_of": "2026-12-11"
+      "value": 23308.75,
+      "change_pct": -1.18,
+      "as_of": "2026-12-14"
     }
   ],
   "ticker": {
