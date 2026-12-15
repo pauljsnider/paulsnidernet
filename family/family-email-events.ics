@@ -2584,4 +2584,16 @@ DTEND;TZID=America/Chicago:20261230T210000
 LOCATION:Cable Dahmer Arena\, Independence\, MO
 DESCRIPTION:Vipers team outing to the KC Comets indoor soccer game, wrapping up the fall/winter season. Tickets through Amanda's link: $16 terrace (behind glass) or $24 field side (sidelines, Amanda's lean). Buy as many as needed for the whole family. End time approximate.
 END:VEVENT
+BEGIN:VEVENT
+UID:kids-dentist-20261219@paulsnider.net
+DTSTAMP:20261215T121500Z
+SUMMARY:Kids Dentist Appointment
+DTSTART;TZID=America/Chicago:20261219T080000
+DTEND;TZID=America/Chicago:20261219T090000
+DESCRIPTION:All three kids (Madison\, Will\, Max) have a dentist appointment at 8:00am. Added Dec 15\, 2026 at Paul's request; end time assumed 9:00am. Note: conflicts with Will's Vipers game at 8:25am that morning.
+STATUS:CONFIRMED
+SEQUENCE:0
+TRANSP:OPAQUE
+X-IMPORT-TYPE:MANUAL
+END:VEVENT
 END:VCALENDAR
