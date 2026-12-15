@@ -4,7 +4,7 @@ PRODID:-//Snider Family//Combined Calendar//EN
 X-WR-CALDESC:Combined calendar with all Snider family events
 X-WR-CALNAME:Snider Family Calendar - Combined
 X-COMBINE-MODE:production
-X-COMBINE-TIMESTAMP:2026-12-15T18:54:02.148345+00:00
+X-COMBINE-TIMESTAMP:2026-12-15T19:10:15.754285+00:00
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VTIMEZONE
 TZID:America/Chicago
@@ -2925,12 +2925,30 @@ BEGIN:VEVENT
 SUMMARY:Kids Dentist Appointment
 DTSTART;TZID=America/Chicago:20261219T080000
 DTEND;TZID=America/Chicago:20261219T090000
-DTSTAMP:20261215T121500Z
+DTSTAMP:20261215T190700Z
 UID:kids-dentist-20261219@paulsnider.net
+SEQUENCE:1
+DESCRIPTION:Madison and Max have dentist appointments at 8:00am. Will was 
+ removed from this slot (office confirmed Dec 15\, 2026) because of his 8:2
+ 5am Vipers game\; he is rescheduled to Tue Dec 29 at 3:00pm. End time assu
+ med 9:00am.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-IMPORT-TYPE:MANUAL
+X-SOURCE-CALENDAR:Family Email Events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Will Dentist Appointment
+DTSTART;TZID=America/Chicago:20261229T150000
+DTEND;TZID=America/Chicago:20261229T160000
+DTSTAMP:20261215T190700Z
+UID:will-dentist-20261229@paulsnider.net
 SEQUENCE:0
-DESCRIPTION:All three kids (Madison\, Will\, Max) have a dentist appointme
- nt at 8:00am. Added Dec 15\, 2026 at Paul's request\; end time assumed 9:0
- 0am. Note: conflicts with Will's Vipers game at 8:25am that morning.
+DESCRIPTION:Will's dentist appointment\, booked by phone Dec 15\, 2026 for
+  3:00pm (rescheduled from Sat Dec 19\, which conflicted with his Vipers ga
+ me). End time assumed 4:00pm.
+LOCATION:LeBlanc & Associates Dentistry for Children\, 14420 Metcalf Ave\,
+  Overland Park\, KS 66223
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-IMPORT-TYPE:MANUAL
