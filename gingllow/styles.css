@@ -191,6 +191,16 @@ button { cursor: pointer; }
 .z-btn-outline.small { padding: 6px 12px; font-size: 13px; }
 .z-btn-outline.tiny { padding: 4px 10px; font-size: 12px; }
 
+.z-btn-outline.confirming-discard {
+  border-color: var(--z-amber);
+  background: var(--z-amber-soft);
+  color: var(--z-amber);
+}
+
+.z-btn-outline.confirming-discard:hover {
+  background: #FDE68A;
+}
+
 .z-link-danger {
   border: none;
   background: transparent;

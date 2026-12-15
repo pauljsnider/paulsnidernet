@@ -306,6 +306,8 @@ function saveVotedSet(set) {
 const state = {
   user: null,
   isAuthorized: false,
+  userRole: "teacher", // "admin" | "teacher"
+  userAdminName: "",
   authReady: false,
   teachers: [...TEACHERS],
   firestoreOpenAiKey: "",
@@ -336,6 +338,9 @@ const state = {
     isRecording: false,
     mediaRecorder: null,
     audioChunks: [],
+    dirty: false,
+    confirmingDiscard: false,
+    discardConfirmTimer: null,
     confirmingDelete: false,
     deleteConfirmTimer: null
   }
@@ -410,6 +415,7 @@ const el = {
   highlightsEditorList: document.getElementById("highlightsEditorList"),
   addHighlightBtn: document.getElementById("addHighlightBtn"),
   deleteHouseBtn: document.getElementById("deleteHouseBtn"),
+  cancelEditorBtn: document.getElementById("cancelEditorBtn"),
   saveHouseBtn: document.getElementById("saveHouseBtn"),
   loginModalBackdrop: document.getElementById("loginModalBackdrop"),
   loginForm: document.getElementById("loginForm"),
@@ -433,12 +439,27 @@ function isSignedIn() {
   return Boolean(state.user && state.isAuthorized);
 }
 
+function isOwnerAdmin() {
+  return isSignedIn() && state.userRole === "admin";
+}
+
+function getDefaultTeacherForCurrentUser() {
+  if (state.userRole === "admin") return "";
+  const rawName = String(state.userAdminName || "").toLowerCase();
+  const email = String(state.user?.email || "").toLowerCase();
+  const matched = state.teachers.find((t) => {
+    const last = t.trim().split(/\s+/).pop().toLowerCase();
+    return (rawName && rawName.includes(last)) || (email && email.includes(last));
+  });
+  return matched || "";
+}
+
 function hasAnyOpenAiKey() {
   return Boolean(state.firestoreOpenAiKey || state.localServerHasKey);
 }
 
 function escapeHtml(str) {
-  return String(str || "")
+  return String(str ?? "")
     .replace(/&/g, "&amp;")
     .replace(/</g, "&lt;")
     .replace(/>/g, "&gt;")
@@ -692,9 +713,11 @@ async function toggleVote(houseId) {
    -------------------------------------------------------------------------- */
 function updateAuthUI() {
   const authed = isSignedIn();
+  const admin = isOwnerAdmin();
   el.openLoginBtn.hidden = authed;
   el.addHouseHeaderBtn.hidden = !authed;
-  el.openAiKeyBtn.hidden = !authed;
+  // Only show OpenAI Key setup button to owner/admins (hides tech jargon & protects key from teachers)
+  el.openAiKeyBtn.hidden = !admin;
   el.signOutBtn.hidden = !authed;
   el.emptyAddHouseBtn.hidden = !authed;
   el.emptyLoginBtn.hidden = authed;
@@ -1204,10 +1227,41 @@ function resetDeleteConfirm() {
   el.deleteHouseBtn.disabled = false;
 }
 
+function resetDiscardConfirm() {
+  clearTimeout(state.editor.discardConfirmTimer);
+  state.editor.confirmingDiscard = false;
+  state.editor.discardConfirmTimer = null;
+  el.cancelEditorBtn.textContent = "Cancel";
+  el.cancelEditorBtn.classList.remove("confirming-discard");
+}
+
+function markEditorDirty() {
+  state.editor.dirty = true;
+  if (state.editor.confirmingDiscard) resetDiscardConfirm();
+}
+
+function requestCloseEditorModal() {
+  if (!state.editor.dirty) {
+    closeEditorModal();
+    return;
+  }
+  if (!state.editor.confirmingDiscard) {
+    state.editor.confirmingDiscard = true;
+    el.cancelEditorBtn.textContent = "Discard Changes?";
+    el.cancelEditorBtn.classList.add("confirming-discard");
+    clearTimeout(state.editor.discardConfirmTimer);
+    state.editor.discardConfirmTimer = setTimeout(resetDiscardConfirm, 5000);
+    showToast("Unsaved changes — tap 'Discard Changes?' to close without saving.");
+    return;
+  }
+  closeEditorModal();
+}
+
 function openEditorForCreate() {
   if (!requireTeacherAuth()) return;
   stopActiveRecording(false);
   resetDeleteConfirm();
+  resetDiscardConfirm();
   state.editor = {
     mode: "create",
     editingId: null,
@@ -1218,7 +1272,12 @@ function openEditorForCreate() {
     assistTab: "paper",
     isRecording: false,
     mediaRecorder: null,
-    audioChunks: []
+    audioChunks: [],
+    dirty: false,
+    confirmingDiscard: false,
+    discardConfirmTimer: null,
+    confirmingDelete: false,
+    deleteConfirmTimer: null
   };
   el.editorKicker.textContent = "ADD NEW HOUSE";
   el.editorModalTitle.textContent = "Add a New Gingerbread House";
@@ -1226,7 +1285,7 @@ function openEditorForCreate() {
   el.deleteHouseBtn.hidden = true;
 
   el.inputStudentName.value = "";
-  el.inputTeacher.value = state.teachers[0] || "";
+  el.inputTeacher.value = getDefaultTeacherForCurrentUser();
   el.inputAddress.value = "";
   el.inputPrice.value = "";
   el.inputBeds.value = 3;
@@ -1257,6 +1316,7 @@ function openEditorForEdit(id) {
   closeDetailModal();
   stopActiveRecording(false);
   resetDeleteConfirm();
+  resetDiscardConfirm();
 
   state.editor = {
     mode: "edit",
@@ -1268,7 +1328,12 @@ function openEditorForEdit(id) {
     assistTab: "paper",
     isRecording: false,
     mediaRecorder: null,
-    audioChunks: []
+    audioChunks: [],
+    dirty: false,
+    confirmingDiscard: false,
+    discardConfirmTimer: null,
+    confirmingDelete: false,
+    deleteConfirmTimer: null
   };
 
   if (item.teacher && !state.teachers.includes(item.teacher)) {
@@ -1282,7 +1347,7 @@ function openEditorForEdit(id) {
   el.deleteHouseBtn.hidden = false;
 
   el.inputStudentName.value = item.studentName || "";
-  el.inputTeacher.value = item.teacher || state.teachers[0] || "";
+  el.inputTeacher.value = item.teacher || "";
   el.inputAddress.value = item.address || "";
   el.inputPrice.value = item.price != null ? String(item.price) : "";
   el.inputBeds.value = item.beds ?? 3;
@@ -1312,6 +1377,8 @@ function openEditorForEdit(id) {
 function closeEditorModal() {
   stopActiveRecording(false);
   resetDeleteConfirm();
+  resetDiscardConfirm();
+  state.editor.dirty = false;
   el.editorModalBackdrop.hidden = true;
   document.body.style.overflow = "";
 }
@@ -1361,6 +1428,7 @@ function renderEditorPhotos() {
   el.editorPhotosStrip.querySelectorAll("[data-remove-photo]").forEach((btn) => {
     btn.addEventListener("click", () => {
       state.editor.photos.splice(Number(btn.getAttribute("data-remove-photo")), 1);
+      markEditorDirty();
       renderEditorPhotos();
     });
   });
@@ -1370,6 +1438,7 @@ function renderEditorPhotos() {
       const idx = Number(btn.getAttribute("data-cover-idx"));
       const [picked] = state.editor.photos.splice(idx, 1);
       state.editor.photos.unshift(picked);
+      markEditorDirty();
       renderEditorPhotos();
     });
   });
@@ -1401,26 +1470,48 @@ function renderHighlightsEditor() {
   el.highlightsEditorList.querySelectorAll("[data-hl-idx]").forEach((input) => {
     input.addEventListener("input", () => {
       state.editor.highlights[Number(input.getAttribute("data-hl-idx"))] = input.value;
+      markEditorDirty();
     });
   });
 
   el.highlightsEditorList.querySelectorAll("[data-hl-del]").forEach((btn) => {
     btn.addEventListener("click", () => {
       state.editor.highlights.splice(Number(btn.getAttribute("data-hl-del")), 1);
+      markEditorDirty();
       renderHighlightsEditor();
     });
   });
 }
 
+function isPlaceholderStudentName(name) {
+  const n = String(name || "").trim().toLowerCase();
+  if (!n) return true;
+  return [
+    "unknown",
+    "n/a",
+    "na",
+    "none",
+    "null",
+    "student",
+    "anonymous",
+    "unnamed",
+    "not specified",
+    "not provided",
+    "5th grader",
+    "fifth grader",
+    "kid"
+  ].includes(n);
+}
+
 function applyOpenAiListingResult(scanned) {
-  if (!el.inputStudentName.value.trim() && scanned.studentName) {
-    el.inputStudentName.value = scanned.studentName;
+  if (!el.inputStudentName.value.trim() && !isPlaceholderStudentName(scanned.studentName)) {
+    el.inputStudentName.value = String(scanned.studentName).trim();
   }
   if (scanned.address) el.inputAddress.value = scanned.address;
-  if (scanned.price != null) el.inputPrice.value = String(scanned.price);
-  if (scanned.beds != null) el.inputBeds.value = scanned.beds;
-  if (scanned.baths != null) el.inputBaths.value = scanned.baths;
-  if (scanned.sqin != null) el.inputSqin.value = scanned.sqin;
+  if (scanned.price != null && Number(scanned.price) >= 0) el.inputPrice.value = String(Math.round(Number(scanned.price)));
+  if (scanned.beds != null && Number(scanned.beds) >= 0) el.inputBeds.value = Math.round(Number(scanned.beds));
+  if (scanned.baths != null && Number(scanned.baths) >= 0) el.inputBaths.value = Math.round(Number(scanned.baths));
+  if (scanned.sqin != null && Number(scanned.sqin) >= 0) el.inputSqin.value = Math.round(Number(scanned.sqin));
   if (scanned.style) el.inputStyle.value = scanned.style;
   if (scanned.description) el.inputDescription.value = scanned.description;
   if (scanned.rawTranscript) el.inputTranscript.value = scanned.rawTranscript;
@@ -1428,6 +1519,7 @@ function applyOpenAiListingResult(scanned) {
     state.editor.highlights = [...scanned.highlights];
     renderHighlightsEditor();
   }
+  markEditorDirty();
 }
 
 /* --------------------------------------------------------------------------
@@ -1501,8 +1593,8 @@ async function scanPaperWithOpenAI() {
       const systemPrompt =
         "You are Gingllow, a playful Zillow-style real estate assistant for 5th-grade gingerbread houses. " +
         "Read the student's handwritten paper carefully and return ONLY valid JSON with keys: " +
-        "address (string), price (integer), beds (integer), baths (integer), sqin (integer), style (string), " +
-        "studentName (string), highlights (array of 3-7 short strings), rawTranscript (string), description (2-4 sentence Zillow-style listing).";
+        "address (string), price (non-negative integer), beds (non-negative integer), baths (non-negative integer), sqin (non-negative integer), style (string), " +
+        "studentName (string — empty string '' if no name is written, NEVER write 'Unknown'), highlights (array of 3-7 short strings), rawTranscript (string), description (2-4 sentence Zillow-style listing).";
       listing = await callOpenAiDirectChat([
         { role: "system", content: systemPrompt },
         {
@@ -1633,8 +1725,8 @@ async function sendVoiceToOpenAI({ audioBlob, transcript }) {
       const systemPrompt =
         "You are Gingllow, a playful Zillow-style real estate assistant for 5th-grade gingerbread houses. " +
         "Turn the student's dictated description into ONLY valid JSON with keys: " +
-        "address (string), price (integer), beds (integer), baths (integer), sqin (integer), style (string), " +
-        "studentName (string), highlights (array of 3-7 short strings), rawTranscript (string), description (2-4 sentence Zillow-style listing).";
+        "address (string), price (non-negative integer), beds (non-negative integer), baths (non-negative integer), sqin (non-negative integer), style (string), " +
+        "studentName (string — empty string '' if no name was spoken, NEVER write 'Unknown'), highlights (array of 3-7 short strings based strictly on what they said), rawTranscript (string), description (2-4 sentence Zillow-style listing).";
       listing = await callOpenAiDirectChat([
         { role: "system", content: systemPrompt },
         {
@@ -1697,6 +1789,24 @@ async function submitHouseForm(e) {
     return;
   }
 
+  const teacher = el.inputTeacher.value.trim();
+  if (!teacher) {
+    showToast("Please select a 5th grade teacher.");
+    el.inputTeacher.focus();
+    return;
+  }
+
+  const rawPriceStr = el.inputPrice.value.trim();
+  if (rawPriceStr.startsWith("-")) {
+    showToast("Asking price can't be negative — enter $0 or more.");
+    el.inputPrice.focus();
+    return;
+  }
+
+  const bedsVal = Math.max(0, Math.round(Number(el.inputBeds.value) || 0));
+  const bathsVal = Math.max(0, Math.round(Number(el.inputBaths.value) || 0));
+  const sqinVal = Math.max(0, Math.round(Number(el.inputSqin.value) || 0));
+
   el.saveHouseBtn.disabled = true;
   const origLabel = el.saveHouseBtn.textContent;
   el.saveHouseBtn.textContent = "Saving...";
@@ -1722,12 +1832,12 @@ async function submitHouseForm(e) {
       id: houseId,
       isExample: existing ? Boolean(existing.isExample) : false,
       studentName,
-      teacher: el.inputTeacher.value || state.teachers[0],
+      teacher,
       address: el.inputAddress.value.trim() || `${studentName}'s Gingerbread House`,
-      price: parsePriceInput(el.inputPrice.value),
-      beds: Number(el.inputBeds.value) || 0,
-      baths: Number(el.inputBaths.value) || 0,
-      sqin: Number(el.inputSqin.value) || 0,
+      price: parsePriceInput(rawPriceStr),
+      beds: bedsVal,
+      baths: bathsVal,
+      sqin: sqinVal,
       style: el.inputStyle.value.trim() || "Gingerbread Home",
       description: el.inputDescription.value.trim(),
       highlights: state.editor.highlights.map((x) => x.trim()).filter(Boolean),
@@ -1883,7 +1993,10 @@ async function handleGoogleLogin() {
    Modal 4: OpenAI Key (Stored in Auth-Protected Firestore + Local Fallback)
    -------------------------------------------------------------------------- */
 function openKeyModal() {
-  if (!requireTeacherAuth()) return;
+  if (!isOwnerAdmin()) {
+    showToast("Only site admins can change the OpenAI API key.");
+    return;
+  }
   el.inputOpenAiKey.value = "";
   el.keyModalBackdrop.hidden = false;
   el.inputOpenAiKey.focus();
@@ -2020,11 +2133,27 @@ function bindEvents() {
     if (state.activeDetailId) openEditorForEdit(state.activeDetailId);
   });
 
-  // Editor Modal
-  document.getElementById("closeEditorBtn").addEventListener("click", closeEditorModal);
-  document.getElementById("cancelEditorBtn").addEventListener("click", closeEditorModal);
+  // Editor Modal (guards unsaved work against accidental Cancel / backdrop misclick)
+  document.getElementById("closeEditorBtn").addEventListener("click", requestCloseEditorModal);
+  el.cancelEditorBtn.addEventListener("click", requestCloseEditorModal);
   el.editorModalBackdrop.addEventListener("click", (e) => {
-    if (e.target === el.editorModalBackdrop) closeEditorModal();
+    if (e.target === el.editorModalBackdrop) requestCloseEditorModal();
+  });
+
+  [
+    el.inputStudentName,
+    el.inputTeacher,
+    el.inputAddress,
+    el.inputPrice,
+    el.inputBeds,
+    el.inputBaths,
+    el.inputSqin,
+    el.inputStyle,
+    el.inputDescription,
+    el.inputTranscript
+  ].forEach((field) => {
+    field.addEventListener("input", markEditorDirty);
+    field.addEventListener("change", markEditorDirty);
   });
 
   async function handleHouseFiles(inputEl) {
@@ -2033,6 +2162,7 @@ function bindEvents() {
       if (!file.type.startsWith("image/")) continue;
       const dataUrl = await fileToCompressedDataUrl(file);
       state.editor.photos.push(dataUrl);
+      markEditorDirty();
     }
     inputEl.value = "";
     renderEditorPhotos();
@@ -2043,6 +2173,7 @@ function bindEvents() {
     if (!file || !file.type.startsWith("image/")) return;
     const dataUrl = await fileToCompressedDataUrl(file, 1400, 0.82);
     state.editor.handwritingPhoto = dataUrl;
+    markEditorDirty();
     inputEl.value = "";
     setScanStatus("Paper loaded! Tap 'Scan Paper with OpenAI' to fill in the listing.", "");
     renderEditorPaper();
@@ -2055,6 +2186,7 @@ function bindEvents() {
 
   el.removePaperBtn.addEventListener("click", () => {
     state.editor.handwritingPhoto = "";
+    markEditorDirty();
     setScanStatus("", "");
     renderEditorPaper();
   });
@@ -2107,7 +2239,7 @@ function bindEvents() {
     if (e.key !== "Escape") return;
     if (!el.loginModalBackdrop.hidden) closeLoginModal();
     else if (!el.keyModalBackdrop.hidden) closeKeyModal();
-    else if (!el.editorModalBackdrop.hidden) closeEditorModal();
+    else if (!el.editorModalBackdrop.hidden) requestCloseEditorModal();
     else if (!el.detailModalBackdrop.hidden) closeDetailModal();
   });
 }
@@ -2118,13 +2250,18 @@ function initFirebaseListeners() {
   onAuthStateChanged(auth, async (user) => {
     state.user = user;
     state.isAuthorized = false;
+    state.userRole = "teacher";
+    state.userAdminName = "";
     state.authReady = true;
 
     if (user && user.email) {
       try {
         const adminSnap = await getDoc(doc(db, "gingllow_admins", user.email.toLowerCase()));
         if (adminSnap.exists()) {
+          const data = adminSnap.data() || {};
           state.isAuthorized = true;
+          state.userRole = data.role === "admin" ? "admin" : "teacher";
+          state.userAdminName = String(data.name || "");
         } else {
           await signOut(auth);
           state.user = null;

@@ -8,6 +8,11 @@ service cloud.firestore {
         && exists(/databases/$(database)/documents/gingllow_admins/$(request.auth.token.email.lower()));
     }
 
+    function isOwnerAdmin() {
+      return isTeacherAdmin()
+        && get(/databases/$(database)/documents/gingllow_admins/$(request.auth.token.email.lower())).data.role == 'admin';
+    }
+
     // Private allowlist of authorized teacher/admin emails (no listing; self-check only)
     match /gingllow_admins/{email} {
       allow get: if request.auth != null
@@ -40,7 +45,7 @@ service cloud.firestore {
       }
     }
 
-    // Gingllow Photos (used automatically when Firebase Storage bucket is not provisioned)
+    // Gingllow Photos (free-tier Firestore photo storage)
     match /gingllow_photos/{photoId} {
       allow read: if true;
       allow create, update, delete: if isTeacherAdmin();
@@ -52,9 +57,10 @@ service cloud.firestore {
       allow write: if isTeacherAdmin();
     }
 
-    // Private OpenAI API Key — strictly locked to authorized teacher/admin accounts
+    // Private OpenAI API Key — teachers can read to scan/dictate; only admins can overwrite
     match /gingllow_config/{docId} {
-      allow read, write: if isTeacherAdmin();
+      allow read: if isTeacherAdmin();
+      allow write: if isOwnerAdmin();
     }
   }
 }
