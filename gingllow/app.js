@@ -335,7 +335,9 @@ const state = {
     assistTab: "paper",
     isRecording: false,
     mediaRecorder: null,
-    audioChunks: []
+    audioChunks: [],
+    confirmingDelete: false,
+    deleteConfirmTimer: null
   }
 };
 
@@ -1193,9 +1195,19 @@ function requireTeacherAuth() {
   return false;
 }
 
+function resetDeleteConfirm() {
+  clearTimeout(state.editor.deleteConfirmTimer);
+  state.editor.confirmingDelete = false;
+  state.editor.deleteConfirmTimer = null;
+  el.deleteHouseBtn.textContent = "Delete House";
+  el.deleteHouseBtn.classList.remove("confirming");
+  el.deleteHouseBtn.disabled = false;
+}
+
 function openEditorForCreate() {
   if (!requireTeacherAuth()) return;
   stopActiveRecording(false);
+  resetDeleteConfirm();
   state.editor = {
     mode: "create",
     editingId: null,
@@ -1244,6 +1256,7 @@ function openEditorForEdit(id) {
 
   closeDetailModal();
   stopActiveRecording(false);
+  resetDeleteConfirm();
 
   state.editor = {
     mode: "edit",
@@ -1298,6 +1311,7 @@ function openEditorForEdit(id) {
 
 function closeEditorModal() {
   stopActiveRecording(false);
+  resetDeleteConfirm();
   el.editorModalBackdrop.hidden = true;
   document.body.style.overflow = "";
 }
@@ -1741,7 +1755,20 @@ async function submitHouseForm(e) {
 async function deleteCurrentHouse() {
   if (!requireTeacherAuth()) return;
   if (state.editor.mode !== "edit" || !state.editor.editingId) return;
-  if (!window.confirm("Remove this gingerbread house from Gingllow?")) return;
+
+  // In-page two-step confirmation (works in every mobile webview & automated browser — no window.confirm)
+  if (!state.editor.confirmingDelete) {
+    state.editor.confirmingDelete = true;
+    el.deleteHouseBtn.textContent = "Confirm Delete";
+    el.deleteHouseBtn.classList.add("confirming");
+    clearTimeout(state.editor.deleteConfirmTimer);
+    state.editor.deleteConfirmTimer = setTimeout(resetDeleteConfirm, 6000);
+    return;
+  }
+
+  clearTimeout(state.editor.deleteConfirmTimer);
+  el.deleteHouseBtn.disabled = true;
+  el.deleteHouseBtn.textContent = "Deleting...";
 
   try {
     const existing = getAllListings().find((x) => x.id === state.editor.editingId);
@@ -1757,6 +1784,7 @@ async function deleteCurrentHouse() {
     closeEditorModal();
     showToast("House removed.");
   } catch (err) {
+    resetDeleteConfirm();
     showToast(err.message || "Could not delete house.");
   }
 }

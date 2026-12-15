@@ -197,10 +197,24 @@ button { cursor: pointer; }
   color: var(--z-red);
   font-size: 13px;
   font-weight: 700;
-  padding: 4px 2px;
+  padding: 6px 8px;
+  border-radius: var(--z-radius-sm);
+  transition: background 0.15s ease, color 0.15s ease;
 }
 
 .z-link-danger:hover { text-decoration: underline; }
+
+.z-link-danger.confirming {
+  background: var(--z-red);
+  color: #FFFFFF;
+  padding: 8px 13px;
+  text-decoration: none;
+}
+
+.z-link-danger.confirming:hover {
+  background: #B4191F;
+  text-decoration: none;
+}
 
 /* --------------------------------------------------------------------------
    Filter Bar
