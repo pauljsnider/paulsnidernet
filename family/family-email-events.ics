@@ -2345,14 +2345,14 @@ X-IMPORT-TYPE:EMAIL-INVITE
 END:VEVENT
 BEGIN:VEVENT
 UID:creative-planning-review-20261218@paulsnider.net
-DTSTAMP:20261208T003300Z
+DTSTAMP:20261215T115300Z
 SUMMARY:Creative Planning Review Meeting
-DTSTART;TZID=America/Chicago:20261218T100000
-DTEND;TZID=America/Chicago:20261218T110000
+DTSTART;TZID=America/Chicago:20270106T133000
+DTEND;TZID=America/Chicago:20270106T143000
 LOCATION:Creative Planning\, 5454 W 110th St\, Overland Park\, KS (or Zoom)
-DESCRIPTION:Yearly review meeting with Justin Cole (CPPWM Review Meeting\, booked through his calendar link). Zoom or in person at the Overland Park office.
+DESCRIPTION:Yearly review meeting with Justin Cole (CPPWM Review Meeting). Rescheduled Dec 15\, 2026 through Justin's Bookings calendar from Dec 18 to Wed Jan 6\, 2027\, 1:30pm. In person at the Overland Park office (or Zoom).
 STATUS:CONFIRMED
-SEQUENCE:0
+SEQUENCE:1
 TRANSP:OPAQUE
 X-IMPORT-TYPE:MANUAL
 END:VEVENT
