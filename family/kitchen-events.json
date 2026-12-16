@@ -1,76 +1,7 @@
 {
-  "generated_at": "2026-12-15T13:10:15.850432-06:00",
+  "generated_at": "2026-12-16T04:40:03.302861-06:00",
   "timezone": "America/Chicago",
   "events": [
-    {
-      "summary": "DAY 4",
-      "start": "2026-12-15",
-      "end": "2026-12-16",
-      "all_day": true,
-      "location": "",
-      "source": "Overland Trail Elementary",
-      "children": []
-    },
-    {
-      "summary": "Max: PE",
-      "start": "2026-12-15",
-      "end": "2026-12-16",
-      "all_day": true,
-      "location": "Overland Trail Elementary",
-      "source": "Family Email Events",
-      "children": [
-        "Max"
-      ]
-    },
-    {
-      "summary": "Spirit Week: Toasty Tuesday",
-      "start": "2026-12-15",
-      "end": "2026-12-16",
-      "all_day": true,
-      "location": "Overland Trail Elementary",
-      "source": "Family Email Events",
-      "children": []
-    },
-    {
-      "summary": "Paul Flight to Minneapolis (DL1635 / DL1657)",
-      "start": "2026-12-15T06:00:00-06:00",
-      "end": "2026-12-15T23:28:00-06:00",
-      "all_day": false,
-      "location": "Kansas City (MCI) to Minneapolis (MSP)",
-      "source": "Family Email Events",
-      "children": []
-    },
-    {
-      "summary": "Family Christmas Caroling (Religious Ed)",
-      "start": "2026-12-15T16:30:00-06:00",
-      "end": "2026-12-15T17:45:00-06:00",
-      "all_day": false,
-      "location": "St. Michael the Archangel, 14251 Nall Ave, Leawood, KS 66223",
-      "source": "Family Email Events",
-      "children": []
-    },
-    {
-      "summary": "Madison: Gymnastics",
-      "start": "2026-12-15T17:00:00-06:00",
-      "end": "2026-12-15T17:55:00-06:00",
-      "all_day": false,
-      "location": "",
-      "source": "Family Email Events",
-      "children": [
-        "Madison"
-      ]
-    },
-    {
-      "summary": "Madison Tutor w/ Ava",
-      "start": "2026-12-15T19:15:00-06:00",
-      "end": "2026-12-15T20:15:00-06:00",
-      "all_day": false,
-      "location": "",
-      "source": "Family Email Events",
-      "children": [
-        "Madison"
-      ]
-    },
     {
       "summary": "DAY 5",
       "start": "2026-12-16",
@@ -875,19 +806,6 @@
       ]
     },
     {
-      "summary": "PTO Skate Party",
-      "start": "2027-01-08",
-      "end": "2027-01-09",
-      "all_day": true,
-      "location": "Skate City Overland Park, 10440 Mastin St, Overland Park, KS 66212, USA",
-      "source": "Overland Trail Elementary",
-      "children": [
-        "Madison",
-        "Will",
-        "Max"
-      ]
-    },
-    {
       "summary": "Will: PE",
       "start": "2027-01-08",
       "end": "2027-01-09",
@@ -1201,6 +1119,19 @@
       "location": "Overland Trail Elementary",
       "source": "Family Email Events",
       "children": [
+        "Max"
+      ]
+    },
+    {
+      "summary": "PTO Skate Party",
+      "start": "2027-01-15",
+      "end": "2027-01-16",
+      "all_day": true,
+      "location": "Skate City Overland Park, 10440 Mastin St, Overland Park, KS 66212, USA",
+      "source": "Overland Trail Elementary",
+      "children": [
+        "Madison",
+        "Will",
         "Max"
       ]
     },
@@ -1541,6 +1472,57 @@
       "all_day": false,
       "location": "14201 Mission Rd\nOverland Park KS",
       "source": "Madison Basketball",
+      "children": [
+        "Madison"
+      ]
+    },
+    {
+      "summary": "DAY 1",
+      "start": "2027-01-26",
+      "end": "2027-01-27",
+      "all_day": true,
+      "location": "",
+      "source": "Overland Trail Elementary",
+      "children": []
+    },
+    {
+      "summary": "Max: Library",
+      "start": "2027-01-26",
+      "end": "2027-01-27",
+      "all_day": true,
+      "location": "Overland Trail Elementary",
+      "source": "Family Email Events",
+      "children": [
+        "Max"
+      ]
+    },
+    {
+      "summary": "Religious Education",
+      "start": "2027-01-26T16:30:00-06:00",
+      "end": "2027-01-26T17:45:00-06:00",
+      "all_day": false,
+      "location": "",
+      "source": "Family Email Events",
+      "children": []
+    },
+    {
+      "summary": "Madison: Gymnastics",
+      "start": "2027-01-26T17:00:00-06:00",
+      "end": "2027-01-26T17:55:00-06:00",
+      "all_day": false,
+      "location": "",
+      "source": "Family Email Events",
+      "children": [
+        "Madison"
+      ]
+    },
+    {
+      "summary": "Madison Tutor w/ Ava",
+      "start": "2027-01-26T19:15:00-06:00",
+      "end": "2027-01-26T20:15:00-06:00",
+      "all_day": false,
+      "location": "",
+      "source": "Family Email Events",
       "children": [
         "Madison"
       ]
