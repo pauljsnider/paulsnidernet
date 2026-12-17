@@ -1,58 +1,7 @@
 {
-  "generated_at": "2026-12-16T21:58:58.976121-06:00",
+  "generated_at": "2026-12-17T06:08:09.614546-06:00",
   "timezone": "America/Chicago",
   "events": [
-    {
-      "summary": "DAY 5",
-      "start": "2026-12-16",
-      "end": "2026-12-17",
-      "all_day": true,
-      "location": "",
-      "source": "Overland Trail Elementary",
-      "children": []
-    },
-    {
-      "summary": "Madison: PE",
-      "start": "2026-12-16",
-      "end": "2026-12-17",
-      "all_day": true,
-      "location": "Overland Trail Elementary",
-      "source": "Family Email Events",
-      "children": [
-        "Madison"
-      ]
-    },
-    {
-      "summary": "Spirit Week: Wintry Wednesday",
-      "start": "2026-12-16",
-      "end": "2026-12-17",
-      "all_day": true,
-      "location": "Overland Trail Elementary",
-      "source": "Family Email Events",
-      "children": []
-    },
-    {
-      "summary": "Will: PE",
-      "start": "2026-12-16",
-      "end": "2026-12-17",
-      "all_day": true,
-      "location": "Overland Trail Elementary",
-      "source": "Family Email Events",
-      "children": [
-        "Will"
-      ]
-    },
-    {
-      "summary": "Will Basketball: Sun Devils Practice",
-      "start": "2026-12-16T18:00:00-06:00",
-      "end": "2026-12-16T19:00:00-06:00",
-      "all_day": false,
-      "location": "Mission Trail Elementary School\nLeawood, KS, United States",
-      "source": "Will Basketball",
-      "children": [
-        "Will"
-      ]
-    },
     {
       "summary": "DAY 1",
       "start": "2026-12-17",
@@ -1525,6 +1474,37 @@
       "source": "Family Email Events",
       "children": [
         "Madison"
+      ]
+    },
+    {
+      "summary": "DAY 2",
+      "start": "2027-01-27",
+      "end": "2027-01-28",
+      "all_day": true,
+      "location": "",
+      "source": "Overland Trail Elementary",
+      "children": []
+    },
+    {
+      "summary": "Will: Library",
+      "start": "2027-01-27",
+      "end": "2027-01-28",
+      "all_day": true,
+      "location": "Overland Trail Elementary",
+      "source": "Family Email Events",
+      "children": [
+        "Will"
+      ]
+    },
+    {
+      "summary": "Will Basketball: Sun Devils Practice",
+      "start": "2027-01-27T18:00:00-06:00",
+      "end": "2027-01-27T19:00:00-06:00",
+      "all_day": false,
+      "location": "Mission Trail Elementary School\nLeawood, KS, United States",
+      "source": "Will Basketball",
+      "children": [
+        "Will"
       ]
     }
   ],
