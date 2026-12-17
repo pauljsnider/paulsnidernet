@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:24:00.315273-06:00",
+  "generated_at": "2026-12-17T15:39:28.416051-06:00",
   "local": null,
   "kc_news": {
     "title": "City Market offers Kansas City shoppers a taste of summer (and heated sheds) in winter",
@@ -9,18 +9,18 @@
   },
   "ai": [
     {
+      "title": "To adapt an AI model to a small device, keep its training notes concise",
+      "detail": "MIT News \u2022 AI & science",
+      "date": "2026-12-17",
+      "source": "MIT News",
+      "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217"
+    },
+    {
       "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
       "detail": "MIT News \u2022 AI & science",
       "date": "2026-12-09",
       "source": "MIT News",
       "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210"
-    },
-    {
-      "title": "Tackling society\u2019s biggest challenges with interdisciplinary expertise",
-      "detail": "MIT News \u2022 AI & science",
-      "date": "2026-12-09",
-      "source": "MIT News",
-      "url": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209"
     }
   ],
   "markets": [
@@ -40,8 +40,8 @@
   "ticker": {
     "ticker": "FTV",
     "name": "Fortive",
-    "value": 63.32,
-    "change_pct": 0.89,
+    "value": 63.63,
+    "change_pct": 1.39,
     "as_of": "2026-12-17"
   }
 }
