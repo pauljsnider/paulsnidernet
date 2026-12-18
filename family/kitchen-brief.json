@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:39:13.095394-06:00",
+  "generated_at": "2026-12-18T09:03:14.123624-06:00",
   "local": null,
   "kc_news": {
     "title": "City Market offers Kansas City shoppers a taste of summer (and heated sheds) in winter",
@@ -26,9 +26,9 @@
   "markets": [
     {
       "name": "S&P 500",
-      "value": 6974.08,
-      "change_pct": 1.17,
-      "as_of": "2026-12-16"
+      "value": 7196.6,
+      "change_pct": 3.19,
+      "as_of": "2026-12-17"
     },
     {
       "name": "Nasdaq",
@@ -40,8 +40,8 @@
   "ticker": {
     "ticker": "FTV",
     "name": "Fortive",
-    "value": 63.63,
-    "change_pct": 1.39,
-    "as_of": "2026-12-17"
+    "value": 64.13,
+    "change_pct": 0.79,
+    "as_of": "2026-12-18"
   }
 }
