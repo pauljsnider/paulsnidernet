@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:47:09.694801-06:00",
+  "generated_at": "2026-12-17T18:50:32.538805-06:00",
   "timezone": "America/Chicago",
   "events": [
     {
@@ -243,11 +243,11 @@
       ]
     },
     {
-      "summary": "Tentative: Indoor Soccer Camp",
-      "start": "2026-12-21T09:00:00-06:00",
-      "end": "2026-12-21T12:00:00-06:00",
+      "summary": "Gingerbread Houses - Kids",
+      "start": "2026-12-21T13:00:00-06:00",
+      "end": "2026-12-21T14:00:00-06:00",
       "all_day": false,
-      "location": "All American Indoor Sports, 8875 Rosehill Road, Lenexa, KS",
+      "location": "",
       "source": "Family Email Events",
       "children": []
     },
@@ -279,15 +279,6 @@
       "end": "2026-12-21T22:30:00-06:00",
       "all_day": false,
       "location": "GEHA Field at Arrowhead Stadium, Kansas City",
-      "source": "Family Email Events",
-      "children": []
-    },
-    {
-      "summary": "Tentative: Indoor Soccer Camp",
-      "start": "2026-12-22T09:00:00-06:00",
-      "end": "2026-12-22T12:00:00-06:00",
-      "all_day": false,
-      "location": "All American Indoor Sports, 8875 Rosehill Road, Lenexa, KS",
       "source": "Family Email Events",
       "children": []
     },
@@ -330,15 +321,6 @@
       "children": [
         "Madison"
       ]
-    },
-    {
-      "summary": "Tentative: Indoor Soccer Camp",
-      "start": "2026-12-23T09:00:00-06:00",
-      "end": "2026-12-23T12:00:00-06:00",
-      "all_day": false,
-      "location": "All American Indoor Sports, 8875 Rosehill Road, Lenexa, KS",
-      "source": "Family Email Events",
-      "children": []
     },
     {
       "summary": "Grandma + Grandpa Pickup - Madison, Will, Max",
