@@ -2609,4 +2609,17 @@ SEQUENCE:0
 TRANSP:OPAQUE
 X-IMPORT-TYPE:MANUAL
 END:VEVENT
+BEGIN:VEVENT
+UID:martin-city-lunch-20261222@paulsnider.net
+DTSTAMP:20261218T004600Z
+SUMMARY:Lunch at Martin City Pizza & Taproom (Family)
+DTSTART;TZID=America/Chicago:20261222T113000
+DTEND;TZID=America/Chicago:20261222T133000
+LOCATION:Martin City Pizza & Taproom\, 410 E 135th St\, Kansas City\, MO 64145
+DESCRIPTION:Family lunch during family-in-town week. Reserved on Toast for 8 guests (party of 9; the 9th will be handled on arrival). Table held 15 minutes; 2-hour limit; 20% gratuity for parties of 6+. Confirmation sent to paul@paulsnider.net. Restaurant phone (816) 268-2222.
+STATUS:CONFIRMED
+SEQUENCE:0
+TRANSP:OPAQUE
+X-IMPORT-TYPE:MANUAL
+END:VEVENT
 END:VCALENDAR
