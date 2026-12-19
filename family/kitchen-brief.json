@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T23:02:23.057597-06:00",
+  "generated_at": "2026-12-19T04:43:32.832840-06:00",
   "local": null,
   "kc_news": {
-    "title": "City Market offers Kansas City shoppers a taste of summer (and heated sheds) in winter",
+    "title": "Looking for Christmas activities around Kansas City? Try these affordable, family-friendly options",
     "detail": "KCUR \u2022 KC arts & life",
     "source": "KCUR",
-    "url": "https://www.kcur.org/arts-life/2026-12-17/kansas-city-river-market-winter"
+    "url": "https://www.kcur.org/arts-life/2026-12-19/christmas-activities-kansas-city-affordable-family-friendly"
   },
   "ai": [
     {
@@ -23,14 +23,7 @@
       "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217"
     }
   ],
-  "markets": [
-    {
-      "name": "S&P 500",
-      "value": 7196.6,
-      "change_pct": 3.19,
-      "as_of": "2026-12-17"
-    }
-  ],
+  "markets": [],
   "ticker": {
     "ticker": "FTV",
     "name": "Fortive",
