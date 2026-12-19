@@ -4,7 +4,7 @@ PRODID:-//Snider Family//Combined Calendar//EN
 X-WR-CALDESC:Combined calendar with all Snider family events
 X-WR-CALNAME:Snider Family Calendar - Combined
 X-COMBINE-MODE:production
-X-COMBINE-TIMESTAMP:2026-12-19T16:18:19.601402+00:00
+X-COMBINE-TIMESTAMP:2026-12-19T16:29:07.782312+00:00
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VTIMEZONE
 TZID:America/Chicago
@@ -2938,6 +2938,40 @@ DESCRIPTION:Gingerbread house making with the kids. From Robin's Outlook i
  nvite sent Dec 12\, 2026 (organizer Robin Snider)\; the invite listed the 
  location as Microsoft Teams Meeting\, which appears to be an Outlook defau
  lt. Added Dec 17 after Paul asked why it was not on the calendar.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-IMPORT-TYPE:MANUAL
+X-SOURCE-CALENDAR:Family Email Events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Max Dentist Appointment
+DTSTART;TZID=America/Chicago:20270119T080000
+DTEND;TZID=America/Chicago:20270119T081500
+DTSTAMP:20261219T162832Z
+UID:max-dentist-20270119@paulsnider.net
+SEQUENCE:0
+DESCRIPTION:Max's dentist appointment (15 minutes) from Robin's Outlook in
+ vite sent Dec 19\, 2026. The invite listed the location as Microsoft Teams
+  Meeting\, an Outlook default\; actual location is LeBlanc.
+LOCATION:LeBlanc & Associates Dentistry for Children\, 14420 Metcalf Ave\,
+  Overland Park\, KS 66223
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+X-IMPORT-TYPE:MANUAL
+X-SOURCE-CALENDAR:Family Email Events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Madison & Max Dentist Appointment
+DTSTART;TZID=America/Chicago:20270619T080000
+DTEND;TZID=America/Chicago:20270619T090000
+DTSTAMP:20261219T162832Z
+UID:madison-max-dentist-20270619@paulsnider.net
+SEQUENCE:0
+DESCRIPTION:Madison and Max's next regular dentist checkup\, from Robin's 
+ Outlook invite sent Dec 19\, 2026. The invite listed the location as Micro
+ soft Teams Meeting\, an Outlook default\; actual location is LeBlanc.
+LOCATION:LeBlanc & Associates Dentistry for Children\, 14420 Metcalf Ave\,
+  Overland Park\, KS 66223
 STATUS:CONFIRMED
 TRANSP:OPAQUE
 X-IMPORT-TYPE:MANUAL

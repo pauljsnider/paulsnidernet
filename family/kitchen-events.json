@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:18:19.711002-06:00",
+  "generated_at": "2026-12-19T10:29:07.873908-06:00",
   "timezone": "America/Chicago",
   "events": [
     {
@@ -974,6 +974,17 @@
       "end": "2027-01-20",
       "all_day": true,
       "location": "Overland Trail Elementary",
+      "source": "Family Email Events",
+      "children": [
+        "Max"
+      ]
+    },
+    {
+      "summary": "Max Dentist Appointment",
+      "start": "2027-01-19T08:00:00-06:00",
+      "end": "2027-01-19T08:15:00-06:00",
+      "all_day": false,
+      "location": "LeBlanc & Associates Dentistry for Children, 14420 Metcalf Ave, Overland Park, KS 66223",
       "source": "Family Email Events",
       "children": [
         "Max"
