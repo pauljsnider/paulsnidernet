@@ -1,45 +1,7 @@
 {
-  "generated_at": "2026-12-19T20:57:08.211430-06:00",
+  "generated_at": "2026-12-20T05:25:16.495963-06:00",
   "timezone": "America/Chicago",
   "events": [
-    {
-      "summary": "Family in Town",
-      "start": "2026-12-19",
-      "end": "2026-12-26",
-      "all_day": true,
-      "location": "",
-      "source": "Family Email Events",
-      "children": []
-    },
-    {
-      "summary": "Kids Dentist Appointment",
-      "start": "2026-12-19T08:00:00-06:00",
-      "end": "2026-12-19T09:00:00-06:00",
-      "all_day": false,
-      "location": "",
-      "source": "Family Email Events",
-      "children": []
-    },
-    {
-      "summary": "Will Soccer: Vipers FC U8B @ Wolfpack KC",
-      "start": "2026-12-19T08:25:00-06:00",
-      "end": "2026-12-19T09:25:00-06:00",
-      "all_day": false,
-      "location": "",
-      "source": "Will Soccer - Vipers FC U8B",
-      "children": [
-        "Will"
-      ]
-    },
-    {
-      "summary": "KC Mavericks vs Idaho Steelheads - Star Wars Night",
-      "start": "2026-12-19T18:05:00-06:00",
-      "end": "2026-12-19T20:35:00-06:00",
-      "all_day": false,
-      "location": "Cable Dahmer Arena",
-      "source": "Family Email Events",
-      "children": []
-    },
     {
       "summary": "No School - Madison, Will, Max",
       "start": "2026-12-21",
