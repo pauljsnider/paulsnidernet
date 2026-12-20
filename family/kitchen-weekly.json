@@ -1,159 +1,62 @@
 {
   "version": 1,
   "timezone": "America/Chicago",
-  "generated_at": "2026-12-13T16:03:58.891Z",
-  "expires_at": "2026-12-21T06:00:00.000Z",
-  "week_start": "2026-12-14",
-  "week_end": "2026-12-21",
+  "generated_at": "2026-12-20T16:03:55.328Z",
+  "expires_at": "2026-12-28T06:00:00.000Z",
+  "week_start": "2026-12-21",
+  "week_end": "2026-12-28",
   "children": {
-    "Madison": [
-      {
-        "kind": "reminder",
-        "text": "Spirit week: Mon red/white, Tue fun socks, Wed sweater, Thu hat, Fri pajamas",
-        "date": null,
-        "expires_at": "2026-12-21T06:00:00.000Z",
-        "source": "School newsletter",
-        "source_date": "2026-12-11"
-      },
-      {
-        "kind": "specials",
-        "text": "Mon: Spanish; Tue: Art; Wed: PE; Thu: Library (books).",
-        "date": null,
-        "expires_at": "2026-12-21T06:00:00.000Z",
-        "source": "School newsletter",
-        "source_date": "2026-12-11"
-      },
-      {
-        "kind": "bring",
-        "text": "Bring a Nut Safer snack and water bottle daily.",
-        "date": null,
-        "expires_at": "2026-12-21T06:00:00.000Z",
-        "source": "School newsletter",
-        "source_date": "2026-12-11"
-      },
-      {
-        "kind": "learning",
-        "text": "Reading: Don Quixote; Phonics: Open, Simple Multisyllable",
-        "date": null,
-        "expires_at": "2026-12-21T06:00:00.000Z",
-        "source": "School newsletter",
-        "source_date": "2026-12-11"
-      },
-      {
-        "kind": "learning",
-        "text": "Math - Adding Fractions & Subtracting Fractions",
-        "date": null,
-        "expires_at": "2026-12-21T06:00:00.000Z",
-        "source": "School newsletter",
-        "source_date": "2026-12-11"
-      },
-      {
-        "kind": "learning",
-        "text": "Science - Unit 3: Changes in Matter",
-        "date": null,
-        "expires_at": "2026-12-21T06:00:00.000Z",
-        "source": "School newsletter",
-        "source_date": "2026-12-11"
-      }
-    ],
+    "Madison": [],
     "Will": [
       {
-        "kind": "reminder",
-        "text": "Spirit week: Mon red/white, Tue fun socks, Wed sweater, Thu hat, Fri pajamas",
-        "date": null,
-        "expires_at": "2026-12-21T06:00:00.000Z",
-        "source": "School newsletter",
-        "source_date": "2026-12-11"
-      },
-      {
         "kind": "specials",
-        "text": "Mon: Library (books); Tue: Music; Wed: PE/Spanish; Thu: Spanish/PE.",
+        "text": "Tue: Art; Wed: Library (books); Thu: Music; Fri: PE/Spanish.",
         "date": null,
-        "expires_at": "2026-12-21T06:00:00.000Z",
+        "expires_at": "2026-12-28T06:00:00.000Z",
         "source": "School newsletter",
-        "source_date": "2026-12-11"
+        "source_date": "2026-12-17"
       },
       {
         "kind": "bring",
         "text": "Bring a Nut Safer snack and water bottle daily.",
         "date": null,
-        "expires_at": "2026-12-21T06:00:00.000Z",
+        "expires_at": "2026-12-28T06:00:00.000Z",
         "source": "School newsletter",
-        "source_date": "2026-12-11"
+        "source_date": "2026-12-17"
       },
       {
         "kind": "learning",
-        "text": "Phonics: We will finish lesson 14 over the vowel team oo.",
+        "text": "Phonics: We will begin lesson 15 over the vowel team ou.",
         "date": null,
-        "expires_at": "2026-12-21T06:00:00.000Z",
+        "expires_at": "2026-12-28T06:00:00.000Z",
         "source": "School newsletter",
-        "source_date": "2026-12-11"
+        "source_date": "2026-12-17"
       },
       {
         "kind": "learning",
-        "text": "Math: We will complete lesson 13 over reading and writing 3 digit numbers.",
+        "text": "Math: We will begin lesson 14 over comparing 3 digit numbers.",
         "date": null,
-        "expires_at": "2026-12-21T06:00:00.000Z",
+        "expires_at": "2026-12-28T06:00:00.000Z",
         "source": "School newsletter",
-        "source_date": "2026-12-11"
+        "source_date": "2026-12-17"
       },
       {
         "kind": "learning",
-        "text": "Science/Social Studies: We will conclude our Habitat Unit and complete our final project!",
+        "text": "Amplify: Domain 6 - A House Divided: The American Civil War",
         "date": null,
-        "expires_at": "2026-12-21T06:00:00.000Z",
+        "expires_at": "2026-12-28T06:00:00.000Z",
         "source": "School newsletter",
-        "source_date": "2026-12-11"
+        "source_date": "2026-12-17"
       }
     ],
     "Max": [
       {
-        "kind": "reminder",
-        "text": "Spirit week: Mon red/white, Tue fun socks, Wed sweater, Thu hat, Fri pajamas",
-        "date": null,
-        "expires_at": "2026-12-21T06:00:00.000Z",
-        "source": "School newsletter",
-        "source_date": "2026-12-11"
-      },
-      {
-        "kind": "bring",
-        "text": "Bring a Nut Safer snack and water bottle daily.",
-        "date": null,
-        "expires_at": "2026-12-21T06:00:00.000Z",
-        "source": "School newsletter",
-        "source_date": "2026-12-11"
-      },
-      {
         "kind": "bring",
         "text": "-Please send a water bottle like usual",
         "date": null,
-        "expires_at": "2026-12-21T06:00:00.000Z",
+        "expires_at": "2026-12-28T06:00:00.000Z",
         "source": "School newsletter",
-        "source_date": "2026-12-11"
-      },
-      {
-        "kind": "learning",
-        "text": "Amplify : Domain 5: Farms",
-        "date": null,
-        "expires_at": "2026-12-21T06:00:00.000Z",
-        "source": "School newsletter",
-        "source_date": "2026-12-11"
-      },
-      {
-        "kind": "learning",
-        "text": "95% : Lesson 12: Review and Introduction of O, L, R, C, F, J & W",
-        "date": null,
-        "expires_at": "2026-12-21T06:00:00.000Z",
-        "source": "School newsletter",
-        "source_date": "2026-12-11"
-      },
-      {
-        "kind": "learning",
-        "text": "iReady : Adding to 10",
-        "date": null,
-        "expires_at": "2026-12-21T06:00:00.000Z",
-        "source": "School newsletter",
-        "source_date": "2026-12-11"
+        "source_date": "2026-12-17"
       }
     ]
   }
