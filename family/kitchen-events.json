@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:17:04.971726-06:00",
+  "generated_at": "2026-12-21T07:52:39.736609-06:00",
   "timezone": "America/Chicago",
   "events": [
     {
@@ -1363,6 +1363,24 @@
       "end": "2027-01-29T18:15:00-06:00",
       "all_day": false,
       "location": "Microsoft Teams Meeting",
+      "source": "Family Email Events",
+      "children": []
+    },
+    {
+      "summary": "AFC Championship",
+      "start": "2027-01-31",
+      "end": "2027-02-01",
+      "all_day": true,
+      "location": "",
+      "source": "Family Email Events",
+      "children": []
+    },
+    {
+      "summary": "Andr\u00e9 birthday",
+      "start": "2027-01-31",
+      "end": "2027-02-01",
+      "all_day": true,
+      "location": "",
       "source": "Family Email Events",
       "children": []
     }
