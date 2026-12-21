@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:08:57.592805-06:00",
+  "generated_at": "2026-12-21T16:35:21.993279-06:00",
   "local": null,
   "kc_news": {
     "title": "Looking for Christmas activities around Kansas City? Try these affordable, family-friendly options",
@@ -23,12 +23,25 @@
       "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217"
     }
   ],
-  "markets": [],
+  "markets": [
+    {
+      "name": "S&P 500",
+      "value": 7301.33,
+      "change_pct": 1.46,
+      "as_of": "2026-12-18"
+    },
+    {
+      "name": "Nasdaq",
+      "value": 24888.18,
+      "change_pct": 1.92,
+      "as_of": "2026-12-18"
+    }
+  ],
   "ticker": {
     "ticker": "FTV",
     "name": "Fortive",
-    "value": 64.25,
-    "change_pct": -0.33,
+    "value": 64.38,
+    "change_pct": -0.12,
     "as_of": "2026-12-21"
   }
 }
