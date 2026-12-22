@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:14:59.407898-06:00",
+  "generated_at": "2026-12-22T16:39:31.570101-06:00",
   "local": null,
   "kc_news": {
     "title": "Looking for Christmas activities around Kansas City? Try these affordable, family-friendly options",
@@ -9,18 +9,18 @@
   },
   "ai": [
     {
+      "title": "MIT community members elected to the National Academy of Inventors for 2026",
+      "detail": "MIT News \u2022 AI & science",
+      "date": "2026-12-22",
+      "source": "MIT News",
+      "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222"
+    },
+    {
       "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
       "detail": "MIT News \u2022 AI & science",
       "date": "2026-12-22",
       "source": "MIT News",
       "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222"
-    },
-    {
-      "title": "Concerto Biosciences is tapping into the power of microbial communities",
-      "detail": "MIT News \u2022 AI & science",
-      "date": "2026-12-18",
-      "source": "MIT News",
-      "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218"
     }
   ],
   "markets": [
@@ -40,8 +40,8 @@
   "ticker": {
     "ticker": "FTV",
     "name": "Fortive",
-    "value": 64.46,
-    "change_pct": 0.12,
+    "value": 64.38,
+    "change_pct": 0.0,
     "as_of": "2026-12-22"
   }
 }
