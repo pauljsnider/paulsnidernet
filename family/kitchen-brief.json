@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:55:55.561904-06:00",
+  "generated_at": "2026-12-23T16:27:24.719708-06:00",
   "local": null,
   "kc_news": {
     "title": "Looking for Christmas activities around Kansas City? Try these affordable, family-friendly options",
@@ -40,8 +40,8 @@
   "ticker": {
     "ticker": "FTV",
     "name": "Fortive",
-    "value": 64.5,
-    "change_pct": 0.19,
+    "value": 64.68,
+    "change_pct": 0.47,
     "as_of": "2026-12-23"
   }
 }
