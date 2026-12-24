@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T07:48:04.859077-06:00",
+  "generated_at": "2026-12-24T13:57:40.009096-06:00",
   "local": null,
   "kc_news": {
     "title": "In a fast-growing River Market, shoppers embrace Chinatown Food Market as \u2018a core of our city\u2019",
@@ -9,18 +9,18 @@
   },
   "ai": [
     {
+      "title": "MIT at COP31: Progress beyond the negotiating table",
+      "detail": "MIT News \u2022 AI & science",
+      "date": "2026-12-24",
+      "source": "MIT News",
+      "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224"
+    },
+    {
       "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
       "detail": "MIT News \u2022 AI & science",
       "date": "2026-12-23",
       "source": "MIT News",
       "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223"
-    },
-    {
-      "title": "MIT community members elected to the National Academy of Inventors for 2026",
-      "detail": "MIT News \u2022 AI & science",
-      "date": "2026-12-22",
-      "source": "MIT News",
-      "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222"
     }
   ],
   "markets": [
@@ -40,8 +40,8 @@
   "ticker": {
     "ticker": "FTV",
     "name": "Fortive",
-    "value": 64.68,
-    "change_pct": 0.47,
-    "as_of": "2026-12-23"
+    "value": 65.05,
+    "change_pct": 0.57,
+    "as_of": "2026-12-24"
   }
 }
