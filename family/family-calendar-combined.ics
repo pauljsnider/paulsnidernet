@@ -4,7 +4,7 @@ PRODID:-//Snider Family//Combined Calendar//EN
 X-WR-CALDESC:Combined calendar with all Snider family events
 X-WR-CALNAME:Snider Family Calendar - Combined
 X-COMBINE-MODE:production
-X-COMBINE-TIMESTAMP:2026-12-26T23:33:58.168909+00:00
+X-COMBINE-TIMESTAMP:2026-12-26T23:47:39.715977+00:00
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VTIMEZONE
 TZID:America/Chicago
@@ -3051,7 +3051,7 @@ UID:little-shop-of-horrors-20270214@paulsnider.net
 SEQUENCE:0
 DESCRIPTION:7 tickets\, Tier B Rear Center\, Row M\, seats 10-16. Confirma
  tion B9R3U8P9. E-tickets emailed to Paul. Going: Paul\, Robin\, Madison\, 
- Will\, Max\, Don and Rhonda.
+ Will\, Max\, Don and Wanda.
 LOCATION:The White Theatre at The J\, 5801 W 115th St\, Overland Park\, KS
   66211
 STATUS:CONFIRMED
