@@ -1,34 +1,7 @@
 {
-  "generated_at": "2026-12-25T21:55:53.671201-06:00",
+  "generated_at": "2026-12-26T06:10:15.382887-06:00",
   "timezone": "America/Chicago",
   "events": [
-    {
-      "summary": "U.S. Federal Holiday: Christmas Day",
-      "start": "2026-12-25",
-      "end": "2026-12-26",
-      "all_day": true,
-      "location": "",
-      "source": "Family Email Events",
-      "children": []
-    },
-    {
-      "summary": "US Federal Holiday: Christmas Day",
-      "start": "2026-12-25",
-      "end": "2026-12-26",
-      "all_day": true,
-      "location": "",
-      "source": "Family Email Events",
-      "children": []
-    },
-    {
-      "summary": "Tutoring",
-      "start": "2026-12-25T17:15:00-06:00",
-      "end": "2026-12-25T18:15:00-06:00",
-      "all_day": false,
-      "location": "Microsoft Teams Meeting",
-      "source": "Family Email Events",
-      "children": []
-    },
     {
       "summary": "Chiefs vs 49ers",
       "start": "2026-12-27T15:25:00-06:00",
@@ -1594,6 +1567,53 @@
       "children": [
         "Madison"
       ]
+    },
+    {
+      "summary": "DAY 3",
+      "start": "2027-02-05",
+      "end": "2027-02-06",
+      "all_day": true,
+      "location": "",
+      "source": "Overland Trail Elementary",
+      "children": []
+    },
+    {
+      "summary": "Max: PE",
+      "start": "2027-02-05",
+      "end": "2027-02-06",
+      "all_day": true,
+      "location": "Overland Trail Elementary",
+      "source": "Family Email Events",
+      "children": [
+        "Max"
+      ]
+    },
+    {
+      "summary": "PTO Cultural Night",
+      "start": "2027-02-05",
+      "end": "2027-02-06",
+      "all_day": true,
+      "location": "",
+      "source": "Overland Trail Elementary",
+      "children": []
+    },
+    {
+      "summary": "Valentine's Day Parties",
+      "start": "2027-02-05T15:00:00-06:00",
+      "end": "2027-02-05T15:30:00-06:00",
+      "all_day": false,
+      "location": "",
+      "source": "Overland Trail Elementary",
+      "children": []
+    },
+    {
+      "summary": "Dancing with the North Stars - Halftime Performance",
+      "start": "2027-02-05T17:30:00-06:00",
+      "end": "2027-02-05T18:30:00-06:00",
+      "all_day": false,
+      "location": "",
+      "source": "Family Email Events",
+      "children": []
     }
   ],
   "source_health": [
