@@ -1,63 +1,13 @@
 {
   "version": 1,
   "timezone": "America/Chicago",
-  "generated_at": "2026-12-20T16:03:55.328Z",
-  "expires_at": "2026-12-28T06:00:00.000Z",
-  "week_start": "2026-12-21",
-  "week_end": "2026-12-28",
+  "generated_at": "2026-12-27T16:03:55.541Z",
+  "expires_at": "2027-01-04T06:00:00.000Z",
+  "week_start": "2026-12-28",
+  "week_end": "2027-01-04",
   "children": {
     "Madison": [],
-    "Will": [
-      {
-        "kind": "specials",
-        "text": "Tue: Art; Wed: Library (books); Thu: Music; Fri: PE/Spanish.",
-        "date": null,
-        "expires_at": "2026-12-28T06:00:00.000Z",
-        "source": "School newsletter",
-        "source_date": "2026-12-17"
-      },
-      {
-        "kind": "bring",
-        "text": "Bring a Nut Safer snack and water bottle daily.",
-        "date": null,
-        "expires_at": "2026-12-28T06:00:00.000Z",
-        "source": "School newsletter",
-        "source_date": "2026-12-17"
-      },
-      {
-        "kind": "learning",
-        "text": "Phonics: We will begin lesson 15 over the vowel team ou.",
-        "date": null,
-        "expires_at": "2026-12-28T06:00:00.000Z",
-        "source": "School newsletter",
-        "source_date": "2026-12-17"
-      },
-      {
-        "kind": "learning",
-        "text": "Math: We will begin lesson 14 over comparing 3 digit numbers.",
-        "date": null,
-        "expires_at": "2026-12-28T06:00:00.000Z",
-        "source": "School newsletter",
-        "source_date": "2026-12-17"
-      },
-      {
-        "kind": "learning",
-        "text": "Amplify: Domain 6 - A House Divided: The American Civil War",
-        "date": null,
-        "expires_at": "2026-12-28T06:00:00.000Z",
-        "source": "School newsletter",
-        "source_date": "2026-12-17"
-      }
-    ],
-    "Max": [
-      {
-        "kind": "bring",
-        "text": "-Please send a water bottle like usual",
-        "date": null,
-        "expires_at": "2026-12-28T06:00:00.000Z",
-        "source": "School newsletter",
-        "source_date": "2026-12-17"
-      }
-    ]
+    "Will": [],
+    "Max": []
   }
 }
