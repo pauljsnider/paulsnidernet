@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:01:49.704691-06:00",
+  "generated_at": "2026-12-28T09:12:30.145958-06:00",
   "local": null,
   "kc_news": {
     "title": "Where to find hot chocolate around Kansas City \u2014 with toasted marshmallows, Oreos or a kick of chili",
@@ -40,8 +40,8 @@
   "ticker": {
     "ticker": "FTV",
     "name": "Fortive",
-    "value": 65.05,
-    "change_pct": 0.57,
-    "as_of": "2026-12-24"
+    "value": 65.16,
+    "change_pct": 0.17,
+    "as_of": "2026-12-28"
   }
 }
