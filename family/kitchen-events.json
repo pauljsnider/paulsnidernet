@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:17:08.590071-06:00",
+  "generated_at": "2026-12-29T15:45:30.197800-06:00",
   "timezone": "America/Chicago",
   "events": [
     {
@@ -400,6 +400,17 @@
       "children": []
     },
     {
+      "summary": "Futsal Skills Club - Will and Madison",
+      "start": "2027-01-08T20:00:00-06:00",
+      "end": "2027-01-08T21:00:00-06:00",
+      "all_day": false,
+      "location": "Prairie Star Elementary School, 3800 W 143rd St, Leawood, KS 66224",
+      "source": "Family Email Events",
+      "children": [
+        "Madison"
+      ]
+    },
+    {
       "summary": "Max Basketball: Lil Cougars @ Tinsley",
       "start": "2027-01-09T13:00:00-06:00",
       "end": "2027-01-09T14:00:00-06:00",
@@ -754,6 +765,17 @@
       "children": []
     },
     {
+      "summary": "Futsal Skills Club - Will and Madison",
+      "start": "2027-01-15T20:00:00-06:00",
+      "end": "2027-01-15T21:00:00-06:00",
+      "all_day": false,
+      "location": "Prairie Star Elementary School, 3800 W 143rd St, Leawood, KS 66224",
+      "source": "Family Email Events",
+      "children": [
+        "Madison"
+      ]
+    },
+    {
       "summary": "Will Basketball: Sun Devils @ Rinehart",
       "start": "2027-01-16T11:00:00-06:00",
       "end": "2027-01-16T12:00:00-06:00",
@@ -1022,6 +1044,17 @@
       "location": "Microsoft Teams Meeting",
       "source": "Family Email Events",
       "children": []
+    },
+    {
+      "summary": "Futsal Skills Club - Will and Madison",
+      "start": "2027-01-22T20:00:00-06:00",
+      "end": "2027-01-22T21:00:00-06:00",
+      "all_day": false,
+      "location": "Prairie Star Elementary School, 3800 W 143rd St, Leawood, KS 66224",
+      "source": "Family Email Events",
+      "children": [
+        "Madison"
+      ]
     },
     {
       "summary": "Max Basketball: Lil Cougars @ Breed",
@@ -1305,6 +1338,17 @@
       "location": "Microsoft Teams Meeting",
       "source": "Family Email Events",
       "children": []
+    },
+    {
+      "summary": "Futsal Skills Club - Will and Madison",
+      "start": "2027-01-29T20:00:00-06:00",
+      "end": "2027-01-29T21:00:00-06:00",
+      "all_day": false,
+      "location": "Prairie Star Elementary School, 3800 W 143rd St, Leawood, KS 66224",
+      "source": "Family Email Events",
+      "children": [
+        "Madison"
+      ]
     },
     {
       "summary": "Max Basketball: Lil Cougars vs Pfannenstiel",
@@ -1645,6 +1689,17 @@
       "location": "",
       "source": "Family Email Events",
       "children": []
+    },
+    {
+      "summary": "Futsal Skills Club - Will and Madison",
+      "start": "2027-02-05T20:00:00-06:00",
+      "end": "2027-02-05T21:00:00-06:00",
+      "all_day": false,
+      "location": "Prairie Star Elementary School, 3800 W 143rd St, Leawood, KS 66224",
+      "source": "Family Email Events",
+      "children": [
+        "Madison"
+      ]
     },
     {
       "summary": "Madison Basketball: Wildcats vs Wilcox",
