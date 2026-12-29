@@ -1,20 +1,7 @@
 {
-  "generated_at": "2026-12-28T19:23:12.032873-06:00",
+  "generated_at": "2026-12-29T08:17:08.590071-06:00",
   "timezone": "America/Chicago",
   "events": [
-    {
-      "summary": "Grandma + Grandpa Pickup - Madison, Will, Max",
-      "start": "2026-12-28T17:00:00-06:00",
-      "end": "2026-12-28T18:00:00-06:00",
-      "all_day": false,
-      "location": "",
-      "source": "Family Email Events",
-      "children": [
-        "Madison",
-        "Will",
-        "Max"
-      ]
-    },
     {
       "summary": "Will Dentist Appointment",
       "start": "2026-12-29T15:00:00-06:00",
@@ -1698,6 +1685,92 @@
       "end": "2027-02-07T17:50:00-06:00",
       "all_day": false,
       "location": "10101 W 141st St\nOverland Park KS",
+      "source": "Madison Basketball",
+      "children": [
+        "Madison"
+      ]
+    },
+    {
+      "summary": "DAY 4",
+      "start": "2027-02-08",
+      "end": "2027-02-09",
+      "all_day": true,
+      "location": "",
+      "source": "Overland Trail Elementary",
+      "children": []
+    },
+    {
+      "summary": "Madison: PE",
+      "start": "2027-02-08",
+      "end": "2027-02-09",
+      "all_day": true,
+      "location": "Overland Trail Elementary",
+      "source": "Family Email Events",
+      "children": [
+        "Madison"
+      ]
+    },
+    {
+      "summary": "Paul Traveling",
+      "start": "2027-02-08",
+      "end": "2027-02-13",
+      "all_day": true,
+      "location": "Carlsbad, California",
+      "source": "Family Email Events",
+      "children": []
+    },
+    {
+      "summary": "Will: PE",
+      "start": "2027-02-08",
+      "end": "2027-02-09",
+      "all_day": true,
+      "location": "Overland Trail Elementary",
+      "source": "Family Email Events",
+      "children": [
+        "Will"
+      ]
+    },
+    {
+      "summary": "Winter Conferences",
+      "start": "2027-02-08T16:00:00-06:00",
+      "end": "2027-02-08T19:40:00-06:00",
+      "all_day": false,
+      "location": "",
+      "source": "Overland Trail Elementary",
+      "children": [
+        "Madison",
+        "Will",
+        "Max"
+      ]
+    },
+    {
+      "summary": "Grandma + Grandpa Pickup - Madison, Will, Max",
+      "start": "2027-02-08T17:00:00-06:00",
+      "end": "2027-02-08T18:00:00-06:00",
+      "all_day": false,
+      "location": "",
+      "source": "Family Email Events",
+      "children": [
+        "Madison",
+        "Will",
+        "Max"
+      ]
+    },
+    {
+      "summary": "PTO Board Meeting",
+      "start": "2027-02-08T17:30:00-06:00",
+      "end": "2027-02-08T19:00:00-06:00",
+      "all_day": false,
+      "location": "",
+      "source": "Overland Trail Elementary",
+      "children": []
+    },
+    {
+      "summary": "Madison Basketball: Wildcats Practice",
+      "start": "2027-02-08T18:00:00-06:00",
+      "end": "2027-02-08T19:00:00-06:00",
+      "all_day": false,
+      "location": "14201 Mission Rd\nOverland Park KS",
       "source": "Madison Basketball",
       "children": [
         "Madison"
