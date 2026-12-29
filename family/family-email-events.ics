@@ -2703,4 +2703,18 @@ SEQUENCE:0
 TRANSP:OPAQUE
 X-IMPORT-TYPE:MANUAL
 END:VEVENT
+BEGIN:VEVENT
+UID:futsal-winter2-will-madison-2027@paulsnider.net
+DTSTAMP:20261229T214345Z
+SUMMARY:Futsal Skills Club - Will and Madison
+DTSTART;TZID=America/Chicago:20270108T200000
+DTEND;TZID=America/Chicago:20270108T210000
+RRULE:FREQ=WEEKLY;COUNT=5;INTERVAL=1;BYDAY=FR;WKST=SU
+DESCRIPTION:Sporting BV Futsal Skills Club Winter 2\, both kids in the 8:00pm session. Will plays up into Madison's 3rd-5th grade group. Both registered Dec 29\, 2026.
+LOCATION:Prairie Star Elementary School\, 3800 W 143rd St\, Leawood\, KS 66224
+STATUS:CONFIRMED
+SEQUENCE:0
+TRANSP:OPAQUE
+X-IMPORT-TYPE:MANUAL
+END:VEVENT
 END:VCALENDAR
