@@ -11,6 +11,7 @@
 
 ## Articles
 
+- [The Kids Who Put a Dumpling on a Train](https://paulsnider.net/blogs/blog-post-toy-factory.html) (2026-12-29): Three kids turned a Christmas gift from Santa into a miniature railroad with voice prompts, AI, a 3D printer and a dumpling that needed wheels.
 - [My AI Software Factory Worked. I’m Rebuilding It Anyway.](https://paulsnider.net/blogs/blog-post-rebuilding-ai-software-factory.html) (2026-11-29): Nine months of OpenClaw on AllPlays proved the AI SDLC could go from intake to production. The rebuild is about making that loop easier to operate, measure…
 - [The $30 Billion, Multi-Year Problem](https://paulsnider.net/blogs/blog-post-30-billion-multi-year-problem.html) (2026-11-13): Across multiple industries, the country is carrying highly regulated, multi-billion-dollar modernization projects that run for years.
 - [Remembering My Dad’s Service: Ken Snider, Charles Shiver, and Hill 881](https://paulsnider.net/blogs/blog-post-veterans-day-ken-snider.html) (2026-11-11): Remembering Marine and Purple Heart recipient Ken Snider, his friend Charles Shiver, and the April 1967 fighting at Hill 881 South.
