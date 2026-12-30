@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-29T17:17:18.920796-06:00",
+  "generated_at": "2026-12-29T18:33:41.734329-06:00",
   "location": "Leawood, KS",
   "current": {
-    "temperature_f": 35,
-    "feels_like_f": 30,
-    "condition": "Foggy"
+    "temperature_f": 34,
+    "feels_like_f": 28,
+    "condition": "Mostly clear"
   },
   "today": {
     "date": "2026-12-29",
