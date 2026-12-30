@@ -2717,4 +2717,30 @@ SEQUENCE:0
 TRANSP:TRANSPARENT
 X-IMPORT-TYPE:MANUAL
 END:VEVENT
+BEGIN:VEVENT
+UID:larry-koeppen-visitation-20270108@paulsnider.net
+DTSTAMP:20261230T210757Z
+SUMMARY:Larry Koeppen Visitation
+DTSTART;TZID=America/Chicago:20270108T170000
+DTEND;TZID=America/Chicago:20270108T190000
+DESCRIPTION:Visitation for Larry Louis Koeppen (died Dec 25\, 2026). Obituary: https://www.affordablecremationkc.com/obituaries/Larry-Louis-Koeppen?obId=50848524
+LOCATION:Liberty\, MO
+STATUS:CONFIRMED
+SEQUENCE:0
+TRANSP:OPAQUE
+X-IMPORT-TYPE:MANUAL
+END:VEVENT
+BEGIN:VEVENT
+UID:larry-koeppen-funeral-20270109@paulsnider.net
+DTSTAMP:20261230T210757Z
+SUMMARY:Larry Koeppen Funeral
+DTSTART;TZID=America/Chicago:20270109T113000
+DTEND;TZID=America/Chicago:20270109T123000
+DESCRIPTION:Funeral for Larry Louis Koeppen. Note: Max has a Lil Cougars game at 1:00pm in Olathe the same day.
+LOCATION:Liberty\, MO
+STATUS:CONFIRMED
+SEQUENCE:0
+TRANSP:OPAQUE
+X-IMPORT-TYPE:MANUAL
+END:VEVENT
 END:VCALENDAR
