@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:27:21.154418-06:00",
+  "generated_at": "2026-12-30T15:37:18.901809-06:00",
   "timezone": "America/Chicago",
   "events": [
     {
@@ -360,6 +360,15 @@
       "children": []
     },
     {
+      "summary": "Larry Koeppen Visitation",
+      "start": "2027-01-08T17:00:00-06:00",
+      "end": "2027-01-08T19:00:00-06:00",
+      "all_day": false,
+      "location": "Liberty, MO",
+      "source": "Family Email Events",
+      "children": []
+    },
+    {
       "summary": "Tutoring",
       "start": "2027-01-08T17:15:00-06:00",
       "end": "2027-01-08T18:15:00-06:00",
@@ -378,6 +387,15 @@
       "children": [
         "Madison"
       ]
+    },
+    {
+      "summary": "Larry Koeppen Funeral",
+      "start": "2027-01-09T11:30:00-06:00",
+      "end": "2027-01-09T12:30:00-06:00",
+      "all_day": false,
+      "location": "Liberty, MO",
+      "source": "Family Email Events",
+      "children": []
     },
     {
       "summary": "Max Basketball: Lil Cougars @ Tinsley",
