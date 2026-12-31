@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T22:29:19.795036-06:00",
+  "generated_at": "2026-12-31T04:43:49.468655-06:00",
   "local": null,
   "kc_news": {
-    "title": "Where to find hot chocolate around Kansas City \u2014 with toasted marshmallows, Oreos or a kick of chili",
+    "title": "What is the Kansas accent? It turns out that most people have the wrong idea",
     "detail": "KCUR \u2022 KC arts & life",
     "source": "KCUR",
-    "url": "https://www.kcur.org/arts-life/2026-12-26/where-to-find-hot-chocolate-around-kansas-city-with-toasted-marshmallows-oreos-or-a-kick-of-chili"
+    "url": "https://www.kcur.org/2026-12-11/what-is-the-kansas-accent-turns-out-most-people-have-the-wrong-idea"
   },
   "ai": [
     {
@@ -32,9 +32,9 @@
     },
     {
       "name": "Nasdaq",
-      "value": 24936.33,
-      "change_pct": -0.61,
-      "as_of": "2026-12-29"
+      "value": 24729.82,
+      "change_pct": -0.83,
+      "as_of": "2026-12-30"
     }
   ],
   "ticker": {
