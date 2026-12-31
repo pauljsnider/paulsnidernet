@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T17:08:01.172766-06:00",
+  "generated_at": "2026-12-30T20:36:23.306684-06:00",
   "local": null,
   "kc_news": {
     "title": "Where to find hot chocolate around Kansas City \u2014 with toasted marshmallows, Oreos or a kick of chili",
@@ -26,9 +26,9 @@
   "markets": [
     {
       "name": "S&P 500",
-      "value": 7393.4,
-      "change_pct": -0.34,
-      "as_of": "2026-12-29"
+      "value": 7331.44,
+      "change_pct": -0.84,
+      "as_of": "2026-12-30"
     },
     {
       "name": "Nasdaq",
