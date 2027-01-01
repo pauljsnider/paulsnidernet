@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-31T08:27:45.167628-06:00",
-  "date": "2026-12-31",
+  "generated_at": "2027-01-01T08:54:16.333440-06:00",
+  "date": "2027-01-01",
   "photos": [
     {
       "src": "kitchen-photos/current-1.jpg",
-      "id": "3636bfacbb6a3f994510"
+      "id": "0c0c1a30f7273838f302"
     },
     {
       "src": "kitchen-photos/current-2.jpg",
-      "id": "b965ab056b86f3c2746b"
+      "id": "5b39b67056106a746049"
     },
     {
       "src": "kitchen-photos/current-3.jpg",
-      "id": "073a22c16e4841c09dea"
+      "id": "e746920788d591924d39"
     },
     {
       "src": "kitchen-photos/current-4.jpg",
-      "id": "7313f9958ac6c15a4bcd"
+      "id": "18b593c0dd212af73d83"
     },
     {
       "src": "kitchen-photos/current-5.jpg",
-      "id": "c672cee3e306f5de003d"
+      "id": "8f6bb5e583912c0b05b8"
     }
   ]
 }
